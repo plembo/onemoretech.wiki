@@ -9,7 +9,7 @@ The main configuration file for v5.1 is /etc/my.cnf, later versions of MariaDB
 as shipping in RHEL 7 use this to point to conf files under /etc/my.cnf.d.
 
 This is a sample my.cnf adapted from mysql-huge.cnf, designed to run on a server
-with from 1 - 4 GB RAM available for the database server. To use this for a slave, just change the server-id to 2 and uncomment the line for relay-log.
+with from 1 - 4 GB RAM available for the database server. For a master server uncomment the lines for bin and relay logs, for a slave, also change the server-id to 2 (or, if this is the second slave, 3, and so on).
 
 ```
 [mysqld]
@@ -24,7 +24,6 @@ log-error=/data/logs/mysql/mysqld.log
 # For Replication
 server-id=1
 log-bin=/data/app/mysql/var/mysql-bin
-# For slave only
 # relay-log = /data/app/mysql/var/mysqld-relay-bin
 
 # For performance
