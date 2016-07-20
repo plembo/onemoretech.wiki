@@ -9,8 +9,8 @@ agency, I was hired by one of the Big Six accounting firms as a senior support
 analyst. From there I came to my current employer and moved from desktops to servers,
 spending over a decade in identity management with a focus on diretory services. During
 that time I was fortunate to gain experience on both Windows and Unix platforms with
-a range of enterprise and open source software including products from Sun, Oracle, IBM
-and Red Hat.
+a range of enterprise and open source software including products from Sun, Oracle, IBM,
+Google and Red Hat.
 
 Of late most of my work involves architecting and deploying open source web solutions
 such as WordPress on the internal network.
