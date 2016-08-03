@@ -1,5 +1,7 @@
 # Drop WP Statistics Tables
 
+August 3, 2016
+
 Had to remove the [WP Statistics]() plugin from WordPress for various reasons. Problem was, it didn't offer to clean up the tables it had created on uninstall (the latest version claims it can/will do this).
 
 So I had to drop the tables manually. On a 60 blog multisite.
