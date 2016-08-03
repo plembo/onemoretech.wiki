@@ -22,3 +22,6 @@ PREPARE stmt1 FROM @tables;
 EXECUTE stmt1;
 DEALLOCATE PREPARE stmt1;
 ```
+NOTE: Slight modification to table name definition for the main site tables, which would be 'wp_statistics_%'.
+
+Full credit (and thanks) to [Ron Klien]http://stackoverflow.com/users/17772/ron-klein) for posting [the answer](http://stackoverflow.com/questions/11053116/mysql-bulk-drop-table-where-table-like#comment38102177_18299972) on [Stackoverflow](http://stackoverflow.com).
