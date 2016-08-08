@@ -480,9 +480,12 @@ $DSHOME/bin/stop-ds
 
 $DSHOME/bin/import-ldif \
 -b dc=example,dc=com \
+-S \
+-r \
 -n userRoot \
 -l /tmp/big.ldif
 ```
+The "-S" switch suppresses schema checking by the database. The "-r" switch will cause any existing entry in the db to be replaced with a matching entry in the file.
 
 There are several options available when using import-ldif. Some are very useful in doing point restores (that is, restores of particular entries or classes of entries). Here are some of the more important ones:
 
