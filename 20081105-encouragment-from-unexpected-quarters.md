@@ -16,4 +16,4 @@ It really is heartening to see that we’re not the only ones who have trouble c
 
 ![](/wp-content/images/oracle_error.jpg)
 
-Yes, Larry. I _am_ mocking you.
+Yes, Larry. I _am_ mocking you.Copyright 2004-2016 Philip Lembo

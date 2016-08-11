@@ -24,4 +24,4 @@ Off to Oracle Support I went. One big advantage of being a paying customer (or a
 
 So here I am now reading through all those Notes.
 
-Sure, it’s sometimes mind-numbing, tedious, work. But until someone comes up with a Vulcan mind-meld device that I can hook up between myself and one of Oracle’s OVD developers, it will have to do.
+Sure, it’s sometimes mind-numbing, tedious, work. But until someone comes up with a Vulcan mind-meld device that I can hook up between myself and one of Oracle’s OVD developers, it will have to do.Copyright 2004-2016 Philip Lembo

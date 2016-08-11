@@ -28,4 +28,4 @@ Integrating an original release WinXP or WinXP with SP1 used to require a bit of
 
 where c:winxp contained a copy of the distribution disk contents (”i386”).]
 
-On my custom BartPE DVD I’ve included a ghost32 program folder and a T61 folder to hold the 3 Gb Ghost image file (actually a .gho and a .ghs extension file). Before running pebuilder I copied these under pebuilder3110a/bartpe.
+On my custom BartPE DVD I’ve included a ghost32 program folder and a T61 folder to hold the 3 Gb Ghost image file (actually a .gho and a .ghs extension file). Before running pebuilder I copied these under pebuilder3110a/bartpe.Copyright 2004-2016 Philip Lembo

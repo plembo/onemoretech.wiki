@@ -22,4 +22,4 @@ Helpful for making those Windoze to UNIX transitions:
         $old = $files;
         $files =~ s/s/_/g;
         rename( $old, $files);
-    }
+    }Copyright 2004-2016 Philip Lembo

@@ -19,3 +19,4 @@ To lowercase all thumbails:
 ```
 for i in *; do mv $i `echo $i | tr [:upper:] [:lower:]`; done
 ```
+Copyright 2004-2016 Philip Lembo

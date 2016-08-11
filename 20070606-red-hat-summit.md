@@ -12,4 +12,4 @@ post_type: post
 
 # Red Hat Summit
 
-Here are the [Summit Highlights](http://www.redhat.com/promo/summit/?sc_cid=bcm_bnrhpsummit_032) from this year’s meeting in San Diego.
+Here are the [Summit Highlights](http://www.redhat.com/promo/summit/?sc_cid=bcm_bnrhpsummit_032) from this year’s meeting in San Diego.Copyright 2004-2016 Philip Lembo

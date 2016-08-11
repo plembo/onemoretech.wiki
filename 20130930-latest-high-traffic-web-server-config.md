@@ -114,4 +114,4 @@ No major departures from the RHEL defaults here. StartServers, Min and MaxSpareS
     
     Result
     
-    OK: AllProcsTotalMem (13423.49 MB) fits within MemTotal (15953.82 MB).
+    OK: AllProcsTotalMem (13423.49 MB) fits within MemTotal (15953.82 MB).Copyright 2004-2016 Philip Lembo

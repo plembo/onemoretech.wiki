@@ -20,4 +20,4 @@ Once again, the headline from [El Reg](http://www.theregister.com) is priceless:
 
 It’s all over now, except for what will certainly be months or even years of motions to reconsider, applications for trial de novo, motions for stays and appeals up through the Federal court system — until SCO runs out of money (or it’s partner in slime, Microsoft, cuts it’s losses and shuts off the tap).
 
-Someone have a beer for me (hypertension sucks).
+Someone have a beer for me (hypertension sucks).Copyright 2004-2016 Philip Lembo

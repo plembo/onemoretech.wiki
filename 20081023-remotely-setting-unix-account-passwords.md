@@ -103,4 +103,4 @@ Pretty simple, right? Here’s the program listing:
 
 `
 
-Any IT managers reading this who have a data center with more than 10 or 20 servers should ask themselves the question, “Do we have anything like this to do mass password resets?” If not, ask yourself, “why not?”
+Any IT managers reading this who have a data center with more than 10 or 20 servers should ask themselves the question, “Do we have anything like this to do mass password resets?” If not, ask yourself, “why not?”Copyright 2004-2016 Philip Lembo

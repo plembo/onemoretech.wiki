@@ -20,4 +20,4 @@ My desktop is the Gnome Shell, so I invoke gedit by clicking on the icon under A
 
 ### Notepad++ on Windows
 
-Settings... Style Configurator Select theme: Obsidian Global Font Style... Font name: DejaVu Sans Mono Check "Bold" Font Size: 12 Check "Enable global font", "Enable global font size", "Enable global bold font style".
+Settings... Style Configurator Select theme: Obsidian Global Font Style... Font name: DejaVu Sans Mono Check "Bold" Font Size: 12 Check "Enable global font", "Enable global font size", "Enable global bold font style".Copyright 2004-2016 Philip Lembo

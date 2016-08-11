@@ -19,4 +19,4 @@ This could be the theme for a whole blog in itself. Seeing [this report](http://
 
 OK. I can’t resist:
 
-![funny-pictures-cat-survived-experiment.jpg](http://eldapo.lembobrothers.com/wp-content/images/.thumbs/funny-pictures-cat-survived-experiment.jpg)
+![funny-pictures-cat-survived-experiment.jpg](http://eldapo.lembobrothers.com/wp-content/images/.thumbs/funny-pictures-cat-survived-experiment.jpg)Copyright 2004-2016 Philip Lembo

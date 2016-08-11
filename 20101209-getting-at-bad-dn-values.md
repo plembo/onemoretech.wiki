@@ -51,4 +51,4 @@ To delete the entries in you baddns.ldif file, you could just do one of these:
     
     perl -pi -e 's/n$/nchangetype: deletenn/' baddns.ldif
 
-(the double linefeed will get you back the space needed between each entry)
+(the double linefeed will get you back the space needed between each entry)Copyright 2004-2016 Philip Lembo

@@ -12,3 +12,4 @@ post_type: post
 
 # LDAP Browser/Editor
 
+Copyright 2004-2016 Philip Lembo

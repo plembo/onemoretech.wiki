@@ -38,4 +38,4 @@ Some DNS and Bind resources to bookmark for future use:
 
 [Bind9.net](http://www.bind9.net/)
 
-Just a personal note here from one busy sysadmin. For all the work involved in managing yum updates on my own [CentOS](http://www.centos.org) servers running the standard distribution BIND packages, it all proved worthwhile during this particular emergency. In my case all name servers were fully patched within minutes of the new rpms being made available on the mirrors. Many thanks to the folks at CentOS, and the upstream engineers at [Red Hat](http://www.redhat.com) whose hard work made that possible.
+Just a personal note here from one busy sysadmin. For all the work involved in managing yum updates on my own [CentOS](http://www.centos.org) servers running the standard distribution BIND packages, it all proved worthwhile during this particular emergency. In my case all name servers were fully patched within minutes of the new rpms being made available on the mirrors. Many thanks to the folks at CentOS, and the upstream engineers at [Red Hat](http://www.redhat.com) whose hard work made that possible.Copyright 2004-2016 Philip Lembo

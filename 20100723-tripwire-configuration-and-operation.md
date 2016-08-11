@@ -94,4 +94,4 @@ Some other useful links I found along the way:
 <http://www.thegeekstuff.com/2008/12/tripwire-tutorial-linux-host-based-intrusion-detection-system/>  
 <http://articles.techrepublic.com.com/5100-10878_11-1053490.html>  
 <http://www.linux4beginners.info/?q=node/tripwire>  
-<http://pocake.ivanovonline.net/2009/04/tripwire-installation-and-configuration.html>
+<http://pocake.ivanovonline.net/2009/04/tripwire-installation-and-configuration.html>Copyright 2004-2016 Philip Lembo

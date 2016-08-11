@@ -42,4 +42,4 @@ Here’s what mine looks like after the change:
     http://ftp-stud.fht-esslingen.de/dag/redhat/el5/en/$ARCH/dag
     
 
-`
+`Copyright 2004-2016 Philip Lembo

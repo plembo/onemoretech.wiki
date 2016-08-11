@@ -12,3 +12,4 @@ post_type: post
 
 # meta-bali-dom
 
+Copyright 2004-2016 Philip Lembo

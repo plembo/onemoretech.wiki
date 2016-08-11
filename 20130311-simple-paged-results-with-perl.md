@@ -57,4 +57,4 @@ Way back in 2007 I published a snippet of code that showed how to use [Net::LDAP
     }
     
 
-Notice that I'm looping through the stack of returned entries from each "page" and then only continuing on to the next page if the search was successful (the part that begins with "$mesg->code and last"). Assuming all is well, the code then retrieves the next page. Once the stack of pages is exhausted I tell the server not to send any more ("$page->size(0)") and then close my data file and connection to the directory server.
+Notice that I'm looping through the stack of returned entries from each "page" and then only continuing on to the next page if the search was successful (the part that begins with "$mesg->code and last"). Assuming all is well, the code then retrieves the next page. Once the stack of pages is exhausted I tell the server not to send any more ("$page->size(0)") and then close my data file and connection to the directory server.Copyright 2004-2016 Philip Lembo

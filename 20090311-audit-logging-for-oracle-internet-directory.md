@@ -73,4 +73,4 @@ Delete
 Modify
 0×0800
 
-in my original example above, you’d get 0×3FB6. Which translates to a 16310 decimal value for `orclauditlevel`.
+in my original example above, you’d get 0×3FB6. Which translates to a 16310 decimal value for `orclauditlevel`.Copyright 2004-2016 Philip Lembo

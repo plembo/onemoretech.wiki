@@ -39,4 +39,4 @@ In the above example the OpenDJ-compliant syntax followed is:
     (targetfilter = "(attribute=value)")
     
 
-Note that the quotes around the actual LDAP filter are mandatory (they weren't under previous Sun directories). Clearly there's lots you can do here, depending on the quantity and quality of the information you have about your users on the directory (have I mentioned the importance of developing good relations with the HR department?).
+Note that the quotes around the actual LDAP filter are mandatory (they weren't under previous Sun directories). Clearly there's lots you can do here, depending on the quantity and quality of the information you have about your users on the directory (have I mentioned the importance of developing good relations with the HR department?).Copyright 2004-2016 Philip Lembo

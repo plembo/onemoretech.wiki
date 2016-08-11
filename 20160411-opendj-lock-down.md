@@ -49,4 +49,4 @@ The first rule gives full control over the entire directory tree to the members 
     
     aci: (targetattr = "*")(target = "ldap:///ou=Applications,dc=example,dc=com")(
      version3.0;acl "Applications access to Applications";allow (read,search, comp
-     are)(groupdn = "ldap:///cn=Applications,ou=Groups,dc=example,dc=com");)
+     are)(groupdn = "ldap:///cn=Applications,ou=Groups,dc=example,dc=com");)Copyright 2004-2016 Philip Lembo

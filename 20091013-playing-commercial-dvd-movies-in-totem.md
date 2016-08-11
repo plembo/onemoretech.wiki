@@ -22,4 +22,4 @@ For me, making it happen on Linux, in particular CentOS 5.3, was a matter of ins
 
 ![Totem Playing a DVD](/wp-content/images/alien_planet-300x284.png)
 
-(the screenshot is of the opening minutes of the film [Alien Planet](http://dsc.discovery.com/convergence/alienplanet/splash.html), a very cool speculative science piece from [Discovery](http://www.discovery.com) on what kinds of life we might find on an extraterrestrial planet)
+(the screenshot is of the opening minutes of the film [Alien Planet](http://dsc.discovery.com/convergence/alienplanet/splash.html), a very cool speculative science piece from [Discovery](http://www.discovery.com) on what kinds of life we might find on an extraterrestrial planet)Copyright 2004-2016 Philip Lembo

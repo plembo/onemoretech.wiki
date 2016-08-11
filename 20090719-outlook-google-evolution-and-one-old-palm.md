@@ -36,4 +36,4 @@ Another solution I looked into that didn’t pan out was the open source Java se
 
 `evolution --force-shutdown`
 
-which gracefully kills off all evolution processes without making you log out of your session. It’s always a good idea to use it after making configuration changes.
+which gracefully kills off all evolution processes without making you log out of your session. It’s always a good idea to use it after making configuration changes.Copyright 2004-2016 Philip Lembo

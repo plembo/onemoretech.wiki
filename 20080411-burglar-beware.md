@@ -38,4 +38,4 @@ A nice picture of the device:
 
 Kind of puts the American-made “spring gun” contraptions we read about in law school to shame — proving once again that the good ol’ U.S.A. doesn’t have a monopoly on innovation after all.
 
-(there’s audio of Soraya’s interview with Molavizadeh up on the above-referenced link)
+(there’s audio of Soraya’s interview with Molavizadeh up on the above-referenced link)Copyright 2004-2016 Philip Lembo

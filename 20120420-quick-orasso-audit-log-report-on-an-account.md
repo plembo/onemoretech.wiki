@@ -35,4 +35,4 @@ Had to do a couple of reports from orasso.wwsso_audit_log_table$ the other day a
       4  where USER_NAME = 'L123456'; 
     
 
-This makes for a simple 4 column report giving the user's ID, the action taken (usually "LOGIN"), the message returned (like "Login Failed" or "Login Unsuccessful") and the date and time, down to the second, of the event. If your network topography allows you to see the real IP address of incoming clients you could also add "IP_ADDRESS" for that data element.
+This makes for a simple 4 column report giving the user's ID, the action taken (usually "LOGIN"), the message returned (like "Login Failed" or "Login Unsuccessful") and the date and time, down to the second, of the event. If your network topography allows you to see the real IP address of incoming clients you could also add "IP_ADDRESS" for that data element.Copyright 2004-2016 Philip Lembo

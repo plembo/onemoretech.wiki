@@ -83,4 +83,4 @@ Basically the script will begin by using the code in the “else” block to wri
 
 This new file name is used from that point forward until the next entry number divisible by 200, in this case, entry 400, whereupon a new file is created using the previously incremented $fileno value.
 
-Note it took a little trial and error to get the file naming this right. The method used here, breaking out the file path and name into separate elements helped me keep everything straight. I’m sure there’s a more efficient way to do it.
+Note it took a little trial and error to get the file naming this right. The method used here, breaking out the file path and name into separate elements helped me keep everything straight. I’m sure there’s a more efficient way to do it.Copyright 2004-2016 Philip Lembo

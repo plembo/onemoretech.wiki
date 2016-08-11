@@ -117,4 +117,4 @@ Did it really erase MySQL-python and those other packages? No, not really.
     --> Processing Dependency: cronie = 1.4.4-7.el6 for package: cronie-anacron-1.4.4-7.el6.x86_64
     ---> Package mysql55-server.x86_64 0:5.5.28-1.ius.el6 will be installed
     --> Processing Dependency: perl-DBD-MySQL for package: mysql55-server-5.5.28-1.ius.el6.x86_64
-    ---> Package perl-DBD-MySQL.x86_64 0:4.013-3.el6 will be erased
+    ---> Package perl-DBD-MySQL.x86_64 0:4.013-3.el6 will be erasedCopyright 2004-2016 Philip Lembo

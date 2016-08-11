@@ -24,4 +24,4 @@ I don't recommend automating the switching on of this "feature" as you probably 
     pactl unload-module module-loopback
     
 
-As on Windows, I noticed a bothersome degree of latency as well as overmodulation and ambient noise (crackling, distortion) in the loopback audio. No doubt I'll have the solution to these problems once I've spent several more hours scouring the Internet and experimenting. Man, I hate Linux sound. Notes: [PulseAudio Crackling/Distortion](//bbs.archlinux.org/viewtopic.php?pid=920549¨)
+As on Windows, I noticed a bothersome degree of latency as well as overmodulation and ambient noise (crackling, distortion) in the loopback audio. No doubt I'll have the solution to these problems once I've spent several more hours scouring the Internet and experimenting. Man, I hate Linux sound. Notes: [PulseAudio Crackling/Distortion](//bbs.archlinux.org/viewtopic.php?pid=920549¨)Copyright 2004-2016 Philip Lembo

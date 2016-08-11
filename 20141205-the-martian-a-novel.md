@@ -28,4 +28,4 @@ And then there's the "lone wolf" astrodynamicist who begins pursuing a long-shot
 
 > "I need some supercomputer time, " Rich said. "You need supercomputer time to calculate routine satellite adjustments?" "No, it's for the other thing I'm working on, " Rich said. "Rich, seriously. You have to do your job." Rich thought for a moment. "Would now be a good time for a vacation?" he asked. Mike sighed. "You know what, Rich? I think now would be an _ideal_ time for you to take a vacation." "Great!" Rich smiled. "I'll start right now." "Sure, " Mike said. "Go home. Get some rest." "Oh, I'm not going home," said Rich, returning to his calculations. Mike rubbed his eyes. "Okay, whatever. About those satellite orbits...?" "I'm on vacation," Rich said without looking up. Mike shrugged and walked away. 
 
-If you're even a little bit of an engineer, you need to read this book. If you know an engineer, buy a copy and give it to them as a gift. They'll be really glad you did.
+If you're even a little bit of an engineer, you need to read this book. If you know an engineer, buy a copy and give it to them as a gift. They'll be really glad you did.Copyright 2004-2016 Philip Lembo

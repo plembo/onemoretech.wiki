@@ -49,4 +49,4 @@ A few steps to dismantling a Linux software RAID array.  I've obviously been pla
     mdadm --remove /dev/md0
     
 
-7\. Remove relevant lines from /etc/fstab. 8\. Reboot.
+7\. Remove relevant lines from /etc/fstab. 8\. Reboot.Copyright 2004-2016 Philip Lembo

@@ -30,4 +30,4 @@ Without thinking much about it my first reaction was:
 
 2\. Replace him with [Mark Tremblay](http://en.wikipedia.org/wiki/Marc_Tremblay).
 
-Right now that’s where I’m going to plant my flag.
+Right now that’s where I’m going to plant my flag.Copyright 2004-2016 Philip Lembo

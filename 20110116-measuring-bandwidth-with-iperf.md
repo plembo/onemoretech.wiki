@@ -77,4 +77,4 @@ Here’s the output of **iperf -h**:
     	
     The TCP window size option can be set by the environment variable
     TCP_WINDOW_SIZE. Most other options can be set by an environment variable
-    IPERF_<long option name>, such as IPERF_BANDWIDTH.
+    IPERF_<long option name>, such as IPERF_BANDWIDTH.Copyright 2004-2016 Philip Lembo

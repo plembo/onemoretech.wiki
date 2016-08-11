@@ -34,4 +34,4 @@ Desperate to find some new package for drawing network diagrams _other_ than Vis
     Terminal=false
     Type=Application
     StartupNotify=true
-    Categories=Applications;Graphics;
+    Categories=Applications;Graphics;Copyright 2004-2016 Philip Lembo

@@ -40,4 +40,4 @@ While the “Complete Set of Playback Plugins” comes in at a hefty 28 euros (t
 
 From my own testing these all work as advertised on a fully patched CentOS 5.3 workstation. Even really old .mov files (a holdover from when our only “video” camera was an early model Nikon Coolpix that let you shoot 30 seconds at a time) played as well as with any other available software — in fact better than xine was able.
 
-![logo_Fluendo](/wp-content/images/logo_Fluendo.jpg)
+![logo_Fluendo](/wp-content/images/logo_Fluendo.jpg)Copyright 2004-2016 Philip Lembo

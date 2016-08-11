@@ -28,4 +28,4 @@ Basically, that’s it. Now you can connect to the remote directory server with 
 
 What you’ve done is assign port 1389 on your workstation as your local end of the tunnel that connects to port 389 on the remote box.
 
-This works with most ssh setups because by default sshd, the ssh service daemon, allows TCP port forwarding. That can be changed by a particularly, well, security-conscious, security admin, but rarely is.
+This works with most ssh setups because by default sshd, the ssh service daemon, allows TCP port forwarding. That can be changed by a particularly, well, security-conscious, security admin, but rarely is.Copyright 2004-2016 Philip Lembo

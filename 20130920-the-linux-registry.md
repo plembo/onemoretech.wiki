@@ -66,4 +66,4 @@ The last was a bit tricker. The setting itself was in the form of an array. To r
      'shotwell.desktop']
     
 
-I hope someone finds this all helpful. For me half the battle was in realizing that such a thing as a Linux (well, Gnome) registry existed. After that it was all insane rantings mixed with enough small victories to allow me enough fight for another day.
+I hope someone finds this all helpful. For me half the battle was in realizing that such a thing as a Linux (well, Gnome) registry existed. After that it was all insane rantings mixed with enough small victories to allow me enough fight for another day.Copyright 2004-2016 Philip Lembo

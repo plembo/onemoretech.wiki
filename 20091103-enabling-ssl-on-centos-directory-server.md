@@ -55,4 +55,4 @@ Where the logs for the administration and directory servers live.
 `/var/lib/dirsrv`  
 Location of all directory databases and backup files, under subdirectories named for the instance, like `/var/lib/dirsrv/slapd-newserver`.
 
-Once again, the Red Hat doc does a very good job of explaining how the test everything. In my case [Apache Directory Studio](http://directory.apache.org/studio/) worked just fine as an LDAPS client once my directory was enabled. All I had to do was check the box for an encrypted connection and change the port to 636 (the default port for LDAPS).
+Once again, the Red Hat doc does a very good job of explaining how the test everything. In my case [Apache Directory Studio](http://directory.apache.org/studio/) worked just fine as an LDAPS client once my directory was enabled. All I had to do was check the box for an encrypted connection and change the port to 636 (the default port for LDAPS).Copyright 2004-2016 Philip Lembo

@@ -32,4 +32,4 @@ to
     my ($junk, $nv) = split(/=/, $nice_values[$i], 2);
     
 
-Sometimes the best things in life are free. Issue was [first reported](http://sourceforge.net/tracker/?func=detail&aid=3540237&group_id=17457&atid=117457) on 4 July (Happy holiday!). Bug was closed on 5 August. One hopes a patch is in the offing.
+Sometimes the best things in life are free. Issue was [first reported](http://sourceforge.net/tracker/?func=detail&aid=3540237&group_id=17457&atid=117457) on 4 July (Happy holiday!). Bug was closed on 5 August. One hopes a patch is in the offing.Copyright 2004-2016 Philip Lembo

@@ -29,4 +29,4 @@ Needed to remind myself how to do this, and it occurred to me I should post on i
     yum install chrome-browser-stable
     
 
-(be sure to answer "Y" when prompted to accept Google's GPG key)
+(be sure to answer "Y" when prompted to accept Google's GPG key)Copyright 2004-2016 Philip Lembo

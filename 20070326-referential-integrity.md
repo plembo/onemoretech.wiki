@@ -28,4 +28,4 @@ All in all, in this case Microsoft seems to outdo the field, having native refer
 
 UPDATE:
 
-OpenLDAP, like all the commercial vendors, now offers a referential integrity solution. It’s currently implemented as an “experimental” overlay that needs to be added at compile time.
+OpenLDAP, like all the commercial vendors, now offers a referential integrity solution. It’s currently implemented as an “experimental” overlay that needs to be added at compile time.Copyright 2004-2016 Philip Lembo

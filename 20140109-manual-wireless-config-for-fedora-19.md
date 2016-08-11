@@ -106,4 +106,4 @@ Do an ifconfig to confirm that the wireless interface is up and running with an 
             RX packets 0  bytes 0 (0.0 B)
             RX errors 0  dropped 0  overruns 0  frame 0
             TX packets 0  bytes 0 (0.0 B)
-            TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+            TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0Copyright 2004-2016 Philip Lembo

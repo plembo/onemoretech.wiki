@@ -32,4 +32,4 @@ Next, configure postfix for the role it will play. By default it only allows the
     alternatives --config mta
     
 
-Follow the prompts and select postfix as your MTA. The official [Postfix documentation page](http://www.postfix.org/documentation.html) points to a wealth of well-written articles that really should be consulted by anyone charged with administering systems running postfix.
+Follow the prompts and select postfix as your MTA. The official [Postfix documentation page](http://www.postfix.org/documentation.html) points to a wealth of well-written articles that really should be consulted by anyone charged with administering systems running postfix.Copyright 2004-2016 Philip Lembo

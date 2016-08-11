@@ -24,4 +24,4 @@ But 164 percent? That’s pretty rare. Here’s the screenshot to prove it:
 
 The app in use was Gnome’s [soundconverter](http://developer.berlios.de/projects/soundconverter/). The task was converting 3 m4a files to mp3 format so I can play them on the old Palm Zire.
 
-Maybe it’s time to start looking for a reasonably priced quad-core machine that will take 8 Gb RAM.
+Maybe it’s time to start looking for a reasonably priced quad-core machine that will take 8 Gb RAM.Copyright 2004-2016 Philip Lembo

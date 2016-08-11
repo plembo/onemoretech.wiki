@@ -81,4 +81,4 @@ This code is based on a suggestion by Paul Howarth in [this post](http://linux.d
 
 After copying the script to /etc/init.d, all that’s necessary to enable it on system restart is to issue the following command as root (assuming you’ve named it xvfbd):
 
-`chkconfig --add xvfbd`
+`chkconfig --add xvfbd`Copyright 2004-2016 Philip Lembo

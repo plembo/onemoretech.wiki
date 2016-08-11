@@ -18,4 +18,4 @@ From the [Fedora Directory Project](http://directory.fedoraproject.org/) front p
 > 
 > Red Hat Directory Server is the branded version of Fedora Directory Server distributed and supported by Red Hat. The Codie awards are given by the Software & Information Industry Association (SIIA). Red Hat Directory Server won the Identity Management award. <http://www.siia.net/codies/2008/winners.asp>
 
-Nice job guys.
+Nice job guys.Copyright 2004-2016 Philip Lembo

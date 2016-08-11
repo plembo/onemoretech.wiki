@@ -21,4 +21,4 @@ Just uncomment a couple of lines in **`~/.vnc/xstartup`**:
     
     # Uncomment the following two lines for normal desktop:
     unset SESSION_MANAGER
-    exec /etc/X11/xinit/xinitrc
+    exec /etc/X11/xinit/xinitrcCopyright 2004-2016 Philip Lembo

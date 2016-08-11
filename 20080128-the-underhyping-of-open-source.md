@@ -20,4 +20,4 @@ It was amusing to read this week in both Sun’s own statements, and reviews by 
 
 In the end, it is, and will continue to be, impossible for anyone to “underhype” open source. Not only is copyleft software here to stay, within a very short time it may become the standard, leaving the wreckage of “overhyped” proprietary software models in its wake.
 
-Now wouldn’t that be something?
+Now wouldn’t that be something?Copyright 2004-2016 Philip Lembo

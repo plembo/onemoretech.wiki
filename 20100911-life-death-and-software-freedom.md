@@ -29,4 +29,4 @@ Here’s an embed of the same talk given by Karen at [OSCON 2010](http://www.osc
 
 For anyone who still doubts the willingness of our political and legal systems to prioritize corporate profits over people’s health (even where the risk to people is real but that to profit is merely theoretical) this report should provide yet another pile of disturbing evidence that things are going in the wrong direction. 
 
-UPDATE: A more recent (2012) version of Karen's talk can be found [here](http://www.youtube.com/watch?v=5XDTQLa3NjE).
+UPDATE: A more recent (2012) version of Karen's talk can be found [here](http://www.youtube.com/watch?v=5XDTQLa3NjE).Copyright 2004-2016 Philip Lembo

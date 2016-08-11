@@ -39,4 +39,4 @@ There’s also some humor (and least from a sysadmin perspective), like this:
 > 
 > I’ve worked in the web industry for years. The last freaking people you want touching code are web developers. They are — with very few exceptions — utterly freaking useless for anything other than building broken, slow, buggy applications that are just hodge-podges of cut-n-pasted jQuery scripts (which themselves are atrocious monstrosities of poor engineering) that function so long as you don’t look at them the wrong way.
 > 
-> … The cool web apps you see springing up are not the work of web developers. They’re the work of real programmers — people with an extensive background in C, LISP, Java, or all of the aforementioned — who decided to toy around with HTML and JS.
+> … The cool web apps you see springing up are not the work of web developers. They’re the work of real programmers — people with an extensive background in C, LISP, Java, or all of the aforementioned — who decided to toy around with HTML and JS.Copyright 2004-2016 Philip Lembo

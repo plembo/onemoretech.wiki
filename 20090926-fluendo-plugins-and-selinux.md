@@ -20,4 +20,4 @@ The fix in my case was to su to root and issue the command
 
 `chcon -t textrel_shlib_t '/usr/lib/gstreamer-0.10/libgstflump3dec.so'`
 
-Most on my systems on the inside of the firewall run with SELinux disabled. One of the purposes of this new vm is to help me understand the practical day-to-day impact of using various security technologies like SELinux in Enforcing mode, since this is the recommended configuration for both home and corporate systems.
+Most on my systems on the inside of the firewall run with SELinux disabled. One of the purposes of this new vm is to help me understand the practical day-to-day impact of using various security technologies like SELinux in Enforcing mode, since this is the recommended configuration for both home and corporate systems.Copyright 2004-2016 Philip Lembo

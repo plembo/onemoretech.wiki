@@ -24,4 +24,4 @@ The free [VMWare Server](http://www.vmware.com/products/server), unlike it’s h
   5. Edit the new .vmx file and change the value for “scsi0:0.fileName” to reflect the NEWVMNAME, you might also want to conform the value for “displayName” to match the new name;
   6. Go out and enjoy a cup of coffee with the time you just saved.
 
-That’s it!
+That’s it!Copyright 2004-2016 Philip Lembo

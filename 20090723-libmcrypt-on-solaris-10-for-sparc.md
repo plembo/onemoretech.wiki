@@ -20,4 +20,4 @@ I needed to get this installed on a SPARC box running Sun Solaris 10 for use by 
 
 `./configure --enable-dynamic-loading`
 
-After that it was just a matter of make, make check and make install.
+After that it was just a matter of make, make check and make install.Copyright 2004-2016 Philip Lembo

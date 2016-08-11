@@ -25,4 +25,4 @@ Having this problem on Fedora 19: after leaving a vnc session (set up with tiger
     [root@mine ~]# loginctl unlock-session 27
     
 
-Still looking for a better solution here: or at least a non-evasive answer on exactly what the problem is.
+Still looking for a better solution here: or at least a non-evasive answer on exactly what the problem is.Copyright 2004-2016 Philip Lembo

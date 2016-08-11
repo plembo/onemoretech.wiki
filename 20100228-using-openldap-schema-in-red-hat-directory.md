@@ -22,4 +22,4 @@ The command line to do the conversion was simple,
 
 `ol-schema-migrate.pl -b evolutionperson.schema >61evolution.ldif`
 
-All I had to do to load the schema was shut down the directory server, copy the resulting file into the node schema folder (in this case /etc/dirserv/slapd-example/schema) and restart the directory server.
+All I had to do to load the schema was shut down the directory server, copy the resulting file into the node schema folder (in this case /etc/dirserv/slapd-example/schema) and restart the directory server.Copyright 2004-2016 Philip Lembo

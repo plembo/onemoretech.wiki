@@ -20,4 +20,4 @@ There’s one product from Oracle that still requires Java 1.4.2_15, which is th
 
 In the game of musical versions, one place you can go to get “just the right version”, is Sun’s [Java archives](http://java.sun.com/products/archive/) page.
 
-As someone pointed out to me (more than once) the problem with vendors tying you to so many different specific versions is that “a bytecode binary will work - it is when you recompile that you break things.” To which my latest reply was, “which is the whole point of using a JDK - Java _Development_ Kit.”
+As someone pointed out to me (more than once) the problem with vendors tying you to so many different specific versions is that “a bytecode binary will work - it is when you recompile that you break things.” To which my latest reply was, “which is the whole point of using a JDK - Java _Development_ Kit.”Copyright 2004-2016 Philip Lembo

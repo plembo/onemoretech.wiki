@@ -22,4 +22,4 @@ This command does a bunch of different things, all derivable from the [man page]
 
 Basically it says, recursively (-r) go out to the url specified and go only 1 level down (-l1), do not link up to any parent (-np), grab only files of type mp3 (-A.mp3), save everything to the same directory (-nd, don’t create a directory hierarchy patterned after the source), and ignore robots.txt (-erobots=off).
 
-A good article that helped me with this was Jeffrey Veen’s [MP3 Blogs and wget](http://veen.com/jeff/archives/000573.html), which I highly recommend.
+A good article that helped me with this was Jeffrey Veen’s [MP3 Blogs and wget](http://veen.com/jeff/archives/000573.html), which I highly recommend.Copyright 2004-2016 Philip Lembo

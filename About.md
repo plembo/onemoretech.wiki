@@ -23,3 +23,4 @@ code.
 
 (c) 2004-2016 Philip Lembo. All Rights Reserved.
 
+Copyright 2004-2016 Philip Lembo

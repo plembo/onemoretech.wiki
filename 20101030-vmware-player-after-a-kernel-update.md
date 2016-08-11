@@ -18,4 +18,4 @@ To deal with this open a terminal, su to root and run the following command:
 
 **`vmware-modconfig --console --install-all`**
 
-Note that if you try launching VMware Player before doing this a gui dialog will pop up and invite you to recompile kernel support. The one time I tried this it ended up throwing an error (no doubt due to the fact I was running it as an unprivileged user rather than root), so it’s now my practice to use the console command.
+Note that if you try launching VMware Player before doing this a gui dialog will pop up and invite you to recompile kernel support. The one time I tried this it ended up throwing an error (no doubt due to the fact I was running it as an unprivileged user rather than root), so it’s now my practice to use the console command.Copyright 2004-2016 Philip Lembo

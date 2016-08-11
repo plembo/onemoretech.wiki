@@ -29,4 +29,4 @@ STRUCTURAL
 MUST cn  
 MAY ( memberURL $ businessCategory $ description $ o $ ou $  
 owner $ seeAlso ) )  
-`
+`Copyright 2004-2016 Philip Lembo

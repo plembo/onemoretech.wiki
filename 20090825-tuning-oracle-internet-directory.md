@@ -22,4 +22,4 @@ One of those resources is [Oracle Internet Directory Tuning and Configuration: A
 
 Even after working with OID for a couple of years, I am embarrassed to say that much of what I found in Chris’s post was new to me at the time. That embarrassment is tinged with disappointment over the abject failure of Oracle and its army of consultants to provide my team with the requisite basic education and, for those who worked at our site, configuration guidelines, to actually run this stuff successfully in production. From the “Quick Reference Guide”:
 
-> The out of box OID configuration is not optimal for most production or test deployments. It is hence imperative that some basic tuning and configuration changes are performed after OID installation to achieve optimal performance and availability.
+> The out of box OID configuration is not optimal for most production or test deployments. It is hence imperative that some basic tuning and configuration changes are performed after OID installation to achieve optimal performance and availability.Copyright 2004-2016 Philip Lembo

@@ -18,4 +18,4 @@ Just got one of these from [The Open Group](http://www.opengroup.org):
 
 Anyone who wants one can buy it [here](http://www.opengroup.org/bookstore/catalog/n900.htm).
 
-Go check out [Unix System History](http://www.unix.org/what_is_unix/history_timeline.html) page while you’re at it.
+Go check out [Unix System History](http://www.unix.org/what_is_unix/history_timeline.html) page while you’re at it.Copyright 2004-2016 Philip Lembo

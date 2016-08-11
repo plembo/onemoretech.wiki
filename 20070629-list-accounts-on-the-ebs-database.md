@@ -30,4 +30,4 @@ SQL> quit`
 
 You’ll get a nice list of all the User ID’s on the database. The “SPOOL” command will print the output to the file indicated, so you don’t have to do a screen scrape.
 
-If you want everything in the table substitute ‘*’ for ‘USER_NAME’.
+If you want everything in the table substitute ‘*’ for ‘USER_NAME’.Copyright 2004-2016 Philip Lembo

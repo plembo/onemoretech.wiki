@@ -33,4 +33,4 @@ To rename a volume:
 Keep in mind that if you do the above on a boot drive you're going to have to go in and conform /etc/mtab and /etc/fstab to reflect the new volume names (I don't recommend using LVM on a boot drive, and do encourage the use of an entirely separate physical disk for booting -- modestly sized SSD drives are very fast, and now very cheap). Mount the volume: 
     
     
-    mount /dev/[volume name] /mnt
+    mount /dev/[volume name] /mntCopyright 2004-2016 Philip Lembo

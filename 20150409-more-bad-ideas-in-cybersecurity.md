@@ -24,4 +24,4 @@ In response, an Anonymous Coward in the comments made what I thought was an exce
 
 > Challenge the "Why didn't you X?" defense by changing its terms "This attack happened because you were not ready. You were not ready because you squandered resources on programs you knew didn't work. Why didn't you focus the agency on programs that serve its chartered purposes, rather than squandering all these resources on programs that you knew didn't work?" 
 
-Unfortunately, every time that strategy is suggested (and it has, repeatedly, over at least the last decade-and-a-half), no one in a position of responsibility has had the courage to follow it.
+Unfortunately, every time that strategy is suggested (and it has, repeatedly, over at least the last decade-and-a-half), no one in a position of responsibility has had the courage to follow it.Copyright 2004-2016 Philip Lembo

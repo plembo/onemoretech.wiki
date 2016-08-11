@@ -47,4 +47,4 @@ Thu Sep 17 18:57:20 UTC 2009
 > huh…wait a minute Karanbir has a sense of humor? :-D
 > 
 > * Previous message: [CentOS] [Found] CentOS is dead, long live CentOS  
-* Next message: [CentOS] [Found] CentOS is dead, long live CentOS
+* Next message: [CentOS] [Found] CentOS is dead, long live CentOSCopyright 2004-2016 Philip Lembo

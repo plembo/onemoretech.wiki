@@ -14,4 +14,4 @@ post_type: post
 
 Just wanted to make note of this terrific page from the [Stanford Linear Accelerator Center](http://www.slac.stanford.edu), called **[Network Monitoring Tools](http://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html#nmi)**. As my good friend [Gary Utz](http://garyutz.com) (himself an alumnus of [Brookhaven National Lab](http://www.bnl.gov)) always reminds me, in furtherance of their assigned missions, scientists at our national labs are continually making significant contributions to computer science.
 
-![SLAC Logo](/wp-content/images/slac-swirl-logo.gif)
+![SLAC Logo](/wp-content/images/slac-swirl-logo.gif)Copyright 2004-2016 Philip Lembo

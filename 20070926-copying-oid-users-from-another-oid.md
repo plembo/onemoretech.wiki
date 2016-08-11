@@ -46,4 +46,4 @@ One way to this is by using Perl as a text editor. That’s right. Perl as a tex
 
 You saw it here first.
 
-Finally, just import the file using ldapadd or ldapmodify.
+Finally, just import the file using ldapadd or ldapmodify.Copyright 2004-2016 Philip Lembo

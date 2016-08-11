@@ -49,4 +49,4 @@ If the first query does not return any rows, but the second does, you apparently
 
 Of course the particular error that led us to this code turned out not to be due to this problem, but hey, that’s why working with Oracle is so much fun.
 
-And Larry, I’m not laughing any more.
+And Larry, I’m not laughing any more.Copyright 2004-2016 Philip Lembo

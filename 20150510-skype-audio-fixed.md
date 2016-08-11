@@ -12,4 +12,4 @@ post_type: post
 
 # skype audio fixed
 
-Fedora 21 got some major updates in the last couple of weeks in April, including a new kernel and to the base qt UI framework. Around April 28 I noticed that the (internal) microphone on my Chromebook C720 was once again being detected by Skype. While it's possible that the qt updates were responsible, I suspect that instead a hardware driver problem was resolved by the update to kernel 3.19.5-200. In any event, it now works.
+Fedora 21 got some major updates in the last couple of weeks in April, including a new kernel and to the base qt UI framework. Around April 28 I noticed that the (internal) microphone on my Chromebook C720 was once again being detected by Skype. While it's possible that the qt updates were responsible, I suspect that instead a hardware driver problem was resolved by the update to kernel 3.19.5-200. In any event, it now works.Copyright 2004-2016 Philip Lembo

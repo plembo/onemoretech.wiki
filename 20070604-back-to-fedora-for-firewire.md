@@ -26,4 +26,4 @@ You see, in addition to being a full-time tech, I’m also a full-time dad to a 
 
 So, in the hopes that the newly re-engineered Firewire stack in Fedora 7 will do the trick, I’m migrating off CentOS and back onto Fedora. I’ve already added a second, real big, hard disk to the box, and moved all the stuff I want to save onto it. All that’s left is to tar up etc, home and var just in case I missed something. Then the fun will begin.
 
-Hopefully this will be the last rebuild I’ll need to do for awhile. I’ve already done 3 in the last couple of months, from CentOS 4 to CentOS 5 x86_64 and then to CentOS 5 x86. Just need to be careful about not running an open-ended “yum update”.
+Hopefully this will be the last rebuild I’ll need to do for awhile. I’ve already done 3 in the last couple of months, from CentOS 4 to CentOS 5 x86_64 and then to CentOS 5 x86. Just need to be careful about not running an open-ended “yum update”.Copyright 2004-2016 Philip Lembo

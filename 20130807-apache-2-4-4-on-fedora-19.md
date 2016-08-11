@@ -95,4 +95,4 @@ As it has in the past, [Red Hat](http://www.redhat.com) has adopted most of the 
     OK: AllProcsTotalMem (7472.78 MB) fits within MemTotal (15877.77 MB).
     
 
-Granted that the machine is loaded with 16G RAM, but a MaxRequestWorkers (successor to MaxClients) threshold of 653 is pretty impressive to me.
+Granted that the machine is loaded with 16G RAM, but a MaxRequestWorkers (successor to MaxClients) threshold of 653 is pretty impressive to me.Copyright 2004-2016 Philip Lembo

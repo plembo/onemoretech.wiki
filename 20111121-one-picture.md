@@ -12,4 +12,4 @@ post_type: post
 
 # One picture
 
-Or cartoon, as the case may be. ![11th Grade Activities](http://imgs.xkcd.com/comics/11th_grade.png) [Embed link](http://imgs.xkcd.com/comics/11th_grade.png), [Permalink for post](http://www.xkcd.org/519/). More like this can be found [here](http://www.xkcd.org/).
+Or cartoon, as the case may be. ![11th Grade Activities](http://imgs.xkcd.com/comics/11th_grade.png) [Embed link](http://imgs.xkcd.com/comics/11th_grade.png), [Permalink for post](http://www.xkcd.org/519/). More like this can be found [here](http://www.xkcd.org/).Copyright 2004-2016 Philip Lembo

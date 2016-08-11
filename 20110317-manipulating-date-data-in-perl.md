@@ -49,4 +49,4 @@ Removing leading zeros from date elements
 To ensure that you’re not passing date elements with leading zeros to `Date::Calc` or other modules, you can redefine those values using perl’s [int](http://perldoc.perl.org/functions/int.html) function:
 
 **`$month = int $month;  
-$day = int $day;`**
+$day = int $day;`**Copyright 2004-2016 Philip Lembo

@@ -32,4 +32,4 @@ password –md5 [password hash]
 
 From this point on if you need to get control of the boot loader, you need to first drop a “p” and enter the password established above. Otherwise grub will not let you edit or otherwise manipulate the boot process.
 
-Of course the next big step is to encrypt the whole filesystem, which is a topic for another article. Once I figure out the best way to do it…
+Of course the next big step is to encrypt the whole filesystem, which is a topic for another article. Once I figure out the best way to do it…Copyright 2004-2016 Philip Lembo

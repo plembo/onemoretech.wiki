@@ -12,3 +12,4 @@ post_type: post
 
 # Webmin LDAP Server Module
 
+Copyright 2004-2016 Philip Lembo

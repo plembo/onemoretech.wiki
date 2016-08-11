@@ -30,4 +30,4 @@ On that last command, be sure to select the actual copy of (or symlink to) the J
     export J2RE_HOME=$JAVA_HOME/jre
     export PATH=$JAVA_HOME/bin:$JRE_HOME/bin:$J2RE_HOME/bin:$PATH
 
-Now you can go and manually symlink the Mozilla plugin so that it will be loaded when your browser starts.
+Now you can go and manually symlink the Mozilla plugin so that it will be loaded when your browser starts.Copyright 2004-2016 Philip Lembo

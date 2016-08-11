@@ -22,4 +22,4 @@ Armed with my new high capacity stick, I was able to use the [Fedora Live USB Cr
 
 (My friend and colleague, Rob Kimball, will be happy to hear that liveusb-creator runs on Windows and has a nice GUI interface)
 
-Very nice.
+Very nice.Copyright 2004-2016 Philip Lembo

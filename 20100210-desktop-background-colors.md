@@ -20,4 +20,4 @@ Right now I’ve got my background set to #336699.
 
 Not sure, but I think #336699 is pretty close to the Windows 2000 background.
 
-Interestingly enough, but #339999 seems pretty close to the old default Windows NT/95 desktop background. Look at the chart and you’ll see that it is just to the right of #336699. Coincidence?
+Interestingly enough, but #339999 seems pretty close to the old default Windows NT/95 desktop background. Look at the chart and you’ll see that it is just to the right of #336699. Coincidence?Copyright 2004-2016 Philip Lembo

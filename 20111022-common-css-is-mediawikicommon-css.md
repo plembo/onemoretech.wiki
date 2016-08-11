@@ -25,4 +25,4 @@ Duh! Once I understood this, the rest was easy. After copying and pasting the ex
       margin: 1em 0; 
       border: 1px solid #2f6fab;
       background-color: #eeeeee;
-    }
+    }Copyright 2004-2016 Philip Lembo

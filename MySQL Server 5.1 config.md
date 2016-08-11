@@ -75,3 +75,4 @@ log-error=/data/logs/mysql/mysqld.log
 pid-file=/var/run/mysqld/mysqld.pid
 
 ```
+Copyright 2004-2016 Philip Lembo

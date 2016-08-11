@@ -68,4 +68,4 @@ $LD_LIBRARY_PATH`
 
 `OpenSSL 0.9.8k 25 March 2009`
 
-Now you’re ready to compile apache, openldap or the dozens of other open source applications that can use openssl.
+Now you’re ready to compile apache, openldap or the dozens of other open source applications that can use openssl.Copyright 2004-2016 Philip Lembo

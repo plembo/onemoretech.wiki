@@ -30,4 +30,4 @@ Updating the tripwire policy that governs where the IDS checks for changes, and 
 
 `tripwire --update-policy --secure-mode low twpol.txt`
 
-The “–secure-mode low” switch might be needed if you haven’t updated the policy in awhile. Running this command will overwrite any existing tw.pol with a new file. The system prompts for both a Local password and the Site password.
+The “–secure-mode low” switch might be needed if you haven’t updated the policy in awhile. Running this command will overwrite any existing tw.pol with a new file. The system prompts for both a Local password and the Site password.Copyright 2004-2016 Philip Lembo

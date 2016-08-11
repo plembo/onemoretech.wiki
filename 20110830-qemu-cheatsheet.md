@@ -27,4 +27,4 @@ This is based on the [howto](http://fedoraproject.org/wiki/How_to_use_qemu) appe
     
     qemu test1.img -boot c -m 1024
 
-` If no network options are specified qemu will emulate an Intel e1000 PCI network card in user mode that bridges to the host's network interface. User mode will allow outgoing connections from the guest, but blocks incoming ones from outside. There's a nice article on [QEMU Networking](http://en.wikibooks.org/wiki/QEMU/Networking) that shows how to go beyond the defaults, like using TAP interfaces to permit outside access to the guest.
+` If no network options are specified qemu will emulate an Intel e1000 PCI network card in user mode that bridges to the host's network interface. User mode will allow outgoing connections from the guest, but blocks incoming ones from outside. There's a nice article on [QEMU Networking](http://en.wikibooks.org/wiki/QEMU/Networking) that shows how to go beyond the defaults, like using TAP interfaces to permit outside access to the guest.Copyright 2004-2016 Philip Lembo

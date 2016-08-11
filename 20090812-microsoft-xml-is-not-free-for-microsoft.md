@@ -24,4 +24,4 @@ So MS got caught with their proprietary hands in the cookie jar and have now bee
 
 As an engineer, I see a double irony here. Legal damages as the result of a (marketing driven) bad engineering decision.
 
-(In addition to the injunction the court entered judgment against Microsoft for $240,000 in damages, together with post-verdict damages of $144,060 per day and interest of $37,097.32 to 5/31 and $21,102 until today. I’m pretty sure post judgment interest would be in accordance with the FRCP — that’s the Federal Rules of Civil Procedure)
+(In addition to the injunction the court entered judgment against Microsoft for $240,000 in damages, together with post-verdict damages of $144,060 per day and interest of $37,097.32 to 5/31 and $21,102 until today. I’m pretty sure post judgment interest would be in accordance with the FRCP — that’s the Federal Rules of Civil Procedure)Copyright 2004-2016 Philip Lembo

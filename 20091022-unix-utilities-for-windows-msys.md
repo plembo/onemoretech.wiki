@@ -16,4 +16,4 @@ post_type: post
 
 The nice thing about the MSYS utilities is that, like most of the binaries available in the [Cygwin](http://www.cygwin.com) environment, they can be run directly from the Windows command shell as long as they’re in your PATH. The major difference from Cygwin is that MSYS contains a much smaller list of basic console applications and therefore a smaller footprint on your machine .
 
-Because I do most of my work on Unix boxes, either on the local desktop or through remote ssh/vnc sessions, I don’t need anything as full featured as Cygwin for daily use. But there are times when having a copy of GNU tar comes in handy, and for that I’ve installed MSYS on all my Windows clients.
+Because I do most of my work on Unix boxes, either on the local desktop or through remote ssh/vnc sessions, I don’t need anything as full featured as Cygwin for daily use. But there are times when having a copy of GNU tar comes in handy, and for that I’ve installed MSYS on all my Windows clients.Copyright 2004-2016 Philip Lembo

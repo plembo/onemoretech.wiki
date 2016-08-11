@@ -22,4 +22,4 @@ The main reason cited for the change was improved security. But there was certai
 
 The [Department of Defense](http://www.defense.gov/) has a page on using open source entitled simply “[FOSS](http://www.defenselink.mil/cio-nii/sites/oss/index.shtml)” (the common abbreviation for “Free Open Source Software”). Recently the DoD CIO’s office issued [The Memo](http://www.defenselink.mil/cio-nii/sites/oss/2009OSS.pdf), a brief “clarification” of department policy encouraging the use of open source software.
 
-More news about U.S. government adoption of open source can be found over at [Open Source for America](http://opensourceforamerica.org/) (OSFA).
+More news about U.S. government adoption of open source can be found over at [Open Source for America](http://opensourceforamerica.org/) (OSFA).Copyright 2004-2016 Philip Lembo

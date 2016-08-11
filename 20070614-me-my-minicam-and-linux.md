@@ -56,4 +56,4 @@ Boom. Starts echoing back to me:
 
 Well, you get the idea. Still running as I write this. Plan to let it wind out overnight. Tommorrow I’ll begin looking at how to run all this video through an editor and put together some nice, topical, movies. After that it’s on to figuring out how to build my own DVD with menus fit for sending to grandpa.
 
-For now, time for lights out.
+For now, time for lights out.Copyright 2004-2016 Philip Lembo

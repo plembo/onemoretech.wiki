@@ -24,4 +24,4 @@ Finally it hit me. Living in one of the largest concentrations of tech talent in
 
 Something to think about.
 
-![Wake County EMS Ambulance](/wp-content/images/wakeems.jpg)
+![Wake County EMS Ambulance](/wp-content/images/wakeems.jpg)Copyright 2004-2016 Philip Lembo

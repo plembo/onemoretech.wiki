@@ -181,4 +181,4 @@ This is for a home install of [phpldapadmin](http://phpldapadmin.sourceforge.net
        phpLDAPadmin to forego some "fancy" features to conserve bandwidth. */
     // $ldapservers->SetValue($i,'server','low_bandwidth',false);
     	
-    /* Default password hashing algorithm. One of md5, ssha, sha, md5crpyt, smd5,
+    /* Default password hashing algorithm. One of md5, ssha, sha, md5crpyt, smd5,Copyright 2004-2016 Philip Lembo

@@ -15,4 +15,4 @@ post_type: post
 To count the number of files in a directory and it’s subdirectories, do this:
 
 `find . -type f | wc -l  
-`
+`Copyright 2004-2016 Philip Lembo

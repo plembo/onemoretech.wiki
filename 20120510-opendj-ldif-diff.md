@@ -93,4 +93,4 @@ Clearly this difference is the result of treating every attribute as multi-value
     -V, --version
         Display Directory Server version information
     -?, -H, --help
-        Displays this usage information
+        Displays this usage informationCopyright 2004-2016 Philip Lembo

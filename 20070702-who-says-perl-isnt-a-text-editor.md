@@ -62,4 +62,4 @@ P.S.: If you ever find yourself in need of just stripping blank lines in a file,
 you can try this little regex: 
     
     
-    perl -pi -e 's/^n$//g' filename.ldif
+    perl -pi -e 's/^n$//g' filename.ldifCopyright 2004-2016 Philip Lembo

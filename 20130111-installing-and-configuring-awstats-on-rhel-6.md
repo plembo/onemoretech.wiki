@@ -95,4 +95,4 @@ The script should kick back something like the following:
 
 #### Testing
 
-Test by going to the awstats url for your site. For example: <http://www.example.com/awstats/awstats.pl?config=www.example.com>
+Test by going to the awstats url for your site. For example: <http://www.example.com/awstats/awstats.pl?config=www.example.com>Copyright 2004-2016 Philip Lembo

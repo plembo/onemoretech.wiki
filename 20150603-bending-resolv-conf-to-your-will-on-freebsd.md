@@ -19,4 +19,4 @@ Restarted my FreeBSD machine's network interfaces today and lost all my IPv4 DNS
     name_servers="172.16.6.1 208.67.222.222 208.67.222.220"
     
 
-Running "resolvconf -u" as root resulted in my /etc/resolv.conf being updated. I then did a "service netif restart" to recycle networking and confirm that everything would survive a reboot.
+Running "resolvconf -u" as root resulted in my /etc/resolv.conf being updated. I then did a "service netif restart" to recycle networking and confirm that everything would survive a reboot.Copyright 2004-2016 Philip Lembo

@@ -50,4 +50,4 @@ Output looks like this:
     http://msnbcpod.vo.llnwd.net/l1/video/podcast/pdv_nn_netcast_m4v-06-11-2012-170036.m4v
     
 
-One thing I'd like to do with this is find a way to automate creating external link objects in [mediatomb](http://mediatomb.cc/), the upnp media server software I run at home. All I need now is an example of how to create such an object via mediatomb's javascript api.
+One thing I'd like to do with this is find a way to automate creating external link objects in [mediatomb](http://mediatomb.cc/), the upnp media server software I run at home. All I need now is an example of how to create such an object via mediatomb's javascript api.Copyright 2004-2016 Philip Lembo

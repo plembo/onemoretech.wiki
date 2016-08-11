@@ -45,4 +45,4 @@ Just the code, and only the code.  Here's the script. For Red Hat Enterprise and
             echo "Usage: $0 { start | stop }"
             exit 1
             ;;
-    esac
+    esacCopyright 2004-2016 Philip Lembo

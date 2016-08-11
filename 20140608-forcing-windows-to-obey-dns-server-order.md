@@ -24,4 +24,4 @@ Then add the following REG_DWORD key and value:
     ServerPriorityTimeLimit 0
     
 
-Although the relevant [support article (Q320760)](http://support.microsoft.com/default.aspx?scid=kb;en-us;320760) refers to Windows XP, this hack also works for Windows 7.
+Although the relevant [support article (Q320760)](http://support.microsoft.com/default.aspx?scid=kb;en-us;320760) refers to Windows XP, this hack also works for Windows 7.Copyright 2004-2016 Philip Lembo

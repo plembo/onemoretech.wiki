@@ -12,4 +12,4 @@ post_type: post
 
 # Gnome File Manager (Nautilus) progress indicator
 
-Really like the pie chart paradigm, especially when working with media that has slower read/write speeds (cheap USB sticks and phone SD cards). ![nautilus-progress](https://onemoretech.files.wordpress.com/2016/05/nautilus-progress.png)
+Really like the pie chart paradigm, especially when working with media that has slower read/write speeds (cheap USB sticks and phone SD cards). ![nautilus-progress](https://onemoretech.files.wordpress.com/2016/05/nautilus-progress.png)Copyright 2004-2016 Philip Lembo

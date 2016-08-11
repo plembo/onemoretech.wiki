@@ -41,4 +41,4 @@ v4l1_compat 16069 1 videodev
 v4l2_common 24385 1 videodev  
 `
 
-Since the utilities available on the gspca website wouldn’t compile for me, I installed xawtv from Dag’s repository an was able to verify the webcam was now working.
+Since the utilities available on the gspca website wouldn’t compile for me, I installed xawtv from Dag’s repository an was able to verify the webcam was now working.Copyright 2004-2016 Philip Lembo

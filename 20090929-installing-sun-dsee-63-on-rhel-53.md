@@ -104,4 +104,4 @@ Keep in mind that other Java applications may already be using the standard serv
 
 ### Reconfiguring via the DSCC
 
-Once the DSCC is up and running you can go in and register new or existing directory server instances and arrange them into server groups. The full range of operational tasks can be performed through the console, including backup and restore, importing and exporting data, changing parameters like logfile permissions, listening ports, schema elements and access controls.
+Once the DSCC is up and running you can go in and register new or existing directory server instances and arrange them into server groups. The full range of operational tasks can be performed through the console, including backup and restore, importing and exporting data, changing parameters like logfile permissions, listening ports, schema elements and access controls.Copyright 2004-2016 Philip Lembo

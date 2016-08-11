@@ -85,4 +85,4 @@ Note that for now at least I have not enabled “ldap sync” to maintain both S
 
 What I’m really interested in in synching the Samba and UNIX passwords. Previously I was running FreeBSD 4.x, which does not support PAM (Pluggable Authentication Modules), a critical part of that feature.
 
-Now that I’ve moved everything to FreeBSD 5.2, I’m going to be researching how to configure PAM for this purpose. For now, I’ll continue to maintain the 3 different passwords independantly, using native tools (passwd for UNIX, ldappasswd for LDAP and smbpasswd).
+Now that I’ve moved everything to FreeBSD 5.2, I’m going to be researching how to configure PAM for this purpose. For now, I’ll continue to maintain the 3 different passwords independantly, using native tools (passwd for UNIX, ldappasswd for LDAP and smbpasswd).Copyright 2004-2016 Philip Lembo

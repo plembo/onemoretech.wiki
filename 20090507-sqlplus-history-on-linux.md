@@ -30,4 +30,4 @@ If you’ve symlinked your sqlplus executable to /usr/bin or /usr/local/bin from
 
 and an up arrow will recall any sqlplus command issued from that point forward.
 
-Some references [here](http://kb.dbatoolz.com/tp/642.sqlplus_-__rlwrap__readline_wrapper_history_line_completion.html).
+Some references [here](http://kb.dbatoolz.com/tp/642.sqlplus_-__rlwrap__readline_wrapper_history_line_completion.html).Copyright 2004-2016 Philip Lembo

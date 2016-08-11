@@ -34,4 +34,4 @@ Make script executable by all (chmod ugo+x xmind). 3\. Link script to /usr/local
     StartupNotify=true
     
 
-Note that all configuration and data files will be created under /opt/xmind/XMind_Linux_64bit, so make sure this directory is read/write for any user (or user group) you want to run it. When time permits I'll try to figure out how to get the configs and data into my home directory -- but for now this will have to do.
+Note that all configuration and data files will be created under /opt/xmind/XMind_Linux_64bit, so make sure this directory is read/write for any user (or user group) you want to run it. When time permits I'll try to figure out how to get the configs and data into my home directory -- but for now this will have to do.Copyright 2004-2016 Philip Lembo

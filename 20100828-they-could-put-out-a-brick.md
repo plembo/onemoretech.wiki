@@ -16,4 +16,4 @@ Learned a new term today, “sheeple”. Speaking of sheeple…
 
 [Iphone4 vs HTC Evo - “The Safe for Work Version”](http://www.youtube.com/watch?v=X_mWknXAJrc&feature=related)
 
-Embed after the jump.
+Embed after the jump.Copyright 2004-2016 Philip Lembo

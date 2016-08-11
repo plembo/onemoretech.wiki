@@ -22,4 +22,4 @@ That means putting **about:config** in the navigation window and then clicking "
     browser.download.useToolkitUI
     
 
-Finally, click on it to toggle the value to "true". Of course all of this begs the question of why the developers didn't just supply a checkbox on the more human-friendly configuration screens under Edit... Preferences. It's not like screen real estate costs them anything. Other than their pride, that is.
+Finally, click on it to toggle the value to "true". Of course all of this begs the question of why the developers didn't just supply a checkbox on the more human-friendly configuration screens under Edit... Preferences. It's not like screen real estate costs them anything. Other than their pride, that is.Copyright 2004-2016 Philip Lembo

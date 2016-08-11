@@ -118,4 +118,4 @@ Here is the dsconfig syntax to accomplish the same result:
     -n
     
 
-See my [OpenDJ Cheat Sheet](http://onemoretech.wordpress.com/2012/03/29/opendj-cheat-sheet/) for more info on using the dsconfig commands.
+See my [OpenDJ Cheat Sheet](http://onemoretech.wordpress.com/2012/03/29/opendj-cheat-sheet/) for more info on using the dsconfig commands.Copyright 2004-2016 Philip Lembo

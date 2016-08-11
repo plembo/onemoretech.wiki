@@ -43,4 +43,4 @@ Remove the volume group:
       Volume group "vg1" successfully removed
     
 
-Once this was done I was able to proceed with stopping and dismantling the array, a process described in [Removing a Linux software raid array.
+Once this was done I was able to proceed with stopping and dismantling the array, a process described in [Removing a Linux software raid array.Copyright 2004-2016 Philip Lembo

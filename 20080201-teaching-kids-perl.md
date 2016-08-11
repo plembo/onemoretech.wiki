@@ -37,4 +37,4 @@ Some interesting comments:
 
 One of the resources listed among the posts was MIT’s [How to Design Programs](http://htdp.org/), which looks like a very comprehensive resource for teaching programming theory in upper elementary/high school grades.
 
-As for books, I personally think that Randall Schwartz’s [Learning Perl](http://www.oreilly.com/catalog/learnperl4/) is terrific. For younger students the material there will obviously need modification, but then we need to leave _something_ for the professional primary and secondary educators to do…
+As for books, I personally think that Randall Schwartz’s [Learning Perl](http://www.oreilly.com/catalog/learnperl4/) is terrific. For younger students the material there will obviously need modification, but then we need to leave _something_ for the professional primary and secondary educators to do…Copyright 2004-2016 Philip Lembo

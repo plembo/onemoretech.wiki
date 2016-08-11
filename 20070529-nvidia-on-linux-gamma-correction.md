@@ -22,4 +22,4 @@ Installation of the latest binary package went smoothly, but when I fired up the
 
 Over the next few hours, until around 2 AM, I kept at it. Googling around to no avail. Then I noticed that xvinfo was returning squat, which mean that xv wasn’t loading. Since the xorg.conf that anaconda built during the original CentOS setup was pretty sparse (it only had “Load glx”).
 
-Anyway, I discovered that by adding “Load extmod” xv came up and at the same time the controls for brightness, contrast and gamma now magically appeared in the Nvidia gui. I also put in Load lines for dbe, type1 and freetype.
+Anyway, I discovered that by adding “Load extmod” xv came up and at the same time the controls for brightness, contrast and gamma now magically appeared in the Nvidia gui. I also put in Load lines for dbe, type1 and freetype.Copyright 2004-2016 Philip Lembo

@@ -26,4 +26,4 @@ You get the idea. Then copy the list to the other server and run yum with this s
     yum install `cat pkg-list.txt`
     
 
-Pretty neat, eh? (sorry, just practicing my Canadian English)
+Pretty neat, eh? (sorry, just practicing my Canadian English)Copyright 2004-2016 Philip Lembo

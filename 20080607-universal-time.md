@@ -20,4 +20,4 @@ The world would be far simpler and rational if we could get everyone to just sta
 
 Of course I won’t be taking the first step here at home anytime soon. My “users” here at the house would raise a ruckus if I made that kind of change unilaterally.
 
-I am, however, thinking about replacing the bathroom scale with one that reports your weight in kilograms …
+I am, however, thinking about replacing the bathroom scale with one that reports your weight in kilograms …Copyright 2004-2016 Philip Lembo

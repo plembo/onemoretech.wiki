@@ -60,4 +60,4 @@ This is the latest (1.2.2) version of [phpldapadmin](http://phpldapadmin.sourcef
     $servers->setValue('server','custom_attrs',array('nsRoleDN','nsRole','nsAccountLock'));
     $servers->setValue('server','force_may',array('uidNumber','gidNumber','sambaSID'));
     
-    ?>
+    ?>Copyright 2004-2016 Philip Lembo

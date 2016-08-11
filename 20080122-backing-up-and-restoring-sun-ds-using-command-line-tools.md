@@ -75,4 +75,4 @@ So, to restore the master user database in production you would issue (note I am
 
 It is important to note that while a binary restore of the database will recover indexing done to the database, an LDIF restore will not. After an LDIF restore indexes will need to be recreated.
 
-After doing an LDIF restore make sure to start the directory instance using `start-slapd`.
+After doing an LDIF restore make sure to start the directory instance using `start-slapd`.Copyright 2004-2016 Philip Lembo

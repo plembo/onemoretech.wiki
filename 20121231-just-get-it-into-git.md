@@ -97,4 +97,4 @@ Change the "description" text to something "descriptive" (not really necessary b
     echo "ldapadmin project repo" > description
     
 
-Now on to the doc to discover the _right_ way to do it...
+Now on to the doc to discover the _right_ way to do it...Copyright 2004-2016 Philip Lembo

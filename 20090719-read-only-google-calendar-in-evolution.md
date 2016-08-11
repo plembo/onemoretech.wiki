@@ -24,4 +24,4 @@ Here’s how to set up read-only access to Google Calendar from within Evolution
 
 3\. Give the calendar a name (”Google Calendar”?) , add your Google ID (full gmail address) as the username, and click OK to create the calendar.
 
-4\. Select the new calendar object for viewing and switch to a view (like “Show one week”) that’s most likely to show a bunch of entries that are up on Google but not in any of your local Evolution calendars.
+4\. Select the new calendar object for viewing and switch to a view (like “Show one week”) that’s most likely to show a bunch of entries that are up on Google but not in any of your local Evolution calendars.Copyright 2004-2016 Philip Lembo

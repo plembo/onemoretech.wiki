@@ -14,4 +14,4 @@ post_type: post
 
 [Red Hat](http://www.redhat.com) has once again shown itself to be a leader in the Linux community. While government and business here in the States may still be captive to proprietary, “closed source”, software that isn’t the case in Europe. As a result, open source companies have been steadily building their business there, and saving taxpayers untold millions. In the latest case, those millions are measured in Italian lire.
 
-> RALEIGH, N.C.–(BUSINESS WIRE)–Red Hat (NYSE: RHT), the world
+> RALEIGH, N.C.–(BUSINESS WIRE)–Red Hat (NYSE: RHT), the worldCopyright 2004-2016 Philip Lembo

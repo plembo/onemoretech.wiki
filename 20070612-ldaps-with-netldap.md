@@ -49,4 +49,4 @@ This script is an example of how to make an LDAP over SSL connection. LDAPS requ
     	
     __END__;
 
-`
+`Copyright 2004-2016 Philip Lembo

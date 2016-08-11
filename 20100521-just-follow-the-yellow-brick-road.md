@@ -29,4 +29,4 @@ Oracle Identity Federation with Fedlet
 
 We don’t need no stinkin’ RDBMS backed directory servers.!
 
-![odsee_blurb.png](http://eldapo.lembobrothers.com/wp-content/images/odsee_blurb.png)
+![odsee_blurb.png](http://eldapo.lembobrothers.com/wp-content/images/odsee_blurb.png)Copyright 2004-2016 Philip Lembo

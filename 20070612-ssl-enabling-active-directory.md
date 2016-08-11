@@ -86,4 +86,4 @@ Once the above steps are completed, reboot the DC system to make the change effe
 You can also test the SSL connection using the `ldapsearch` utility. Before doing this, copy the CA’s certificate to the local filesystem (I use a system-wide location of `/etc/ssl`, you could also use the default `/etc/openldap/cacerts`) and configure `ldap.conf` to include the full path to this cert in the `TLS_CACERT` directive (e.g. `TLS_CACERT /etc/ssl/myca.pem`). Once you’ve disposed of these preliminaries, try the following command:
 
 ` ldapsearch -x -H ldaps://dc01.test.mydomain.com  
--D "cn=administrator,cn=users,dc=test,dc=mydomain,dc=com
+-D "cn=administrator,cn=users,dc=test,dc=mydomain,dc=comCopyright 2004-2016 Philip Lembo

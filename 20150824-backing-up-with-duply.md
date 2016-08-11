@@ -77,4 +77,4 @@ Restoring to somewhere other than the original location is done like
     duply {profile-name} restore [new-location]
     
 
-In my environment a cron job has been set up on my servers and workstation to run a duply backup once a week. Of course now that I have a working Linux backup solution, the next step is to find as compelling a choice for Windows. NOTES: I am still trying to determine the best way to backup a laptop running duply would be, at least one other than running the script every 15 minutes.
+In my environment a cron job has been set up on my servers and workstation to run a duply backup once a week. Of course now that I have a working Linux backup solution, the next step is to find as compelling a choice for Windows. NOTES: I am still trying to determine the best way to backup a laptop running duply would be, at least one other than running the script every 15 minutes.Copyright 2004-2016 Philip Lembo

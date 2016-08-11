@@ -18,4 +18,4 @@ Long after I’ve logged in and been doing useful things with the Linux machine 
 
 Meanwhile, I’ve got my daily check-in with the team and have only read through 3 overnight e-mails.
 
-Thanks, Steve Ballmer.
+Thanks, Steve Ballmer.Copyright 2004-2016 Philip Lembo

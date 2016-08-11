@@ -92,4 +92,4 @@ Because this runs on my desktop at work, I wanted to run it as a daemon. To make
     exit $RETVAL
     
 
-`
+`Copyright 2004-2016 Philip Lembo

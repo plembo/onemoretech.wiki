@@ -42,4 +42,4 @@ This should result in later console sessions showing:
     
     
     [myuser@test1 ~]$ node --version
-    v0.10.28
+    v0.10.28Copyright 2004-2016 Philip Lembo

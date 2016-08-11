@@ -20,4 +20,4 @@ Make this a petition and sign me up! And then this:
 
 > Authored by: Anonymous on Friday, August 17 2012 @ 06:50 PM EDT What a blow to the ego it would be if Judge Alsup decided there was no need to further pursue this inquiry, as "The lone identified journalist for hire produced no descernable influence or effect." Mr. Mueller might prefer to be jailed for a week or something. 
 
-Ouch! That would really hurt, wouldn't it?
+Ouch! That would really hurt, wouldn't it?Copyright 2004-2016 Philip Lembo

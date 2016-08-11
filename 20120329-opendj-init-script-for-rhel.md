@@ -74,4 +74,4 @@ The "-u" option sets the name of the user you want the server to run as. Once yo
       echo "Usage:  $0 { start | stop | restart }"
       exit 1
       ;;
-    esac
+    esacCopyright 2004-2016 Philip Lembo

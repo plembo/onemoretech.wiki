@@ -22,4 +22,4 @@ A variation on this would be to strip the executable bit from all files in a tre
     
     find /data/code -name "*.php" -type f -exec chmod ugo-x {} ;
 
-These techniques can come in handy when repairing directory permissioning that has been botched up through carelessness or panic, or in revising permissions to allow or deny access as needed.
+These techniques can come in handy when repairing directory permissioning that has been botched up through carelessness or panic, or in revising permissions to allow or deny access as needed.Copyright 2004-2016 Philip Lembo

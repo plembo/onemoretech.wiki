@@ -22,4 +22,4 @@ There are also changes for Nunavut/Resolute, Cuba and Turkey in there.
 
 I wonder if this will require another gigabyte patch from Oracle.
 
-(I wish I was joking about that last one)
+(I wish I was joking about that last one)Copyright 2004-2016 Philip Lembo

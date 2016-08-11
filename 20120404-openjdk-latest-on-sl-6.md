@@ -44,4 +44,4 @@ and has been installed with the following link in the alternatives subsystem:
     
     /etc/alternatives/libjavaplugin.so.x86_64
 
-I guess now I've gone and spoiled the surprise. Sorry. Not going to get into the whole "is OpenJDK binary compatible with Oracle Java" thing here. There are still some differences that can ruin your whole day. Let's just say that for now I wouldn't run WebLogic 11g on OpenJDK (maybe ever). Open source stuff needs to be approached on a case by case basis.
+I guess now I've gone and spoiled the surprise. Sorry. Not going to get into the whole "is OpenJDK binary compatible with Oracle Java" thing here. There are still some differences that can ruin your whole day. Let's just say that for now I wouldn't run WebLogic 11g on OpenJDK (maybe ever). Open source stuff needs to be approached on a case by case basis.Copyright 2004-2016 Philip Lembo

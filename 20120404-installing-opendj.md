@@ -201,4 +201,4 @@ Check the [[OpenDJ Cheat Sheet]] for more details on performing the procedures d
 
 #### Add Custom Schema
 
-Add any 99-user.ldif custom schema to directory.
+Add any 99-user.ldif custom schema to directory.Copyright 2004-2016 Philip Lembo

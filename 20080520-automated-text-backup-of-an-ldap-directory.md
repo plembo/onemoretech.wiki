@@ -169,4 +169,4 @@ Notice that in each case I’ve established a backup directory/folder to store t
 
 Using a config file helps secure sensitive data like passwords while allowing the main script to be readable by all for troubleshooting purposes. It also permits you to standardize the script and drive host-by-host changes through the config file — which is where configuration info belongs.
 
-Oh yes, and as an added bonus I’ve thrown in a subroutine that automatically deletes any backups that are 10 days old or more.
+Oh yes, and as an added bonus I’ve thrown in a subroutine that automatically deletes any backups that are 10 days old or more.Copyright 2004-2016 Philip Lembo

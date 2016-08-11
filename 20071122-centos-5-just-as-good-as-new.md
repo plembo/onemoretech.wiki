@@ -32,4 +32,4 @@ As for a general purpose media player that can read other proprietary formats, I
 
 All in all the whole experience of returning to CentOS has been a fairly pleasant one. If I get some time over this long weekend I may take a shot at rebuilding the house laptop as well, although that will depend on whether I can get some free time on it.
 
-**Update:** I recently switch from `vlc` to `xine` due to a cascade of library issues that came with recent updates to RHEL/CentOS 5. While I still prefer the former, there comes a time every so often that you just get tired of spitting in the wind.
+**Update:** I recently switch from `vlc` to `xine` due to a cascade of library issues that came with recent updates to RHEL/CentOS 5. While I still prefer the former, there comes a time every so often that you just get tired of spitting in the wind.Copyright 2004-2016 Philip Lembo

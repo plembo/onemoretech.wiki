@@ -202,4 +202,4 @@ Here’s the listing:
     /var/www/drupal-5.23/modules/profile/profile.module
     /var/www/drupal-5.23/modules/search
     /var/www/drupal-5.23/modules/search/search.css
-    /var/www/drupal-5.23/modules/search/search.info
+    /var/www/drupal-5.23/modules/search/search.infoCopyright 2004-2016 Philip Lembo

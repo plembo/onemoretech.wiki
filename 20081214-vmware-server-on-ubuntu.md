@@ -49,4 +49,4 @@ Both VMware and X got a restart for good measure (restart X with the traditional
 
 **Note**: Any change to /etc/vmware/config will get overwritten the next time vmware-config.pl is run (e.g. when reconfiguring after a kernel update), so be sure to restore this setting in that event.
 
-This last tip came from [here](http://www.yellow-bricks.com/2008/11/19/vmware-workstation-ubuntu-ctrl-alt-ins-not-working/). Another, more extended discussion with comments, can be found [here](http://nthrbldyblg.blogspot.com/2008/06/vmware-and-fubar-keyboard-effect.html).
+This last tip came from [here](http://www.yellow-bricks.com/2008/11/19/vmware-workstation-ubuntu-ctrl-alt-ins-not-working/). Another, more extended discussion with comments, can be found [here](http://nthrbldyblg.blogspot.com/2008/06/vmware-and-fubar-keyboard-effect.html).Copyright 2004-2016 Philip Lembo

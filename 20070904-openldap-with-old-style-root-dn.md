@@ -28,4 +28,4 @@ objectclass: top
 objectclass: organization  
 o: Example `
 
-Notice that there is no ‘c’ attribute or value in the body of the entry. Under the “standard” organization schema (contained in core.schema) countryName or ‘c’ is not an allowed attribute. The attribute _may_ be used in a distinguished name, however. DN values are not subject to the schema in the same ways as other attributes within an entry.
+Notice that there is no ‘c’ attribute or value in the body of the entry. Under the “standard” organization schema (contained in core.schema) countryName or ‘c’ is not an allowed attribute. The attribute _may_ be used in a distinguished name, however. DN values are not subject to the schema in the same ways as other attributes within an entry.Copyright 2004-2016 Philip Lembo

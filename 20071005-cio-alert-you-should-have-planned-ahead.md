@@ -28,4 +28,4 @@ Here’s the kicker. There really is only one way out, remote hosting. After yea
 > 
 > Which, by the way, was the problem in the first place. 
 
-Another way of saying, it’s too late. You’re screwed. Have a nice day!
+Another way of saying, it’s too late. You’re screwed. Have a nice day!Copyright 2004-2016 Philip Lembo

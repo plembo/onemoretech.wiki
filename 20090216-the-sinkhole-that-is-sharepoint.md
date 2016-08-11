@@ -34,4 +34,4 @@ The SharePoint approach becomes a real problem when taken to it’s natural end,
 
 I sometimes think that most SharePoint users would be just as happy with a WebDAV share or two (or three or four…). The whole website edifice seems superfluous to the basic use to which they put it. And WebDAV can be deployed without paying for licenses to cover all your users.
 
-For those IT departments that just _must_ spend real money (as opposed to the internal allocation of salaried employee hours) on whatever solution they implement, there’s always [Alfresco](http://www.alfresco.com) or Atlassian’s [Confluence](http://www.atlassian.com/software/confluence/). Both use J2EE rather than PHP (MediaWiki), Python (MoinMoin), or Perl (Slash).
+For those IT departments that just _must_ spend real money (as opposed to the internal allocation of salaried employee hours) on whatever solution they implement, there’s always [Alfresco](http://www.alfresco.com) or Atlassian’s [Confluence](http://www.atlassian.com/software/confluence/). Both use J2EE rather than PHP (MediaWiki), Python (MoinMoin), or Perl (Slash).Copyright 2004-2016 Philip Lembo

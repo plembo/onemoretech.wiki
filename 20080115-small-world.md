@@ -20,4 +20,4 @@ A short time later, he discovered he had brain cancer. You can read his whole st
 
 It’s routine in these kinds of situations to marvel about how brave someone with Don’s medical problems is, and how we need to keep him in our prayers. It’s another thing when the person _requests prayer_:
 
-> I hate to be a broken record, but I need prayer. Many of you have probably seen that my daughter Megan set up a prayer vigil for me. If you want to sign up and can I would love that, but I understand that even a 5 minute commitment a day is a lot. I also know that you don
+> I hate to be a broken record, but I need prayer. Many of you have probably seen that my daughter Megan set up a prayer vigil for me. If you want to sign up and can I would love that, but I understand that even a 5 minute commitment a day is a lot. I also know that you donCopyright 2004-2016 Philip Lembo

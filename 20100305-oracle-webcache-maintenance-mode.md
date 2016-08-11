@@ -20,4 +20,4 @@ First, make yourself a nice maintenance.html page and stick it under $ORACLE_HOM
 
 Finally, open up Origin Servers in the Manager console and select DISABLED in the Routing field. This will cause the server to deliver that new network error page you designed.
 
-See the WebCache doc [here](http://download-west.oracle.com/docs/cd/B14099_19/caching.1012/b14046/basics.htm) for more.
+See the WebCache doc [here](http://download-west.oracle.com/docs/cd/B14099_19/caching.1012/b14046/basics.htm) for more.Copyright 2004-2016 Philip Lembo

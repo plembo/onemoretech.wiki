@@ -71,4 +71,4 @@ Here's the companion mod_deflate configuration for the same site (in the file /e
       DeflateBufferSize 8096
       DeflateCompressionLevel 9
       DeflateMemLevel 9
-      DeflateWindowSize 15
+      DeflateWindowSize 15Copyright 2004-2016 Philip Lembo

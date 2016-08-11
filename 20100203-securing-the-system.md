@@ -26,4 +26,4 @@ If I were still in my twenties without the responsibility of a mortgage and the 
 
 Here’s [Marcus Ranum](http://www.ranum.com/) last November at TEDx, explaining the importance of software security.
 
-> The idea behind this talk has been in the back of my mind for the better part of a decade, ever since I started looking closely at FTP, and wondering “if the guys who coded that knew it’d be around for this long, would they have done it differently?”
+> The idea behind this talk has been in the back of my mind for the better part of a decade, ever since I started looking closely at FTP, and wondering “if the guys who coded that knew it’d be around for this long, would they have done it differently?”Copyright 2004-2016 Philip Lembo

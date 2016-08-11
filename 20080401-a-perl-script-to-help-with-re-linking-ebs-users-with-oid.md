@@ -169,4 +169,4 @@ To avoid having to use [the sqlplus procedure](http://eldapo.lembobrothers.com/2
     	
     __END__;
 
-`
+`Copyright 2004-2016 Philip Lembo

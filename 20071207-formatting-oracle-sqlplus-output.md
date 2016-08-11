@@ -30,4 +30,4 @@ OK. So I know there is a fine art to formatting reports using sqlplus, but I’m
     SQL>
     
 
-The hardest thing about this article was figuring out how to display a literal “&gt;” in the examples. Thanks to the people over at the [Web Design Group](http://htmlhelp.com/) for [this](http://htmlhelp.com/reference/html40/entities/) handy set of charts.
+The hardest thing about this article was figuring out how to display a literal “&gt;” in the examples. Thanks to the people over at the [Web Design Group](http://htmlhelp.com/) for [this](http://htmlhelp.com/reference/html40/entities/) handy set of charts.Copyright 2004-2016 Philip Lembo

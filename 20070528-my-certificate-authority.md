@@ -40,4 +40,4 @@ To create a decrypted version of the key, all you have to do is issue a:
 
 openssl rsa -in newkey.pem -out hostkey.pem
 
-Which will decrypt the “newkey.pem” made by CA and create a new, decrypted, version called “hostkey.pem”. When configuring software that uses the certificate and key files, use the decrypted key file to allow services to start up without prompting for a key password.
+Which will decrypt the “newkey.pem” made by CA and create a new, decrypted, version called “hostkey.pem”. When configuring software that uses the certificate and key files, use the decrypted key file to allow services to start up without prompting for a key password.Copyright 2004-2016 Philip Lembo

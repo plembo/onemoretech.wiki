@@ -34,4 +34,4 @@ Many of the same parameters can be reconfigured in each individual search object
 
 ![](/wp-content/images/apachedssearch-231x300.png)
 
-About the only thing I don’t like about ADS is it’s default behavior of forcing you to create a timestamped object for each new search. After doing this a couple of times I realized I could just create my own default object (dubbed “unnamed”) and just change the properties for subsequent searches. Of course there are a lot of people for whom the default behavior will be a helpful mechanism to record common queries for later reuse (this is how I set up a standard schema query).
+About the only thing I don’t like about ADS is it’s default behavior of forcing you to create a timestamped object for each new search. After doing this a couple of times I realized I could just create my own default object (dubbed “unnamed”) and just change the properties for subsequent searches. Of course there are a lot of people for whom the default behavior will be a helpful mechanism to record common queries for later reuse (this is how I set up a standard schema query).Copyright 2004-2016 Philip Lembo

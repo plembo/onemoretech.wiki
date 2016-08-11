@@ -218,4 +218,4 @@ Pretty impressive, if you ask me. So much so that I'm about to post the longest 
     for my $ver ( keys %cf_defaults ) {
         for my $mpm ( keys %{$cf_defaults{$ver}} ) {
             for my $el ( keys %{$cf_defaults{$ver}{$mpm}} ) {
-                $cf_read{$ver}{$mpm}{$el} = $cf_defaults{$ver}{$mpm}{$el};
+                $cf_read{$ver}{$mpm}{$el} = $cf_defaults{$ver}{$mpm}{$el};Copyright 2004-2016 Philip Lembo

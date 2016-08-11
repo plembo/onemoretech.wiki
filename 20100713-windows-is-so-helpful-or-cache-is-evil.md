@@ -36,4 +36,4 @@ There’s a third procedure I just discovered today, [posted](http://www.computi
 3\. Type interface and hit Enter. The prompt will then say netsh interface>.  
 4\. Type ip and hit Enter. The Prompt will read netsh interface ip>.  
 5\. Finally type reset tcplog.txt. It will then dump and rebuild TCP/IP.  
-6\. Type quit and hit Enter to exit the netsh interface ip> prompt.
+6\. Type quit and hit Enter to exit the netsh interface ip> prompt.Copyright 2004-2016 Philip Lembo

@@ -51,4 +51,4 @@ Additional Note: Just today I found I needed a way to efficiently filter out all
 
 `
 
-The result is that anything but [A-z] or [0-9] gets nuked. Which is A Good Thing ™ when you’re talking about user ID values.
+The result is that anything but [A-z] or [0-9] gets nuked. Which is A Good Thing ™ when you’re talking about user ID values.Copyright 2004-2016 Philip Lembo

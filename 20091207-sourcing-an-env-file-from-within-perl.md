@@ -27,4 +27,4 @@ There’s lots of suggested solutions for this one all over the Internet. But th
 
 What this snippet does is set up an “-env” switch (defined by the “-s” option) that consists of the results flowing from the sourcing of $envfile. The “unless $env” prevents the script from going into an infinite loop. If you use the “strict” pragma, be sure to place this eval statement (and anything it depends on) above “use strict;”. Very clever, and something I could never have thought up on my own.
 
-[Here’s](http://www.perlmonks.org/?node_id=291862) a different approach that requires some heavier lifting.
+[Here’s](http://www.perlmonks.org/?node_id=291862) a different approach that requires some heavier lifting.Copyright 2004-2016 Philip Lembo

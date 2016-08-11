@@ -197,4 +197,4 @@ Following is a complete, working, example config.php. This configuration has bee
     *********************************************/
     	
     /*Usethisarraytomapattributenamestouserfriendlynames.Forexample,if
-    youdon'twanttosee"facsimileTelephoneNumber"butrather"Fax".*/
+    youdon'twanttosee"facsimileTelephoneNumber"butrather"Fax".*/Copyright 2004-2016 Philip Lembo

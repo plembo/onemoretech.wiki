@@ -16,4 +16,4 @@ I'm sorry, I just can't help myself. For those of you who weren't around in 1968
 
 > When he tired of official reports and memoranda and minutes, he would plug his foolscap-sized Newspad into the ship’s information circuit and scan the latest reports from Earth. One by one he would conjure up the world’s major electronic papers.… Switching to the display unit’s short-term memory, he would hold the front page while he quickly searched the headlines and noted the items that interested him.… The postage-stamp-sized rectangle would expand until it neatly filled the screen and he could read it with comfort. When he had finished, he would flash back to the complete page and select a new subject for detailed examination.
 
-Arthur C. Clark, 2001: A Space Odyssey (1968). Whatever became of prior art, anyway? Or are the world's patent examiners just a bunch of "morans"?
+Arthur C. Clark, 2001: A Space Odyssey (1968). Whatever became of prior art, anyway? Or are the world's patent examiners just a bunch of "morans"?Copyright 2004-2016 Philip Lembo

@@ -24,4 +24,4 @@ It turned out that for some reason the software wasn’t incrementing the <NextR
 
 Anyway, going into `/etc/vmware/hostd/authorization.xml` and manually incrementing <NextRoleID> from 10 to 11 did the trick, and I was able to add users and roles with impunity after that.
 
-This problem is discussed in an archived article (originally in German) from [VMware Communities](http://communities.vmware.com/index.jspa) that you can read by going to [this link](http://66.102.9.104/translate_c?hl=en&sl=de&u=http://communities.vmware.com/message/987026&prev=/search%3Fq%3Dvmware%2Bnextroleid%26hl%3Den%26client%3Dfirefox-a%26rls%3Dorg.mozilla:en-US:official%26hs%3DaSD&usg=ALkJrhjocOLHirIV0HQ9ZRGuQmkGohBMag#987026).
+This problem is discussed in an archived article (originally in German) from [VMware Communities](http://communities.vmware.com/index.jspa) that you can read by going to [this link](http://66.102.9.104/translate_c?hl=en&sl=de&u=http://communities.vmware.com/message/987026&prev=/search%3Fq%3Dvmware%2Bnextroleid%26hl%3Den%26client%3Dfirefox-a%26rls%3Dorg.mozilla:en-US:official%26hs%3DaSD&usg=ALkJrhjocOLHirIV0HQ9ZRGuQmkGohBMag#987026).Copyright 2004-2016 Philip Lembo

@@ -67,4 +67,4 @@ alias ipv6 off
 
 NETWORKING_IPV6=yes
 
-3\. Reboot.
+3\. Reboot.Copyright 2004-2016 Philip Lembo

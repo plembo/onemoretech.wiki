@@ -83,4 +83,4 @@ My problem was that the doc for [Spreadsheet::ParseExcel](http://search.cpan.org
     	
     __END__;
 
-`
+`Copyright 2004-2016 Philip Lembo

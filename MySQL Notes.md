@@ -16,3 +16,4 @@ Results:
 0.9375 MB
 ```
 
+Copyright 2004-2016 Philip Lembo

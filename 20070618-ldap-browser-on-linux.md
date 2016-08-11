@@ -31,4 +31,4 @@ Then I run a symlink from the new lbe.sh to /usr/bin/lbe:
 
 `ln -s /opt/ldapbrowser/lbe.sh /usr/bin/lbe`
 
-Finally, I go and create an `.lbe` directory in my user’s home and copy `attributes.config` from `/opt/ldapbrowser` into it. I also run symlinks from `/opt/ldapbrowser/help` and `/opt/ldapbrowser/templates` into .lbe, so the resources in those directories will display properly.
+Finally, I go and create an `.lbe` directory in my user’s home and copy `attributes.config` from `/opt/ldapbrowser` into it. I also run symlinks from `/opt/ldapbrowser/help` and `/opt/ldapbrowser/templates` into .lbe, so the resources in those directories will display properly.Copyright 2004-2016 Philip Lembo

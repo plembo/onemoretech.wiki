@@ -18,4 +18,4 @@ I just installed the latest version of the [Webmin](http://webmin.com) web-based
 
 In addition to the expected controls for starting and stopping the server (which on my [CentOS](http://centos.org) system leverages the already installed Sys V style init scripts), it also lets you make basic changes to `slapd.conf` and generate TLS certificates. Additionally, there are Schema, Access Control and DIT (Directory Information Tree) editors and a Database browser. While the interface of the last is not quite as polished and full featured as available with [phpldapadmin](http://phpldapadmin.sourceforge.net/) it _is_ particularly handy for doing things like quickly creating or renaming objects. Any experienced LDAP administrator should not only find it easy to use, but may wind up preferring it for it’s simplicity.
 
-As a standard webmin module, LDAP Server can be installed over the web using the Webmin Modules tool in the Webmin Configuration group.
+As a standard webmin module, LDAP Server can be installed over the web using the Webmin Modules tool in the Webmin Configuration group.Copyright 2004-2016 Philip Lembo

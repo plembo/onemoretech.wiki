@@ -79,4 +79,4 @@ So what does a pfile look like? I’m glad you asked. Here’s the one I used to
 *.java_pool_size=62914560  
 *.pga_aggregate_target=136314880 
 
-Those last five lines are the ones that I needed to have set. The others were nls_length_semantics, qurery_rewrite_enabled and query_rewrite_integrity.
+Those last five lines are the ones that I needed to have set. The others were nls_length_semantics, qurery_rewrite_enabled and query_rewrite_integrity.Copyright 2004-2016 Philip Lembo

@@ -24,4 +24,4 @@ There is a how-to on [Integrating Mailman with a Swish e-search engine](http://w
 
 In addition to the aforementioned article, you may also want to look at [Listserv to Mailman Part 1.2: Installing Swish for Archive Searching](http://blog.anthonyrthompson.com/2010/02/listserv-to-mailman-installing-swish-for-archive-searching/), which does a good job of giving practical advice on how to address the major architectural issues. There’s a follow on article [here](http://blog.anthonyrthompson.com/2010/07/listserv-to-mailman-setting-up-archive-search/) on how to actually set up searching.
 
-(another resource on Swish is the venerable Linux Journal article, [How to Index Anything](http://www.linuxjournal.com/article/6652) by [Josh Rabinowitz](http://www.joshr.com/html/articles_by_joshr.html)).
+(another resource on Swish is the venerable Linux Journal article, [How to Index Anything](http://www.linuxjournal.com/article/6652) by [Josh Rabinowitz](http://www.joshr.com/html/articles_by_joshr.html)).Copyright 2004-2016 Philip Lembo

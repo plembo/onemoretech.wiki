@@ -72,4 +72,4 @@ The CentOS Directory Console (identical to the “389console”) is invoked with
 
 `centos-idm-console`
 
-![CentOS Directory Console](/wp-content/images/centosdsconsole-300x222.png)
+![CentOS Directory Console](/wp-content/images/centosdsconsole-300x222.png)Copyright 2004-2016 Philip Lembo

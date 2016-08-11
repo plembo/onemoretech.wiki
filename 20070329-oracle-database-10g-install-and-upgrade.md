@@ -61,4 +61,4 @@ Finally applied patch p5632264_10203_LINUX.zip, to settle remaining DST issues (
 
 Restarted the db and console.
 
-Set up [init script](http://eldapo.lembobrothers.com/2007/03/29/oracle-db-init-script-for-red-hat/) for db and used chkconfig to enable it.
+Set up [init script](http://eldapo.lembobrothers.com/2007/03/29/oracle-db-init-script-for-red-hat/) for db and used chkconfig to enable it.Copyright 2004-2016 Philip Lembo

@@ -50,4 +50,4 @@ Here’s a very basic example, ripped off from Red Hat’s script for OpenLDAP. 
           stop
           start
             ;;
-    esac
+    esacCopyright 2004-2016 Philip Lembo

@@ -76,4 +76,4 @@ Syntax to run is:
 
 For example:
 
-`SQL> @/tmp/make_ebs_user.sql`
+`SQL> @/tmp/make_ebs_user.sql`Copyright 2004-2016 Philip Lembo

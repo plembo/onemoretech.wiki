@@ -18,4 +18,4 @@ Like Sun Solaris, IBM AIX apparently implements it’s own weird build and defau
 
 So there. We’re even. No interoperability between UNIX systems supposedly all using the same open source components.
 
-More bullsh*t to deal with. Thanks Big Blue. I hope you choke on your own patchsets.
+More bullsh*t to deal with. Thanks Big Blue. I hope you choke on your own patchsets.Copyright 2004-2016 Philip Lembo

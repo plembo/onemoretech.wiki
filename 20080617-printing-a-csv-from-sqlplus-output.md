@@ -21,4 +21,4 @@ SQL> spool mylist.csv
 SQL> select USER_NAME||','||GUID from wwsec_person$;  
 `
 
-Not bad for a measly sysadmin, eh?
+Not bad for a measly sysadmin, eh?Copyright 2004-2016 Philip Lembo

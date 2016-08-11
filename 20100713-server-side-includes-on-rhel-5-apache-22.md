@@ -25,4 +25,4 @@ Here are the essentials that must be in httpd.conf (for the purpose of this exam
 
 Note that IncludesNoExec is used in the example, as the preferred option from a security standpoint. While Includes allows execution of CGI scripts, IncludesNoExec does not, and as a result exposes one less vector for attack. See [Security Tips - Apache HTTP Server: Server Side Includes](http://httpd.apache.org/docs/2.2/misc/security_tips.html#ssi) for more on the security considerations involved.
 
-Thanks to Patrik Stjernquist of the Unix support team for working through this with me in the real world.
+Thanks to Patrik Stjernquist of the Unix support team for working through this with me in the real world.Copyright 2004-2016 Philip Lembo

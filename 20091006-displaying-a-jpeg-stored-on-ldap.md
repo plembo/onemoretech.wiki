@@ -79,4 +79,4 @@ If you're like me, you've established an inviolable rule that jpeg images may no
     }
     print $q->h3("$cn");
     print "n";
-    print $q->end_html();
+    print $q->end_html();Copyright 2004-2016 Philip Lembo

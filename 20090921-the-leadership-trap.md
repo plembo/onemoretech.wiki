@@ -14,4 +14,4 @@ post_type: post
 
 ![Leadership, according to Wally](/wp-content/images/dilbert-leadership1.gif)
 
-The Leadership Trap, illustrated.
+The Leadership Trap, illustrated.Copyright 2004-2016 Philip Lembo

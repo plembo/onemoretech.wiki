@@ -12,3 +12,4 @@ post_type: post
 
 # iPlanet Directory Icons
 
+Copyright 2004-2016 Philip Lembo

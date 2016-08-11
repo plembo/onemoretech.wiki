@@ -27,4 +27,4 @@ or
     $str = trim($str);
     
 
-Contributed by my good friend and colleague, [gregor42](http://www.perlmonks.org/?node=gregor42).
+Contributed by my good friend and colleague, [gregor42](http://www.perlmonks.org/?node=gregor42).Copyright 2004-2016 Philip Lembo

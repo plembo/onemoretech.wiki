@@ -64,4 +64,4 @@ This syntax is not at all intuitive, and the documentation really does the subje
     emctl start blackout disco portal.host1.example.com_Discoverer:oracle_discoverer -d 2 0:00
     
 
-Which blacks out Discoverer for your weekend. Good times.
+Which blacks out Discoverer for your weekend. Good times.Copyright 2004-2016 Philip Lembo

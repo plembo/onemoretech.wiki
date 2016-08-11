@@ -26,4 +26,4 @@ To do it in Perl just use [the code](http://onemoretech.wordpress.com/2008/04/01
 SET END_DATE = ''  
 WHERE USER_NAME = '$user_name'";`
 
-The aforementioned code will commit the transaction, assuming it passes the simple “Does this USER_NAME exist?” test.
+The aforementioned code will commit the transaction, assuming it passes the simple “Does this USER_NAME exist?” test.Copyright 2004-2016 Philip Lembo

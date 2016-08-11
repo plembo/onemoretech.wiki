@@ -84,4 +84,4 @@ UPDATE (2013/10/15): The following is a complete list of openxml related file ty
     application/vnd.openxmlformats-officedocument.spreadsheetml.comments+xml
     application/vnd.openxmlformats-officedocument.spreadsheetml.connections+xml
     application/vnd.openxmlformats-officedocument.spreadsheetml.dialogsheet+xml
-    application/vnd.openxmlformats-officedocument.spreadsheetml.externalLink+xml
+    application/vnd.openxmlformats-officedocument.spreadsheetml.externalLink+xmlCopyright 2004-2016 Philip Lembo

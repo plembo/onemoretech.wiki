@@ -34,4 +34,4 @@ Note: DNS clients use udp, while communications between servers (e.g. zone trans
     -A INPUT -p tcp -m state --state NEW -m tcp --dport 22 -j ACCEPT
     
 
-The most important thing is to make sure your ACCEPTs come before any REJECTs, otherwise you may find clients can't get through to the service.
+The most important thing is to make sure your ACCEPTs come before any REJECTs, otherwise you may find clients can't get through to the service.Copyright 2004-2016 Philip Lembo

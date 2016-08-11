@@ -37,4 +37,4 @@ Note to self: set aside time tomorrow to call MS Live support and cancel the acc
 
 Postscript:
 
-We laughed, we cried, we ridiculed corporate communications together — and then I upgraded one of our subscriptions to annual for a substantial savings.
+We laughed, we cried, we ridiculed corporate communications together — and then I upgraded one of our subscriptions to annual for a substantial savings.Copyright 2004-2016 Philip Lembo

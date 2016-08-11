@@ -85,4 +85,4 @@ Then import your root entry as shown above (just be sure to specify the actual b
     --backend-name userRoot 
     --remove base-dn:dc=app,dc=example,dc=com 
     -p 5445 
-    -j $HOME/etc/pwd.txt
+    -j $HOME/etc/pwd.txtCopyright 2004-2016 Philip Lembo

@@ -34,4 +34,4 @@ I blasted an e-mail call for help to a friend in the desktop engineering group a
 
 This morning I contacted the GC’s assistant and asked her to get them together. I’m sure our webmaster is going to be able to nail the problem, using skills he’s developed on his own time and which he could never have gotten our company to pay for training on.
 
-But isn’t that the way it almost always is?
+But isn’t that the way it almost always is?Copyright 2004-2016 Philip Lembo

@@ -24,4 +24,4 @@ On Windows this would be the corresponding directive:
     set guifont=DejaVu_Sans_Mono:h12:b:cANSI
     
 
-Also, don't expect Windows to handle utf-8... at all.
+Also, don't expect Windows to handle utf-8... at all.Copyright 2004-2016 Philip Lembo

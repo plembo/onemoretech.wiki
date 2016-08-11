@@ -84,4 +84,4 @@ When beginning a new LDAP directory you don't have to remain enslaved to the pas
       $ldifw->done;		
       $ldif->done;
     }
-    __END__;
+    __END__;Copyright 2004-2016 Philip Lembo

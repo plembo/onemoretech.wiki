@@ -92,4 +92,4 @@ Here’s the output for my home ([CentOS](http://www.centos.org) 5) server:
 
 Pretty cool, eh?
 
-Another huge reason to install and configure yum on all your systems.
+Another huge reason to install and configure yum on all your systems.Copyright 2004-2016 Philip Lembo

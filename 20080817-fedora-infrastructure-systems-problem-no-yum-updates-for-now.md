@@ -72,4 +72,4 @@ Don’t you just hate it when that happens?
 
 Hate to say it, but given its a Sunday morning and I’m getting kicked off the computer so we can go to the [NC State Farmer’s Market](http://www.ncagr.gov/markets/facilities/markets/raleigh/index.htm) in Raleigh, the main thing that comes to mind is “better him than me”.
 
-**UPDATE:** EPEL is back!. Per Paul, (most) all is well now. See his [update](https://www.redhat.com/archives/fedora-announce-list/2008-August/msg00011.html).
+**UPDATE:** EPEL is back!. Per Paul, (most) all is well now. See his [update](https://www.redhat.com/archives/fedora-announce-list/2008-August/msg00011.html).Copyright 2004-2016 Philip Lembo

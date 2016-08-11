@@ -88,4 +88,4 @@ On a standard RHEL system you can read this into each virtual host in httpd.conf
         Include conf.d/deflate.conf
     </VirtualHost>
 
-You can get more granular by only reading the config into specific **<Directory>** or **<Location>** objects.
+You can get more granular by only reading the config into specific **<Directory>** or **<Location>** objects.Copyright 2004-2016 Philip Lembo

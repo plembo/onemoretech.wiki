@@ -12,3 +12,4 @@ post_type: post
 
 # Learning Perl
 
+Copyright 2004-2016 Philip Lembo

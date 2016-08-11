@@ -65,4 +65,4 @@ If you actually want a bit more detail, say the "answer" section alone (for exam
     dig ptr 25.1.0.10.in-addr-arpa +noall +answer
     
 
-And of course with dig (with the "-f" option, see [here](http://onemoretech.wordpress.com/2011/02/12/dig-in-batch-mode/)) you can also use batch mode to check on a large number of entries in the same run.
+And of course with dig (with the "-f" option, see [here](http://onemoretech.wordpress.com/2011/02/12/dig-in-batch-mode/)) you can also use batch mode to check on a large number of entries in the same run.Copyright 2004-2016 Philip Lembo

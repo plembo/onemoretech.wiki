@@ -30,4 +30,4 @@ Here’s the procedure:
   5. Startup HTTP_Server and OC4J using `opmnctl startproc`. 
   6. Test by trying to log into the DAS console by going to <http://myssosrv.example.com:10101/oiddas>
 
-So there it is.
+So there it is.Copyright 2004-2016 Philip Lembo

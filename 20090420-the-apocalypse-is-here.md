@@ -16,4 +16,4 @@ post_type: post
 
 [Oracle is buying Sun](http://www.nytimes.com/2009/04/21/technology/companies/21sun.html?hp).
 
-(Thanks to [Lost Zombies](http://www.lostzombies.com/) for the image).
+(Thanks to [Lost Zombies](http://www.lostzombies.com/) for the image).Copyright 2004-2016 Philip Lembo

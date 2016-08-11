@@ -62,4 +62,4 @@ Here’s the SQL to list the short names, in alpha order, along with their app i
 `SQL> select APPLICATION_SHORT_NAME,APPLICATION_ID  
 SQL> from fnd_application  
 SQL> order by APPLICATION_SHORT_NAME;  
-`
+`Copyright 2004-2016 Philip Lembo

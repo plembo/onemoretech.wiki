@@ -25,4 +25,4 @@ Here are some links to stuff that looks like it will be useful going forward:
 
 … and let’s not forget the _official_ Oracle doc:
 
-[Oracle 11i Virtual Documentation Library](http://download-east.oracle.com/docs/cd/B25516_16/current/html/docset.html).
+[Oracle 11i Virtual Documentation Library](http://download-east.oracle.com/docs/cd/B25516_16/current/html/docset.html).Copyright 2004-2016 Philip Lembo

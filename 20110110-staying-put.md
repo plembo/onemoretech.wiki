@@ -16,4 +16,4 @@ This just in: [Red Hat to keep headquarters in Triangle, add jobs](http://www.wr
 
 Seeing how the idea to move my family to N.C. came in part from a discussion about [Red Hat’s](http://www.redhat.com) presence here, it’s nice to see that they’re staying put.
 
-Of course we weren’t going anywhere, no matter what Red Hat did. But it’s nice to hear such good neighbors will still be around.
+Of course we weren’t going anywhere, no matter what Red Hat did. But it’s nice to hear such good neighbors will still be around.Copyright 2004-2016 Philip Lembo

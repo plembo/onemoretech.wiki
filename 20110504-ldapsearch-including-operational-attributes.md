@@ -26,4 +26,4 @@ Very important to remember to put those quotes around the asterisk (you can use 
     -b "dc=example,dc=com" -s sub "(uid=targetuserid)" '*' '+'
     
 
-Those _are_ single quotes around the symbols, by the way. Double quotes won't work.
+Those _are_ single quotes around the symbols, by the way. Double quotes won't work.Copyright 2004-2016 Philip Lembo

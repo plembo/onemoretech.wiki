@@ -22,4 +22,4 @@ On second thought, don’t turn off your popup blocker, wise guy, so you’ll ge
 
 As someone recently noted there are really two purposes to an SSL session. One is to provide an encrypted channel for communications. The other is to give the user some assurance that the site they’re connected to is actually who it says it is. That’s why we’ve implemented chains of trust using SSL certificates. The shipping bogus SSL cert for VMware server gives you the former, but not the latter.
 
-Have no fear though, muchachos, you can actually install a legit certificate and key to replace VMware’s bogus pair and resolve this crisis. Got this from a piece by Arun Stephens, [VMware Server 2.0
+Have no fear though, muchachos, you can actually install a legit certificate and key to replace VMware’s bogus pair and resolve this crisis. Got this from a piece by Arun Stephens, [VMware Server 2.0Copyright 2004-2016 Philip Lembo

@@ -50,4 +50,4 @@ Note for those with Windows workstations: For a long time anyone who wanted to r
     liblwres.dll
     libxml2.dll
 
-These are the bare minimum. You might also consider getting `host.exe` and other utiltiies, as well as the man pages in .html format or the full BIND Administrator's Manual in pdf format. After extracting the files, add the folder path to the Windows system environment so that you can execute the utilities from any command prompt.
+These are the bare minimum. You might also consider getting `host.exe` and other utiltiies, as well as the man pages in .html format or the full BIND Administrator's Manual in pdf format. After extracting the files, add the folder path to the Windows system environment so that you can execute the utilities from any command prompt.Copyright 2004-2016 Philip Lembo

@@ -18,4 +18,4 @@ From an OBE (Oracle by Example) tutorial recently posted up on [Oracle Technolog
 
 You don’t see many articles dealing with integrating Sun DSEE (Directory Server Enterprise Edition) 6.3 with 3rd party products nowadays, so this one caught my eye. Not that it’s a predictor of what Oracle will do with DSEE if their purchase of Sun goes through, of course.
 
-A guy can hope though.
+A guy can hope though.Copyright 2004-2016 Philip Lembo

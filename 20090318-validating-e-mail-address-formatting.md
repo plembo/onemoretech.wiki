@@ -112,4 +112,4 @@ Here is the complete script (outside of regexes, a “” indicates line continu
     close LOGZ;
     __END__;
 
-`
+`Copyright 2004-2016 Philip Lembo

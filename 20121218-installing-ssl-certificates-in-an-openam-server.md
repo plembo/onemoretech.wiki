@@ -74,4 +74,4 @@ Importing these certificates with the standard Java keytool is also done in 3 st
 Verify the installation of the certificates by running this command against the keystore: 
     
     
-    keytool -list -v -keystore keystore.jks
+    keytool -list -v -keystore keystore.jksCopyright 2004-2016 Philip Lembo

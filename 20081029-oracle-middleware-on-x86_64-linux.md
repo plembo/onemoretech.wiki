@@ -19,4 +19,4 @@ What we’re talking about here is running 32-bit products on a x86_64 platform.
 Here are the links:
 
 [Oracle Internet Directory and Application Server Single Sign-On](http://www.oracle.com/technology/software/products/ias/files/idm_certification_101401.html#BABIDJBH)  
-[Oracle Fusion Middleware 10gR3](http://www.oracle.com/technology/software/products/ias/files/oracle_soa_certification_r3_10.1.3_matrix.xls)
+[Oracle Fusion Middleware 10gR3](http://www.oracle.com/technology/software/products/ias/files/oracle_soa_certification_r3_10.1.3_matrix.xls)Copyright 2004-2016 Philip Lembo

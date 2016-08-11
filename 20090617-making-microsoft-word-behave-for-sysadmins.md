@@ -28,4 +28,4 @@ To fix this all you have to do is go into Word and click Tools… AutoCorrect Op
 
 ![](/wp-content/images/ms_word_caps.jpg)
 
-That’s it. End of story.
+That’s it. End of story.Copyright 2004-2016 Philip Lembo

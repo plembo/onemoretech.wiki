@@ -78,4 +78,4 @@ On RHEL 6 you are still going to have problems because of the way the system log
     
     
     /sbin/service httpd stop
-    /sbin/service httpd start
+    /sbin/service httpd startCopyright 2004-2016 Philip Lembo

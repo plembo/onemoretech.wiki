@@ -31,4 +31,4 @@ For integrating with MHonArc, there’s [this](http://archive.ncsa.illinois.edu/
 
 Wasn’t able to find much on integrating Hypermail. It’s not as popular as MHonArc, apparently.
 
-Being able to search archives is an issue for another post.
+Being able to search archives is an issue for another post.Copyright 2004-2016 Philip Lembo

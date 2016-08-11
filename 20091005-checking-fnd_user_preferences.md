@@ -24,4 +24,4 @@ To display the values set, run the following SQL against the EBS database as the
 PREFERENCE_NAME,PREFERENCE_VALUE  
 from fnd_user_preferences  
 where USER_NAME = '#INTERNAL';  
-`
+`Copyright 2004-2016 Philip Lembo

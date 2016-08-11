@@ -30,4 +30,4 @@ But Apache 2 now has a robust set of modules to do the job, including tried and 
 
 Of course there are lots of other performance-enhancing tricks available with Apache. It’s always a good idea to consult the <a class="externlink" title="Go to  
 http://httpd.apache.org/docs/2.2/misc/perf-tuning.html" href="  
-http://httpd.apache.org/docs/2.2/misc/perf-tuning.html">Performance Tuning page for basic strategies.
+http://httpd.apache.org/docs/2.2/misc/perf-tuning.html">Performance Tuning page for basic strategies.Copyright 2004-2016 Philip Lembo

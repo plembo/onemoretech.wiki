@@ -30,4 +30,4 @@ Some other nice resources out there:
 [Fedora 13 SELinux FAQ](http://docs.fedoraproject.org/en-US/Fedora/13/html/SELinux_FAQ/)  
 [Taking Advantage of SELinux in Red Hat Enterprise Linux](http://www.redhat.com/magazine/006apr05/features/selinux/)
 
-Although I’m not exactly an SELinux fanboy, it’s definitely one of those things that every sysadmin should be able to manage, just as they should BIND and sendmail.
+Although I’m not exactly an SELinux fanboy, it’s definitely one of those things that every sysadmin should be able to manage, just as they should BIND and sendmail.Copyright 2004-2016 Philip Lembo

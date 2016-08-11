@@ -20,4 +20,4 @@ Suppose you want to replace or add an image file to a deployable .war for custom
     [webapp@test ~]$ cd /data/staging
     [webapp@test staging]$ jar xf openam.war
     [webapp@test staging]$ cp /data/projects/images/MyLogo.gif images/
-    [webapp@test staging]$ jar uf openam.war images/MyLogo.gif
+    [webapp@test staging]$ jar uf openam.war images/MyLogo.gifCopyright 2004-2016 Philip Lembo

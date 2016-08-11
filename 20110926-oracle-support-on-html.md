@@ -12,4 +12,4 @@ post_type: post
 
 # Oracle support on html
 
-For those of you who like me really loathe Oracle's default flash-intensive support portal: <https://supporthtml.oracle.com> Many thanks to my good friend and fellow ex-patriot New Yorker, [Rob Kimball](http://www.linkedin.com/pub/robert-kimball/b/534/397), for the link.
+For those of you who like me really loathe Oracle's default flash-intensive support portal: <https://supporthtml.oracle.com> Many thanks to my good friend and fellow ex-patriot New Yorker, [Rob Kimball](http://www.linkedin.com/pub/robert-kimball/b/534/397), for the link.Copyright 2004-2016 Philip Lembo

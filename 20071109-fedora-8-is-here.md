@@ -18,4 +18,4 @@ Although the mirrors are no doubt bogged down at the moment, it’s nice that th
 
 One of the things I’ll be thinking about until then is whether to go back to [CentOS](http://www.centos.org) 5, now that a Firewire-enabled centosplus kernel is available (lack of Firewire support was _the_ main reason I [switched from CentOS to Fedora](http://eldapo.lembobrothers.com/2007/06/04/back-to-fedora-for-firewire/)).
 
-When I’m ready, it will probably be a fresh install for the main workstation at home even if I stick with Fedora. I’ve got tons of 3rd part repository stuff on there and I wouldn’t want to waste time resolving the inevitable collisions between all those nonstandard libraries with whatever the Fedora guys have come up with.
+When I’m ready, it will probably be a fresh install for the main workstation at home even if I stick with Fedora. I’ve got tons of 3rd part repository stuff on there and I wouldn’t want to waste time resolving the inevitable collisions between all those nonstandard libraries with whatever the Fedora guys have come up with.Copyright 2004-2016 Philip Lembo

@@ -31,4 +31,4 @@ and then select the new install when configuring:
      + 2           /usr/java/default/bin/java
     
 
-For desktop machines the only remaining task is symlinking the Java plugin from `/usr/java/default/jre/plugin/i386/ns7` to `/usr/lib/mozilla/plugins`.
+For desktop machines the only remaining task is symlinking the Java plugin from `/usr/java/default/jre/plugin/i386/ns7` to `/usr/lib/mozilla/plugins`.Copyright 2004-2016 Philip Lembo

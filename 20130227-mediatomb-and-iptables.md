@@ -42,4 +42,4 @@ To make this persistent, insert the following lines in the iptables file:
     
     
     -A INPUT -p tcp -m tcp --dport 49152 -j ACCEPT
-    -A INPUT -p udp -m udp --dport 1900 -j ACCEPT
+    -A INPUT -p udp -m udp --dport 1900 -j ACCEPTCopyright 2004-2016 Philip Lembo

@@ -98,4 +98,4 @@ Following is a default set of ACLs I recently implemented in production. Keep in
         by users read
         by anonymous read
 
-`
+`Copyright 2004-2016 Philip Lembo

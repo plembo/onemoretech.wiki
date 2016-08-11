@@ -18,4 +18,4 @@ For a desktop Linux user like me having the (formerly standard) CTRL ALT Backspa
     setxkbmap -option terminate:ctrl_alt_bksp
     
 
-Go do it now.
+Go do it now.Copyright 2004-2016 Philip Lembo

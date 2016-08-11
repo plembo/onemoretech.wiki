@@ -24,4 +24,4 @@ Oracle 10g Applications Enterprise Manager is a wonderful thing. This is differe
         
     
 
-Remove the entire line that begins with ``. Save the changes and issue the following command: `emctl set password reset mynewpassword` where “mynewpassword” is the new password you want for ias_admin. Finally, restart the iasconsole (`emctl start iasconsole`) and log in as ias_admin with your new password. Oh yes, and be sure to notify those who have a “need to know” that you changed this password!
+Remove the entire line that begins with ``. Save the changes and issue the following command: `emctl set password reset mynewpassword` where “mynewpassword” is the new password you want for ias_admin. Finally, restart the iasconsole (`emctl start iasconsole`) and log in as ias_admin with your new password. Oh yes, and be sure to notify those who have a “need to know” that you changed this password!Copyright 2004-2016 Philip Lembo

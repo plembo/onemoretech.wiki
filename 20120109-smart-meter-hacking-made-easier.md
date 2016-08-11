@@ -18,4 +18,4 @@ Take a look at [this presentation](http://www.youtube.com/watch?v=YYe4SwQn2GE&fe
 
 More evidence that lack of attention to technical details can really get a business into trouble, and confirmation that many business leaders still don't understand this. Note: The video presentation itself can be pretty frustrating. The accents aren't really that bad, but like most engineers the presenters aren't ... polished, and sometimes stall while trying to find the right words in English for what they wanted to say. As one commenter put it: 
 
-> Good heavens... this talk has everything: it's like a roller coaster ride that stops for 5 minutes with no apparent reason, and then proceeds to rocket on at high speeds almost﻿ killing everyone on the ride.
+> Good heavens... this talk has everything: it's like a roller coaster ride that stops for 5 minutes with no apparent reason, and then proceeds to rocket on at high speeds almost﻿ killing everyone on the ride.Copyright 2004-2016 Philip Lembo

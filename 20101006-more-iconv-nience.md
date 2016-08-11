@@ -28,4 +28,4 @@ The //TRANSLIT switch, although not documented in RHEL’s man pages on iconv or
 
 > When the string “//TRANSLIT” is appended to tocode, transliteration is activated. This means that when a character cannot be represented in the target character set, it can be approximated through one or several characters that look similar to the original character.
 
-Which is exactly what the doctor ordered in this case.
+Which is exactly what the doctor ordered in this case.Copyright 2004-2016 Philip Lembo

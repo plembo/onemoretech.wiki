@@ -21,4 +21,4 @@ From this point forward I’m giving up on making Windows work. At anything.
 
 Starting tomorrow, my kids get a crash course in Linux desktop system administration so they can do what I did tonight:
 
-Transfer a bunch of mp3 and ogg vorbis files in bulk from a PC onto their Sansa Fuze players using the command line _in under 3 minutes_ (the Fuze takes a minute or two to connect over USB).
+Transfer a bunch of mp3 and ogg vorbis files in bulk from a PC onto their Sansa Fuze players using the command line _in under 3 minutes_ (the Fuze takes a minute or two to connect over USB).Copyright 2004-2016 Philip Lembo

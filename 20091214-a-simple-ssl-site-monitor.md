@@ -146,4 +146,4 @@ Did I mention that things installed without error on RHEL 5.4?
 
 Update:
 
-Corrected a bunch of typos that were either already there or introduced by the Wordpress to Flatpress conversion process. Also fixed a problem with the service availability code (it wasn’t really working). My apologies to all.
+Corrected a bunch of typos that were either already there or introduced by the Wordpress to Flatpress conversion process. Also fixed a problem with the service availability code (it wasn’t really working). My apologies to all.Copyright 2004-2016 Philip Lembo

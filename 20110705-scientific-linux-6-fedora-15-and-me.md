@@ -48,4 +48,4 @@ from atrpms.net, and rebooted. After coming back up I checked my microphone and 
 
 (Be careful when mixing and matching packages from different repos, lest you wind up in broken dependency hell. I usually have SL, elrepo, and epel active and enable rpmforge and atrpms when needed.)
 
-If you happen to be running the i686 version of the kernel, there’s a corresponding package for that too.
+If you happen to be running the i686 version of the kernel, there’s a corresponding package for that too.Copyright 2004-2016 Philip Lembo

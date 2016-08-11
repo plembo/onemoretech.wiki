@@ -45,4 +45,4 @@ Here’s a complete script that will query the DSE Root (note that you’ll need
     __END__;
     
 
-`
+`Copyright 2004-2016 Philip Lembo

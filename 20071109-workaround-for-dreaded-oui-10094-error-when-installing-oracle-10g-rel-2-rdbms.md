@@ -50,4 +50,4 @@ The installer is then run again, with a special switch to specify that it use th
 
 The software will then install normally.
 
-For more info see MetaLink Note 363266.1, which contains links to related issues.
+For more info see MetaLink Note 363266.1, which contains links to related issues.Copyright 2004-2016 Philip Lembo

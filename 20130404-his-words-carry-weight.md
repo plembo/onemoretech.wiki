@@ -12,4 +12,4 @@ post_type: post
 
 # His words carry weight
 
-Something for a Thursday afternoon.  [youtube http://www.youtube.com/watch?v=l_9hrV1KIx4&w=420&h=315]
+Something for a Thursday afternoon.  [youtube http://www.youtube.com/watch?v=l_9hrV1KIx4&w=420&h=315]Copyright 2004-2016 Philip Lembo

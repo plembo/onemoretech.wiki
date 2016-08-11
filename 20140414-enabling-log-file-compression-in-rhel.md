@@ -33,4 +33,4 @@ Test logrotate (overriding criteria) with this command:
     logrotate -d --force /etc/logrotate.conf >/tmp/logrotate.txt 2>&1
     
 
-The logrotate.txt file will contain the console messages echoed by the script in "debug" (-d) mode. Keep in mind that logrotate will not actually do any compressing of files until it runs on its normal schedule.
+The logrotate.txt file will contain the console messages echoed by the script in "debug" (-d) mode. Keep in mind that logrotate will not actually do any compressing of files until it runs on its normal schedule.Copyright 2004-2016 Philip Lembo

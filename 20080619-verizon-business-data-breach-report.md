@@ -33,4 +33,4 @@ Here’s some food for thought from the “What commonalities exist” category:
 > 
 > 85% of breaches were the result of opportunistic attacks
 > 
-> 87% were considered avoidable through reasonable controls
+> 87% were considered avoidable through reasonable controlsCopyright 2004-2016 Philip Lembo

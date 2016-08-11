@@ -25,4 +25,4 @@ After that just run dsjavaproperties without any arguments and the config will b
     export OPENDJ_JAVA_HOME
     
 
-Of the two methods I prefer the first because it doesn't require my editing the start-ds file.
+Of the two methods I prefer the first because it doesn't require my editing the start-ds file.Copyright 2004-2016 Philip Lembo

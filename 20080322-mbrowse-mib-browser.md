@@ -12,3 +12,4 @@ post_type: post
 
 # mbrowse MIB Browser
 
+Copyright 2004-2016 Philip Lembo

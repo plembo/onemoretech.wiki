@@ -24,4 +24,4 @@ Where "c:javapw" is the directory you created to hold the program file. I instal
     #!/bin/bash
     cd /opt/jstpw
     export JH=/usr/java/jdk
-    $JH/bin/java -jar /opt/jstpw/jstpw-1.0.jar
+    $JH/bin/java -jar /opt/jstpw/jstpw-1.0.jarCopyright 2004-2016 Philip Lembo

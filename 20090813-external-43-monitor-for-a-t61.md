@@ -50,4 +50,4 @@ Voila!
 
 ![nvidia1-2](/wp-content/images/nvidia1-2-300x283.png)
 
-![nvidia2-2](/wp-content/images/nvidia2-2-300x283.png)
+![nvidia2-2](/wp-content/images/nvidia2-2-300x283.png)Copyright 2004-2016 Philip Lembo

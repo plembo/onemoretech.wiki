@@ -20,4 +20,4 @@ In monkeying around with the presentation layer of my various web sites I follow
 
 Just a thought.
 
-P.S. As everyone knows, if you spend any time at all using a Linux desktop, you’re incessantly tinkering with your web browser fonts. I was using the Liberation fonts for awhile, but removed them when I discovered they might be causing my browser to crash. For awhile I just left things at the default, but now I’ve got the DejaVu LGC fonts loaded up for serif and sans-serif, with old reliable Adobe Courier for monospace.
+P.S. As everyone knows, if you spend any time at all using a Linux desktop, you’re incessantly tinkering with your web browser fonts. I was using the Liberation fonts for awhile, but removed them when I discovered they might be causing my browser to crash. For awhile I just left things at the default, but now I’ve got the DejaVu LGC fonts loaded up for serif and sans-serif, with old reliable Adobe Courier for monospace.Copyright 2004-2016 Philip Lembo

@@ -34,4 +34,4 @@ Back to the salt mines.
 
 P.S. Oh yeah. As far as I’m concerned its about time we had a new combatant in the browser war. If poor (OK, system debilitating) performance and crashing windows actually improved with each new version from the other two I might feel differently — but the pain I experienced in the last transition from Firefox 2 to 3 was no illusion, and neither is the churn to a standstill behavior of IE 7. I’m ready to try something different. Real ready. Of course someone needs to go tell the guy who develops the Flash plugin for Linux that he now has more to worry about than porting to 64-bit Firefox…
 
-P.P.S. Google’s comic-book style explanation of its new browser technology is something you’ll want to take the time to read through. [Here](http://www.google.com/googlebooks/chrome/) is a direct link.
+P.P.S. Google’s comic-book style explanation of its new browser technology is something you’ll want to take the time to read through. [Here](http://www.google.com/googlebooks/chrome/) is a direct link.Copyright 2004-2016 Philip Lembo

@@ -24,4 +24,4 @@ Maybe with this crew in office we’ll finally see some recognition of how impor
 
 Then again, the idea of “hip” tech icons like Steve Jobs or Jonathan Schwartz having the ear of the administration on such things gives me the chills.
 
-Maybe they should consider inviting [Linus Torvalds](http://torvalds-family.blogspot.com/) and [Chris Blizzard](http://www.0xdeadbeef.com/weblog/) over for a chat. At least then they’d be hearing from a couple of guys who actually know what they’re talking about.
+Maybe they should consider inviting [Linus Torvalds](http://torvalds-family.blogspot.com/) and [Chris Blizzard](http://www.0xdeadbeef.com/weblog/) over for a chat. At least then they’d be hearing from a couple of guys who actually know what they’re talking about.Copyright 2004-2016 Philip Lembo

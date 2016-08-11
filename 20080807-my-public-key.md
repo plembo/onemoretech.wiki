@@ -44,4 +44,4 @@ This is my public key:
     5ICtAhsMAAoJEJM+hfcpR/zYIzMAn3CqVgS2XNGXfGx23sXwJPTpne5hAJ9XIKm3
     Dk1Bd+/qKzIL8x/qu1jYNQ==
     =GPk8
-    -----END PGP PUBLIC KEY BLOCK-----
+    -----END PGP PUBLIC KEY BLOCK-----Copyright 2004-2016 Philip Lembo

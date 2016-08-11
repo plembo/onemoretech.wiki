@@ -31,4 +31,4 @@ For those of you out there who haven’t been paying attention, below I’ve spe
 
 So if anyone out there thought they were clever and took the short cut of just manually advancing their clocks, they’re going to be in for a surprise on April 1. And on October 28.
 
-You have been warned.
+You have been warned.Copyright 2004-2016 Philip Lembo

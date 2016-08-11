@@ -30,4 +30,4 @@ Just a bit of info on how to use alternatives to switch from IcedTea to the Orac
        2           /usr/java/default/jre/lib/amd64/libnpjp2.so
     
     Enter to keep the current selection[+], or type selection number: 2
-    [root@test1 alternatives]#
+    [root@test1 alternatives]#Copyright 2004-2016 Philip Lembo

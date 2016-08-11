@@ -71,4 +71,4 @@ d. Test the connection:
 Note: Use this command to list all available DSNs: 
     
     
-    odbcinst -q -s
+    odbcinst -q -sCopyright 2004-2016 Philip Lembo

@@ -32,4 +32,4 @@ Of course, given their track record so far there’s no reason to believe that t
 
 Where these guys always go wrong is in assuming that they can bully their way into control of a market, particularly in the area of technology. While many of us have decried the anti-competitive and innovation-suppressing effect of intellectual property regulation such as software patents, there’s been a consistent trend (with a few notable exceptions) towards promoting innovation and access through substantive competition.
 
-This is something even Microsoft has been learning in its tangles with the European Commission over the bundling of Internet Explorer and other products with Windows.
+This is something even Microsoft has been learning in its tangles with the European Commission over the bundling of Internet Explorer and other products with Windows.Copyright 2004-2016 Philip Lembo

@@ -24,4 +24,4 @@ as root with your root password.`
 
 Got that?
 
-[webmin-1.510-1.noarch.rpm](http://prdownloads.sourceforge.net/webadmin/webmin-1.510-1.noarch.rpm)
+[webmin-1.510-1.noarch.rpm](http://prdownloads.sourceforge.net/webadmin/webmin-1.510-1.noarch.rpm)Copyright 2004-2016 Philip Lembo

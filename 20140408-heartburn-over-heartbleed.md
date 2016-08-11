@@ -105,4 +105,4 @@ post_type: post
         ASN1 printing support.
         Whirlpool hash algorithm added.
         RFC3161 time stamp support.
-        New generalised public key API supporting ENGINE based algorithms.
+        New generalised public key API supporting ENGINE based algorithms.Copyright 2004-2016 Philip Lembo

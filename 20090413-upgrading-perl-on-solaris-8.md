@@ -32,4 +32,4 @@ Most modules installed without a hitch. A few were a little more cantankerous. L
 
 Long and the short of it is that everything that was being used under 5.6.1 now seems to be working fine under 5.10.0, with one big exception. Internationalization support actually works now! Perl 5.8 and forward are light-years ahead of earlier version when it comes to handling Unicode, particularly encoding and decoding. Stuff now “just works”, instead of failing miserably and making me look bad.
 
-Which is the true definition of a successful upgrade.
+Which is the true definition of a successful upgrade.Copyright 2004-2016 Philip Lembo

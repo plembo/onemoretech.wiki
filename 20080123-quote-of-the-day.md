@@ -16,4 +16,4 @@ From a chat with one of my young padawans a few minutes ago regarding his impres
 
 “levels of incompetence I’ve never thought possible”
 
-Corrected for spelling and typos. You had to be there.
+Corrected for spelling and typos. You had to be there.Copyright 2004-2016 Philip Lembo

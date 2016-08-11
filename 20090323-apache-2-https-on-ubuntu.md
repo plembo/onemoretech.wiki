@@ -44,4 +44,4 @@ Copy these keys to `/etc/ssl/private`.
 
 7\. Make sure that the signing CA’s root certificate has been imported into your browser (most commercial CA’s ship with every browser, although some may be out of date — since the [cacert.org](http://www.cacert.org) root cert does not, I needed to import it by going up and clicking on the [Root Certificate](http://www.cacert.org/index.php?id=3) link to import the PEM format Class 3 PKI key certificate.
 
-8\. Test by connecting to the newly ssl-enabled site with your browser using HTTPS.
+8\. Test by connecting to the newly ssl-enabled site with your browser using HTTPS.Copyright 2004-2016 Philip Lembo

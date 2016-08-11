@@ -28,4 +28,4 @@ And then there’s the hassle of having to spend hours recovering my data off a 
 
 Lesson learned.
 
-From now on I buy only Seagate.
+From now on I buy only Seagate.Copyright 2004-2016 Philip Lembo

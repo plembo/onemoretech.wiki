@@ -24,4 +24,4 @@ NTP was invented back around 1980 by Dave Mills at the University of Delaware. W
 
 Of course we’ve still got the UT/GMT vs. Local Time thing to content with. Personally, if I had access to a time travel machine one of the things I’d do is go back and find some way stop that first implementation of local time on computers.
 
-Then I’d move on to preventing anything but 7-bit ASCII from ever being displayed on terminals…
+Then I’d move on to preventing anything but 7-bit ASCII from ever being displayed on terminals…Copyright 2004-2016 Philip Lembo

@@ -16,4 +16,4 @@ The residents of rural Sandy, Oregon have been getting better, cheaper, broadban
 
 > It all began out of a need. The story we always tell is we couldn't get a DSL line in city hall, and this was back in 2001. 
 
-\-- Joe Knapp, SandyNet General Manager I know this is the kind of thing those who are philosophically predisposed to rejecting solutions that involve government aren't going to like. But facts are facts. History is history. Private interests have had decades to provide broadband to rural America, and they've failed to do it -- even _with_ government incentives whose terms were clearly not enforced at all. Maybe it's time to try something different.
+\-- Joe Knapp, SandyNet General Manager I know this is the kind of thing those who are philosophically predisposed to rejecting solutions that involve government aren't going to like. But facts are facts. History is history. Private interests have had decades to provide broadband to rural America, and they've failed to do it -- even _with_ government incentives whose terms were clearly not enforced at all. Maybe it's time to try something different.Copyright 2004-2016 Philip Lembo

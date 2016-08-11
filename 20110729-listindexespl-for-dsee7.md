@@ -99,4 +99,4 @@ What you’ll wind up with is a file whose data looks something like this:
     mail,pres eq sub
     
 
-and so on. And yes, I know, I could use a refresher in how to handle perl arrays.
+and so on. And yes, I know, I could use a refresher in how to handle perl arrays.Copyright 2004-2016 Philip Lembo

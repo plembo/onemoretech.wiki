@@ -37,4 +37,4 @@ NOTE: NPPExec may not be installed when you first set up Notepad++. If it isn’
 
 Follow $(CURRENT_DIRECTORY)
 
-This will cause the file being executed to do so with the CURRENT_DIRECTORY context set as “.” or “root”, allowing scripts that use relative file paths (e.g. `my $file = "../thatfile.txt"`) to find what they’re looking for.
+This will cause the file being executed to do so with the CURRENT_DIRECTORY context set as “.” or “root”, allowing scripts that use relative file paths (e.g. `my $file = "../thatfile.txt"`) to find what they’re looking for.Copyright 2004-2016 Philip Lembo

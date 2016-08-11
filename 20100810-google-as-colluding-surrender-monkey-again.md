@@ -36,4 +36,4 @@ Here’s the thing. It is the _job_ of corporate leaders to maximize profits and
 
 It will be interesting to see if the current Administration will have the courage, and compassion, to rise to the occasion as Teddy Roosevelt’s did.
 
-(Did I just intimate that “agreements” like this one between Google and Verizon reek of anti-competitive collusion? Damn right I did.)
+(Did I just intimate that “agreements” like this one between Google and Verizon reek of anti-competitive collusion? Damn right I did.)Copyright 2004-2016 Philip Lembo

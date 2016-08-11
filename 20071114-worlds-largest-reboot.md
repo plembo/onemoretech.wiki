@@ -18,4 +18,4 @@ From yesterday’s [El Reg](http://www.theregister.com):
 
 Subtitled, “The sound of 10,000 OSes clapping”.
 
-> Yes, Supercomputing 07 went through what could be the world’s largest, collective reboot of all time. At about noon today, the immense amount of hardware here in Reno killed the power system and then killed it again a few seconds later. Lights went out. The machines stopped humming. And a few claps scattered throughout the crowd - a machismo kind of thing no doubt: my cluster is too big for your power station.
+> Yes, Supercomputing 07 went through what could be the world’s largest, collective reboot of all time. At about noon today, the immense amount of hardware here in Reno killed the power system and then killed it again a few seconds later. Lights went out. The machines stopped humming. And a few claps scattered throughout the crowd - a machismo kind of thing no doubt: my cluster is too big for your power station.Copyright 2004-2016 Philip Lembo

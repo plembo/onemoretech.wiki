@@ -57,4 +57,4 @@ Respond affirmatively to the prompts after reading them and satisfying yourself 
 8\. Start the server and note any errors. 
     
     
-    $DSHOME/bin/start-ds
+    $DSHOME/bin/start-dsCopyright 2004-2016 Philip Lembo

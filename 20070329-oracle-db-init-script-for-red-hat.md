@@ -67,4 +67,4 @@ Here it is, taken from my old personal web site:
 
 This, of course, goes in /etc/init.d, and should be named something appropriate, like “oracle”.
 
-Remember to use **`/sbin/chkconfig --add [script name, e.g. oracle]`** as root to register this script, and then **`/sbin/chkconfig [script name] on`** to enable it.
+Remember to use **`/sbin/chkconfig --add [script name, e.g. oracle]`** as root to register this script, and then **`/sbin/chkconfig [script name] on`** to enable it.Copyright 2004-2016 Philip Lembo

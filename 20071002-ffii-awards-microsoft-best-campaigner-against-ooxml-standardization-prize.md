@@ -16,4 +16,4 @@ One of the more hopeful things for global standards is that the folks who ultima
 
 As an example of this, take a look at this press release from FFII, [FFII awards Microsoft “Best Campaigner against OOXML Standardization” prize](http://press.ffii.org/Press_releases/FFII_awards_Microsoft_%22Best_Campaigner_against_OOXML_Standardization%22_prize).
 
-![notoooxml.png](/wp-content/images/notoooxml.png)
+![notoooxml.png](/wp-content/images/notoooxml.png)Copyright 2004-2016 Philip Lembo

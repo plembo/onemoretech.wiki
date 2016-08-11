@@ -30,4 +30,4 @@ This will power off a guest.
     vmrun -T player reset /path/to/guest/guest.vmx
     
 
-This will reboot a guest. Unfortunately you need an X session to do this with Player (or Workstation). There's no true "console mode" with that product as there is with the old Server and current ESX line of products. One can think of some vnc-enabled possibilities though...
+This will reboot a guest. Unfortunately you need an X session to do this with Player (or Workstation). There's no true "console mode" with that product as there is with the old Server and current ESX line of products. One can think of some vnc-enabled possibilities though...Copyright 2004-2016 Philip Lembo

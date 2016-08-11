@@ -73,4 +73,4 @@ Here's the opendj-final-config.ldif file:
     dn: cn=Referential Integrity,cn=Plugins,cn=config
     changetype: modify
     replace: ds-cfg-enabled
-    ds-cfg-enabled: true
+    ds-cfg-enabled: trueCopyright 2004-2016 Philip Lembo

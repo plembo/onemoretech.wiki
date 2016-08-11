@@ -55,4 +55,4 @@ Here’s the code I came up with do do the job, using List::Compare’s `get_uni
     close FH2;
     close FH1;
     	
-    __END__;
+    __END__;Copyright 2004-2016 Philip Lembo

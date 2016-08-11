@@ -12,3 +12,4 @@ post_type: post
 
 # Intellipedia (Unclassified) Page
 
+Copyright 2004-2016 Philip Lembo

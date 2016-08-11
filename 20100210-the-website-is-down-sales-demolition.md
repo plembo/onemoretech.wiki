@@ -20,4 +20,4 @@ Recall where it all began, the classic:
 
 ### The Website is Down
 
-More can be found at [thewebsiteisdown.com](http://www.thewebsiteisdown.com/).
+More can be found at [thewebsiteisdown.com](http://www.thewebsiteisdown.com/).Copyright 2004-2016 Philip Lembo

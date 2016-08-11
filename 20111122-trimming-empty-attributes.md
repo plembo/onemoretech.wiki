@@ -106,4 +106,4 @@ Here is a perl script that can be used to accomplish this as well. It generates 
     close FH;
     close LOGZ;
     
-    __END__;
+    __END__;Copyright 2004-2016 Philip Lembo

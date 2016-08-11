@@ -22,4 +22,4 @@ To combine two or more .avi files, use the following syntax:
 
 It’s that simple. Remmember to put the individual .avi files after the “-i” switch (for “input”) in the order you’d like the video to appear in the final, combined, .avi file.
 
-_Note: Tricks like using `cat` to combine multiple .avi files didn’t work for me._
+_Note: Tricks like using `cat` to combine multiple .avi files didn’t work for me._Copyright 2004-2016 Philip Lembo

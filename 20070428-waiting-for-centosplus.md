@@ -18,4 +18,4 @@ It’s a mark of how spoiled I’ve become since switching to CentOS a couple of
 
 So here I am, sitting out on the back porch typing this article in between visits to my favorite CentOS mirror.
 
-Well, at least it’s a nice warm, sunny, afternoon in North Carolina.
+Well, at least it’s a nice warm, sunny, afternoon in North Carolina.Copyright 2004-2016 Philip Lembo

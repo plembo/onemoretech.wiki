@@ -22,4 +22,4 @@ This is by design. As one of the SL maintainers, Troy Dawson [explains](http://l
 
 In my case I just did a **yum install yum-conf-sl6x** and then ran **yum clean all**, **yum update**. When it was all over my /etc/redhat-release file said:
 
-`Scientific Linux release 6.1 (Carbon)`
+`Scientific Linux release 6.1 (Carbon)`Copyright 2004-2016 Philip Lembo

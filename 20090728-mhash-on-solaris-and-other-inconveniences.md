@@ -29,4 +29,4 @@ from Sunfreeware. Even though Solaris 10 has lots of GNU stuff already installed
 
 As always, make sure your $PATH is prepended with /usr/local/bin.
 
-(I can’t believe the Wordpress spell-checker doesn’t know the word “prepend”! What kind of programmers are they anyway!)
+(I can’t believe the Wordpress spell-checker doesn’t know the word “prepend”! What kind of programmers are they anyway!)Copyright 2004-2016 Philip Lembo

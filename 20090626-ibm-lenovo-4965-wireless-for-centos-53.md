@@ -22,4 +22,4 @@ Basically all I did was configure yum to go out and fetch from [rpmforge](http:/
 
 and then made sure that the `NetworkManager` service was set up to start on boot (`chkconfig NetworkManager on`).
 
-Once I verified that I could get a wireless connection, I went ahead and made the change described in [this](http://eldapo.lembobrothers.com/2008/07/22/i-hate-the-gnome-keyring-part-due/) article to keep the gnome keyring from popping a password box every time I logged in.
+Once I verified that I could get a wireless connection, I went ahead and made the change described in [this](http://eldapo.lembobrothers.com/2008/07/22/i-hate-the-gnome-keyring-part-due/) article to keep the gnome keyring from popping a password box every time I logged in.Copyright 2004-2016 Philip Lembo

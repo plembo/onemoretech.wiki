@@ -26,4 +26,4 @@ The XO is an amazing machine. with both hardware and software that shows it to h
 
 Of course none of this means that I’ve changed my basic position that, at least for the foreseeable future, you still need a real desktop machine to do any kind of real work. A laptop with 1 Gb or more RAM and around 2 GHz CPU is great as a remote terminal or web browser, but running any kind of enterprise or even home software is going to be a painful experience with those kinds of resources (if it works at all). The need to address power consumption and heating issues in portable devices always leads to compromises that result in a performance deficit when compared to like desktop hardware.
 
-The good news is that for $600 (maybe excluding the 4 Gb RAM you’ll want) you can go out and get a pretty kick-butt dual core desktop computer nowadays, as long as you stay away from the greedy name brands.
+The good news is that for $600 (maybe excluding the 4 Gb RAM you’ll want) you can go out and get a pretty kick-butt dual core desktop computer nowadays, as long as you stay away from the greedy name brands.Copyright 2004-2016 Philip Lembo

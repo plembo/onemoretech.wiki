@@ -12,4 +12,4 @@ post_type: post
 
 # Mastering OpenLDAP
 
-Best OpenLDAP Book Ever
+Best OpenLDAP Book EverCopyright 2004-2016 Philip Lembo

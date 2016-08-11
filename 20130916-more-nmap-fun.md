@@ -24,4 +24,4 @@ Check to make sure the EM agent on the target can be reached from the management
     nmap -sT -P0 -p 3872,1830-1849 target.example.com
     
 
-Note: Diagram (for v10g) showing ports used by Oracle's Entprise Managment can be found [here](http://docs.oracle.com/cd/B16240_01/doc/em.102/e10954/firewalls.htm).
+Note: Diagram (for v10g) showing ports used by Oracle's Entprise Managment can be found [here](http://docs.oracle.com/cd/B16240_01/doc/em.102/e10954/firewalls.htm).Copyright 2004-2016 Philip Lembo

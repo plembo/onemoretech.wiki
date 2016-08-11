@@ -22,4 +22,4 @@ Anyway, the default config of gnome-terminal and xterm worked OK to launch smit,
 
 Searched around the Internets and found … nothing. Well, not nothing exactly — just alot of dead ends that didn’t work. Along the way I found a post somewhere that mentioned the “old function keys”. Knowing xterm as intimately as I do from my [FreeBSD](http://www.freebsd.org) days, I immediately popped an xterm session and did a Control-LeftClick on the xterm window with my mouse and clicked on “Old Function-Keys”. Then I logged into the AIX box, su’d to root and launched smitty. Voila! All the function keys now worked! No need to use any Escape or Control combinations or anything.
 
-Xterm is _such_ an awesome tool, proving that just because something more than 30 years old can still get it done. Kind of like me.
+Xterm is _such_ an awesome tool, proving that just because something more than 30 years old can still get it done. Kind of like me.Copyright 2004-2016 Philip Lembo

@@ -55,4 +55,4 @@ Following is a simple script using LDAP over TLS (start_tls). Like LDAP over SSL
     
     __END__;
 
-`
+`Copyright 2004-2016 Philip Lembo

@@ -30,4 +30,4 @@ This gives the current setting of those parameters. To change them all I needed 
     UPDATE wp_options SET option_value = 'monospace' WHERE option_name = 'current_theme';
     
 
-Initially my front page was missing its sidebar and all the widgets that had been there, but I got it back by going in and just re-saving one of the widget items.
+Initially my front page was missing its sidebar and all the widgets that had been there, but I got it back by going in and just re-saving one of the widget items.Copyright 2004-2016 Philip Lembo

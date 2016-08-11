@@ -102,4 +102,4 @@ The basic technique is simple, run top and add the amount of memory shown as “
 
 `
 
-In the example above we have 11602096k free, and 19611236k cached. That adds up to a total of 31213332k free, or 31 Gb, of 32960152k (32 Gb) installed, meaning there’s really only 1746820k (just under 2 Gb) being used by the system and programs, not 21358056k (21 Gb). The rest is mostly filesystem cache.
+In the example above we have 11602096k free, and 19611236k cached. That adds up to a total of 31213332k free, or 31 Gb, of 32960152k (32 Gb) installed, meaning there’s really only 1746820k (just under 2 Gb) being used by the system and programs, not 21358056k (21 Gb). The rest is mostly filesystem cache.Copyright 2004-2016 Philip Lembo

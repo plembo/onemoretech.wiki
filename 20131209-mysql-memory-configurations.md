@@ -143,4 +143,4 @@ Here's my own "standard" config for the same memory footprint:
     [mysqld_safe]
     open_files_limit=65535
     log-error=/data/logs/mysql/mysqld.log
-    pid-file=/var/run/mysqld/mysqld.pid
+    pid-file=/var/run/mysqld/mysqld.pidCopyright 2004-2016 Philip Lembo

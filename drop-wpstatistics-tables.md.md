@@ -27,3 +27,4 @@ NOTE: Slight modification to table name definition for the main site tables, whi
 To finish the job I had to run the script several times due to the script's having to accomodate the [1024 character limit](http://dev.mysql.com/doc/refman/5.0/en/group-by-functions.html#function_group-concat) for GROUP_CONCAT.
 
 Full credit (and thanks) to [Ron Klien](http://stackoverflow.com/users/17772/ron-klein) for posting [the answer](http://stackoverflow.com/questions/11053116/mysql-bulk-drop-table-where-table-like#comment38102177_18299972) on [Stackoverflow](http://stackoverflow.com).
+Copyright 2004-2016 Philip Lembo

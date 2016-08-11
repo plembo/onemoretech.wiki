@@ -34,4 +34,4 @@ The BBC is, of course, not alone in this. All the major American broadcast and c
 
 It’s actually quite amusing to watch them stumble along, discover how badly they’ve been fooled and then try to cover up in the hopes of preserving their reputations and dignity.
 
-Too bad that in the meantime real money is being flushed that could go to things that actually count.
+Too bad that in the meantime real money is being flushed that could go to things that actually count.Copyright 2004-2016 Philip Lembo

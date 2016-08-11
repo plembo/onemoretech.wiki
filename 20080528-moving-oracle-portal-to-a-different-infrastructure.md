@@ -95,4 +95,4 @@ to remove the uniquemember referrence to the old infrastructure to apps.
 
 Now unless you’ve already got an existing midtier hanging off the newly associated OID, you’ll also have to copy over your midtier-related application users and groups from the old OID. Make sure you thoroughly check the operation of all components and reconfigure where necessary to get things working.
 
-The procedure described above deviates somewhat from both the referenced MetaLink Note and official documentation. It was arrived at after painful hours of trial and error using a pair of VMware images that had to be rolled back several times during experimentation. I’ll be using this process the next time I do this and will post any corrections here.
+The procedure described above deviates somewhat from both the referenced MetaLink Note and official documentation. It was arrived at after painful hours of trial and error using a pair of VMware images that had to be rolled back several times during experimentation. I’ll be using this process the next time I do this and will post any corrections here.Copyright 2004-2016 Philip Lembo

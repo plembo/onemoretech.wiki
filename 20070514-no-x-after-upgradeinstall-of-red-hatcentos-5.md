@@ -22,4 +22,4 @@ Why is this happening? I actually have no idea. Part of why I have no idea is th
 
 **Solution:** Who knows? Probably a mistake in either an init script or the ordering of the startup sequence. I’m just a mechanic, not an architect. Someone way smarter than me will need to figure that out. For now, see below for the workaround I found on a couple of the lists.
 
-**Workaround:** Edit /etc/grub.conf (that’s not the real location, just the symlink, but don’t worry about that now) and remove the argument “rhgb quiet” from the bootloader line. As a result rhgb won’t load and you’ll get the graphical login on reboot.
+**Workaround:** Edit /etc/grub.conf (that’s not the real location, just the symlink, but don’t worry about that now) and remove the argument “rhgb quiet” from the bootloader line. As a result rhgb won’t load and you’ll get the graphical login on reboot.Copyright 2004-2016 Philip Lembo

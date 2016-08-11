@@ -32,4 +32,4 @@ The following comment says it better than I ever could:
 
 As another commenter put it (although not in these words), this is what you get when you deploy retail box operating systems on desktops used for national security operations. This is what you get after more than a decade of “leadership” by political hacks who wouldn’t know a mandatory access control from a mandatory minimum term. This is what you get when you recruit “top young talent” who can’t keep a bunch of Chinese farmboys from reading our most secret e-mail messages. This is what you get when you have people calling the shots who think the Crackberry is advanced technology, and Twitter is a collaboration solution for grown-ups.
 
-Here we go again. Another billion or so dollars down a rathole.
+Here we go again. Another billion or so dollars down a rathole.Copyright 2004-2016 Philip Lembo

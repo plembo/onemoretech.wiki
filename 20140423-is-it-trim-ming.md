@@ -54,4 +54,4 @@ Red Hat (and many others) recommend using batch discard operations rather than o
     # /etc/cron.weekly/trimssd
     for mount in / /boot /home; do
     	fstrim $mount
-    done
+    doneCopyright 2004-2016 Philip Lembo

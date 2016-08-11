@@ -66,4 +66,4 @@ Its a script that takes a list of IDs and does a search on each ID against Activ
     __END__;
     
 
-`
+`Copyright 2004-2016 Philip Lembo

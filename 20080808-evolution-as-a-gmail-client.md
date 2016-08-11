@@ -46,4 +46,4 @@ One new procedure I learned this time around was how to shutdown evolution and i
 
 `evolution --force-shutdown`
 
-when issued as the logged in user, _after_ closing the evolution client, will completely and safely shut down any evolution processes associated with that user.
+when issued as the logged in user, _after_ closing the evolution client, will completely and safely shut down any evolution processes associated with that user.Copyright 2004-2016 Philip Lembo

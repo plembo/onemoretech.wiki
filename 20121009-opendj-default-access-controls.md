@@ -38,4 +38,4 @@ The problem with this, as I've said before, is that "ldap:///anyone" is NOT anon
      dn = "ldap:///anyone");)
     
 
-Questions, comments, concerns or diatribes may be directed to me at eldapoATlembobrothers.com.
+Questions, comments, concerns or diatribes may be directed to me at eldapoATlembobrothers.com.Copyright 2004-2016 Philip Lembo

@@ -38,4 +38,4 @@ But even with all that, it was the Fedora 12 ui that really drove me from it. Li
 
 When are the ui designers of the world going to get it? Familiarity is more important than “intuition” when it comes to user productivity. That’s why Windows continues to be the dominant desktop operating system, even years after mainstream Linux surpassed it in performance, reliability and stability. There’s nothing intuitive about operating a computer. There never will be, at least until we get halfway decent speech recognition, and even then I’d expect many people who are logic-challenged to struggle. If I could have their undivided attention of the ui development team over at Microsoft and Red Hat for only two minutes, this is the message I’d deliver:
 
-Don’t make me change my ways.
+Don’t make me change my ways.Copyright 2004-2016 Philip Lembo

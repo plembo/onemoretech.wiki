@@ -12,3 +12,4 @@ post_type: post
 
 # Dogtag Certificate System Logo
 
+Copyright 2004-2016 Philip Lembo

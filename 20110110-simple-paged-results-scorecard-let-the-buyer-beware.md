@@ -31,4 +31,4 @@ An integration specialist’s internal alarm bells should go off whenever a prod
 
 Personally and professionally, I think it’s a crime that Simple Paged Results is still not supported by DSEE, especially considering that this standard was first published in 1999. The only explaination for it being missing has to be Sun’s desperate effort to perpetuate lock-in to its own proprietary protocols like Virtual List View (which isn’t nearly as helpful as Simple Paged Results in addressing problems with managing large numbers of results).
 
-Note: Given that [this article](http://eldapo.lembobrothers.com/2008/01/30/searching-active-directory-with-ldapsearch/) is the all-time most viewed on this web site, I’m going to guess that the majority of my readers already know what Simple Paged Results is and how useful it truly is.
+Note: Given that [this article](http://eldapo.lembobrothers.com/2008/01/30/searching-active-directory-with-ldapsearch/) is the all-time most viewed on this web site, I’m going to guess that the majority of my readers already know what Simple Paged Results is and how useful it truly is.Copyright 2004-2016 Philip Lembo

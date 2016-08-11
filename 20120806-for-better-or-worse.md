@@ -12,4 +12,4 @@ post_type: post
 
 # For better or worse
 
-The infamous "7 minutes of terror" video from JPL. Godspeed Curiosity. For the record, this long time spaceflight fan thinks the landing process here is completely insane. But maybe insane enough to work.
+The infamous "7 minutes of terror" video from JPL. Godspeed Curiosity. For the record, this long time spaceflight fan thinks the landing process here is completely insane. But maybe insane enough to work.Copyright 2004-2016 Philip Lembo

@@ -31,4 +31,4 @@ Run:
 
 You will probably have to delete and then recreate your existing interfaces — just be sure to keep a backup! Take special note of the name and MAC address for each of the VMXNet devices you want to connect to.
 
-If the guest is a clone of another guest, you should probably remove and then re-add the network interfaces in the new guest’s profile settings. This will ensure that you’re actually using a unique new interface for each.
+If the guest is a clone of another guest, you should probably remove and then re-add the network interfaces in the new guest’s profile settings. This will ensure that you’re actually using a unique new interface for each.Copyright 2004-2016 Philip Lembo

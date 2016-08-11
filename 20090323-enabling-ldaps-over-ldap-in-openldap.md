@@ -75,4 +75,4 @@ for SSL, and
 
 `ldapsearch -x -ZZ -H 'ldap://ldap.example.com' -D "cn=admin,cn=config" -w adminpassword -b "dc=example,dc=com" -s base "objectclass=*"`
 
-for TLS (where -ZZ requires the op be successful to insure it actually worked).
+for TLS (where -ZZ requires the op be successful to insure it actually worked).Copyright 2004-2016 Philip Lembo

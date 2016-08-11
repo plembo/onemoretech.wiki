@@ -30,4 +30,4 @@ Linux users can obtain the updates by going to [http://get.adobe.com/flashplayer
     gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-adobe-linux
     
 
-It is highly recommended that the package be used for installing it for a first time install of the repo, as it will automatically import Adobe's GPG key. If you happen to have any Windows machines around this might be a good time to review whether or not automatic updates should be turned on. They should.
+It is highly recommended that the package be used for installing it for a first time install of the repo, as it will automatically import Adobe's GPG key. If you happen to have any Windows machines around this might be a good time to review whether or not automatic updates should be turned on. They should.Copyright 2004-2016 Philip Lembo

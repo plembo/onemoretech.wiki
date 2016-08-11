@@ -75,4 +75,4 @@ A couple of things I want to point out about this example. First, the fake uri w
     __END__;
     
 
-Notice that here you don't need to know anything about the Basic Authentication elements (user name and password attributes, realm, etc.), the module deals with that for you. The other "$mech->click()" is no longer necessary when dealing with this kind of authentication.
+Notice that here you don't need to know anything about the Basic Authentication elements (user name and password attributes, realm, etc.), the module deals with that for you. The other "$mech->click()" is no longer necessary when dealing with this kind of authentication.Copyright 2004-2016 Philip Lembo

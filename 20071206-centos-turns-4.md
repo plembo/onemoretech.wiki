@@ -30,4 +30,4 @@ From the front page of the [CentOS Project]():
 > 
 > It has been a wild ride to this point and will no doubt continue to be for the foreseeable future.
 > 
-> Happy Birthday CentOS.org … and here is wishing you many, many more.
+> Happy Birthday CentOS.org … and here is wishing you many, many more.Copyright 2004-2016 Philip Lembo

@@ -27,4 +27,4 @@ If it’s in ARCHIVELOG mode, it will return:
 `LOG MODE  
 \--------------------  
 ARCHIVELOG  
-`
+`Copyright 2004-2016 Philip Lembo

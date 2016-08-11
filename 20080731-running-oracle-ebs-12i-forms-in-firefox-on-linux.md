@@ -12,4 +12,4 @@ post_type: post
 
 # Running Oracle EBS 12i Forms. In Firefox. On Linux
 
-I was told some time ago by my friend and colleague, Oracle consultant extraordinaire Martin Malmstr
+I was told some time ago by my friend and colleague, Oracle consultant extraordinaire Martin MalmstrCopyright 2004-2016 Philip Lembo

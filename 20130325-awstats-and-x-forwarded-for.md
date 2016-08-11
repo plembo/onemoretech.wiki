@@ -19,4 +19,4 @@ We just love our [F5 BigIP LTM's](https://www.f5.com/products/big-ip/big-ip-loca
     LogFormat "%{X-Forwarded-For}i %l %u %t "%r" %>s %b "%{Referer}i" "%{User-Agent}i"" combined
     
 
-The original LogFormat definition has been commented out, the new one inserted just below it. Note this particular change affects only the definition for the "combined" log type format (which is the default format AWStats is set up for).
+The original LogFormat definition has been commented out, the new one inserted just below it. Note this particular change affects only the definition for the "combined" log type format (which is the default format AWStats is set up for).Copyright 2004-2016 Philip Lembo

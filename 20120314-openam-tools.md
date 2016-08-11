@@ -57,4 +57,4 @@ Here "-t" is for the type of agent, and "-e" is the name of the realm. The outpu
     -s http://test1.example.com:8081/openam
     
 
-Here the "-s" stands for "server", the value being the base url where your OpenAM node can be accessed.
+Here the "-s" stands for "server", the value being the base url where your OpenAM node can be accessed.Copyright 2004-2016 Philip Lembo

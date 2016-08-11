@@ -95,4 +95,4 @@ A "brctl show" should also validate that everything is correct:
     virbr0		8000.000000000000	yes		
     
 
-Check to make sure you can reach stuff on your network and the Internet, as well as be reached from a remote host (like a desktop computer with an ssh client).
+Check to make sure you can reach stuff on your network and the Internet, as well as be reached from a remote host (like a desktop computer with an ssh client).Copyright 2004-2016 Philip Lembo

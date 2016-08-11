@@ -40,4 +40,4 @@ changes the administrator password to “administrator”.
 
 (note that `82F2CC0F5A9E82865AC2B48665C2953F43F9181C` would make the password “invalidator”)
 
-4\. Start up Webcache again (preferably with opmnctl).
+4\. Start up Webcache again (preferably with opmnctl).Copyright 2004-2016 Philip Lembo

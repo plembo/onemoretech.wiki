@@ -50,3 +50,4 @@ The new instance booted up as expected and logged the console in as the core
 user. I was then able to set core's password to something and proceed with
 my customizations.
 
+Copyright 2004-2016 Philip Lembo

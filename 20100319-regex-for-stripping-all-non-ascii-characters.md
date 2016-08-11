@@ -21,4 +21,4 @@ NOTE: If you want to filter telephone number data, take a look at [this](http://
     }
     
 
-Note that in this example I replace any of the offending characters with white space. Thanks to the indomitable [Mark Smith](http://www.linkedin.com/ppl/webprofile?vmi=&id=2344759&pvs=pp&authToken=n4Bz&authType=name&locale=en_US&trk=ppro_viewmore&lnk=vw_pprofile) for this one.
+Note that in this example I replace any of the offending characters with white space. Thanks to the indomitable [Mark Smith](http://www.linkedin.com/ppl/webprofile?vmi=&id=2344759&pvs=pp&authToken=n4Bz&authType=name&locale=en_US&trk=ppro_viewmore&lnk=vw_pprofile) for this one.Copyright 2004-2016 Philip Lembo

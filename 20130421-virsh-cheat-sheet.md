@@ -109,4 +109,4 @@ Save domain state:
 Restore domain from file: 
     
     
-    virsh restore domainfile
+    virsh restore domainfileCopyright 2004-2016 Philip Lembo

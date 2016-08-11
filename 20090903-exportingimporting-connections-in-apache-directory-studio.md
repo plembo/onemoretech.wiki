@@ -21,4 +21,4 @@ Importing is as easy as right clicking inside the Connections pane in another ru
 
 Any connection objects with the same name as an existing object will conveniently be renamed to “Copy of…”
 
-Although I would have preferred it if the output file was in some kind of plain text format (like an .xml), I’m not going to complain too vociferously. That, as they say, is life.
+Although I would have preferred it if the output file was in some kind of plain text format (like an .xml), I’m not going to complain too vociferously. That, as they say, is life.Copyright 2004-2016 Philip Lembo

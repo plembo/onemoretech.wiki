@@ -50,4 +50,4 @@ Cursor Text
 0.0.0
 
 Cursor Colour
-85,85,85
+85,85,85Copyright 2004-2016 Philip Lembo

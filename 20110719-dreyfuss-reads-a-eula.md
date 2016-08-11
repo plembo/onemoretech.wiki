@@ -16,4 +16,4 @@ This is really great.
 
 [Richard Dreyfuss reads the iTunes EULA](http://www.cnet.com/8301-30976_1-20068778-10348864.html).
 
-Finally, someone has figured out how to make contracts interesting! Forget about the acting career, they need this guy teaching 1L at Rutgers Camden!
+Finally, someone has figured out how to make contracts interesting! Forget about the acting career, they need this guy teaching 1L at Rutgers Camden!Copyright 2004-2016 Philip Lembo

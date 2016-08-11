@@ -47,4 +47,4 @@ CHANNEL=1
 USERCTL=no  
 IPV6INIT=no  
 PEERDNS=yes  
-`
+`Copyright 2004-2016 Philip Lembo

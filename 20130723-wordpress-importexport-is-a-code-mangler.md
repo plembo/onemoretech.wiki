@@ -12,4 +12,4 @@ post_type: post
 
 # WordPress import/export is a code mangler
 
-Particularly unfriendly to xml and php, but I'm sure there's code in other languages that can fall victim to it, leading me to ask the question, "WHAT EXACTLY DID YOU THINK THOSE <PRE> TAGS WERE FOR????".
+Particularly unfriendly to xml and php, but I'm sure there's code in other languages that can fall victim to it, leading me to ask the question, "WHAT EXACTLY DID YOU THINK THOSE <PRE> TAGS WERE FOR????".Copyright 2004-2016 Philip Lembo

@@ -45,4 +45,4 @@ Program terminated with signal 6, Aborted.
 #0 0×000000385d030265 in ?? ()  
 (gdb)`
 
-In each case above the name of the core file, found in /var/tmp, is named core.4575. Note that I ran these commands as root, since the core file in question was owned by and only readable by that user.
+In each case above the name of the core file, found in /var/tmp, is named core.4575. Note that I ran these commands as root, since the core file in question was owned by and only readable by that user.Copyright 2004-2016 Philip Lembo

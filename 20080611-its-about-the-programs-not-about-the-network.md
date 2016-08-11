@@ -16,4 +16,4 @@ From the corporate security documentary (not yet generally released), [The New F
 
 > Computer security people have been focusing on trying to protect network traffic, from getting data from point A to point B, and _that_ paradigm … has failed.
 > 
-> It’s about the programs, not about the network.
+> It’s about the programs, not about the network.Copyright 2004-2016 Philip Lembo

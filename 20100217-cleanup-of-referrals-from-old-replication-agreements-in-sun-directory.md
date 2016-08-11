@@ -57,4 +57,4 @@ To remove, say the last replica from this list, you’d use ldapmodify to apply 
 
 For this to work you should apply the change to all remaining master directories within a minute or two of each other, otherwise replication will undue your hard work.
 
-After giving the system a few minutes to chew on this task, you can go to the console and delete the offending referral.
+After giving the system a few minutes to chew on this task, you can go to the console and delete the offending referral.Copyright 2004-2016 Philip Lembo

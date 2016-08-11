@@ -12,4 +12,4 @@ post_type: post
 
 # Operation ORCHESTRA
 
-An informative and entertaining romp through a [fictional annual report](http://mirrors.dotsrc.org/fosdem/2014/Janson/Sunday/NSA_operation_ORCHESTRA_Annual_Status_Report.webm) from our favorite intelligence agency by Poul-Henning Kamp at this year's [FOSDEM](https://fosdem.org/2014/) conference. Some more videos from the week can be found [here](http://video.fosdem.org/2014/).
+An informative and entertaining romp through a [fictional annual report](http://mirrors.dotsrc.org/fosdem/2014/Janson/Sunday/NSA_operation_ORCHESTRA_Annual_Status_Report.webm) from our favorite intelligence agency by Poul-Henning Kamp at this year's [FOSDEM](https://fosdem.org/2014/) conference. Some more videos from the week can be found [here](http://video.fosdem.org/2014/).Copyright 2004-2016 Philip Lembo

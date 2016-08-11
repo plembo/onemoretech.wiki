@@ -49,4 +49,4 @@ The only problem I have now is that Text::Unaccent::PurePerl requires perl 5.8 o
 
 POSTSCRIPT:
 
-To keep things clean in my environment I’ve located the modified version of this module to `Custom::Text::Unaccent::PurePerl`.
+To keep things clean in my environment I’ve located the modified version of this module to `Custom::Text::Unaccent::PurePerl`.Copyright 2004-2016 Philip Lembo

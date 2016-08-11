@@ -19,4 +19,4 @@ Really good article up on [The Register](http://www.theregister.co.uk) about the
 
 The author’s comment that follows reveals the sharp contrast with what you find in both public _and_ private projects today:
 
-> This was before the era of “corporate re-engineering” \- where innovation came to mean reshuffling the administration, rebranding, and a high turnover of management fads. It’s impossible to conceive how the EU or the US could achieve such results in a short space of time today. The modest space programs today take many years to omplete.
+> This was before the era of “corporate re-engineering” \- where innovation came to mean reshuffling the administration, rebranding, and a high turnover of management fads. It’s impossible to conceive how the EU or the US could achieve such results in a short space of time today. The modest space programs today take many years to omplete.Copyright 2004-2016 Philip Lembo

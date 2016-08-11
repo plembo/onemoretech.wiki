@@ -750,3 +750,4 @@ ldappasswordmodify \
 -n newadminpassword
 ```
 ### Fin
+Copyright 2004-2016 Philip Lembo

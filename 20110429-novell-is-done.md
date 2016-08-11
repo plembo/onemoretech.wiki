@@ -23,4 +23,4 @@ The price was $2.2 billion. As El Reg points out with its usual flair:
 
 The portfolio of over 800 software patents still needs to be sold to a consortium of Novell’s former rivals and hangers-on that includes Oracle, Microsoft, EMC and Apple. Recently the terms of that deal [were changed](http://www.justice.gov/opa/pr/2011/April/11-at-491.html) to address the concerns of outside parties like the [Open Source Initiative](http://www.opensource.org/node/562). One of the new terms subjects the patents to the open source GPLv2 and OIN (Open Invention Network) licenses.
 
-Of course, none of this changes my eternal hatred of Eric Schmidt: whose rank mismanagement of the company caused Novell’s stock to tank when I still owned it.
+Of course, none of this changes my eternal hatred of Eric Schmidt: whose rank mismanagement of the company caused Novell’s stock to tank when I still owned it.Copyright 2004-2016 Philip Lembo

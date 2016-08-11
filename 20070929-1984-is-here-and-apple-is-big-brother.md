@@ -24,4 +24,4 @@ Scoble, whose own son’s (unmodified) iPhone has been damaged, posted that [App
 
 How ironic that the company whose it’s break-out PR event was a commerical evoking the metaphor of Orwell’s 1984, with itself as the lone rebel against the computing Big Brother of the day, IBM, has now been revealed to have morphed into Big Brother itself.
 
-(One blog I read on this had a link to the famous Applie 1984 video, which, of course, was in Quicktime format and required the plugin to view — which true freedom-loving techies like myself who run open source operating systems and browsers can’t access)
+(One blog I read on this had a link to the famous Applie 1984 video, which, of course, was in Quicktime format and required the plugin to view — which true freedom-loving techies like myself who run open source operating systems and browsers can’t access)Copyright 2004-2016 Philip Lembo

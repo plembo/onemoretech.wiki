@@ -16,4 +16,4 @@ post_type: post
 
 [CASSINI MISSION](http://vimeo.com/24410924) from [Chris Abbas](http://vimeo.com/cabbas) on [Vimeo](http://vimeo.com).
 
-Grabbed from [APOD](http://apod.nasa.gov/apod/ap110613.html), 13 June 2011. Full screen mode, with sound, is highly recommended.
+Grabbed from [APOD](http://apod.nasa.gov/apod/ap110613.html), 13 June 2011. Full screen mode, with sound, is highly recommended.Copyright 2004-2016 Philip Lembo

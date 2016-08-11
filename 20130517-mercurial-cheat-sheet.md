@@ -31,4 +31,4 @@ To undo a change to a file before you've committed:
 The above works with wildcards, but I wouldn't.. To back out the last changeset committed: 
     
     
-    hg backout -m 'Back out this change' tip
+    hg backout -m 'Back out this change' tipCopyright 2004-2016 Philip Lembo

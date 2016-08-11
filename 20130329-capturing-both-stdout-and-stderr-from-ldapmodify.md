@@ -18,4 +18,4 @@ Or ldapsearch, actually. Syntax follows.  Making a note of this because I actual
     ldapmodify -h localhost -D "cn=directory manager" -w xxxx -c -f changes.ldif >ops.log 2>&1
     
 
-That's all there is to it. The key is in the "2>&1" at the end, which captures stderr and pipes it to stdout for inclusion of both in your log file.
+That's all there is to it. The key is in the "2>&1" at the end, which captures stderr and pipes it to stdout for inclusion of both in your log file.Copyright 2004-2016 Philip Lembo

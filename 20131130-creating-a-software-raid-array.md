@@ -83,4 +83,4 @@ Enter the following commands (in this order): **n** (to create a new, empty, par
     tmpfs                    3.9G   36K  3.9G   1% /tmp
     /dev/sda1                477M  101M  347M  23% /boot
     /dev/mapper/fedora-home  7.6G   61M  7.1G   1% /home
-    /dev/mapper/vg1-data     1.8T  125G  1.6T   8% /data
+    /dev/mapper/vg1-data     1.8T  125G  1.6T   8% /dataCopyright 2004-2016 Philip Lembo

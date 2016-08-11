@@ -22,4 +22,4 @@ post_type: post
         -> LINES TERMINATED BY '\n'
         -> FROM ofProperty;
 
-This will print the contents of the ofProperty table to a passably formatted text file. Something nice to have when the auditors ask.
+This will print the contents of the ofProperty table to a passably formatted text file. Something nice to have when the auditors ask.Copyright 2004-2016 Philip Lembo

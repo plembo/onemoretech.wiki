@@ -25,4 +25,4 @@ Oh, wait. It seems like the folks in India, who are obviously better at business
 <a href="http://www.businessweek.com/technology/content/apr2008/tc2008043_261385.htm?campaign_id=rss_tech  
 ">Outsourcing at Home
 
-And they’re going to make a fortune. As will U.S. firms that begin to finally clue in to the great potential for this market — like the Triangle’s own [Rural Sourcing](http://www.ruralsource.com/) of Durham, NC (not that their website got any play at all in either of the above articles — although there’s a nice piece [here](http://www.npr.org/templates/story/story.php?storyId=4496502) that appeared on [NPR](http://www.npr.org) back in 2005).
+And they’re going to make a fortune. As will U.S. firms that begin to finally clue in to the great potential for this market — like the Triangle’s own [Rural Sourcing](http://www.ruralsource.com/) of Durham, NC (not that their website got any play at all in either of the above articles — although there’s a nice piece [here](http://www.npr.org/templates/story/story.php?storyId=4496502) that appeared on [NPR](http://www.npr.org) back in 2005).Copyright 2004-2016 Philip Lembo

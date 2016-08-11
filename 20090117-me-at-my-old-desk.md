@@ -12,4 +12,4 @@ post_type: post
 
 # Me at my old desk
 
-Phil Lembo, Directory & Identity Management guy, at his old desk in the New York headquarters of a Fortune 500 distribution company. And loving it.
+Phil Lembo, Directory & Identity Management guy, at his old desk in the New York headquarters of a Fortune 500 distribution company. And loving it.Copyright 2004-2016 Philip Lembo

@@ -132,4 +132,4 @@ Here’s the link to the code: [CIS Apache Web Server Scoring Tool for the 2.1.0
     
      [Section 1.18] Access Control Directives
      [PASSED]       Directory entry for "/" is properly configured. allowoverride None
-     [FAILED
+     [FAILEDCopyright 2004-2016 Philip Lembo

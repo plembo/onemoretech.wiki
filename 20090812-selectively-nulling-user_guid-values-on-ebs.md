@@ -22,4 +22,4 @@ Something like:
 
 `SQL> update FND_USER  
 SQL> set USER_GUID = ''  
-SQL> where USER_GUID >= '7056F%';`
+SQL> where USER_GUID >= '7056F%';`Copyright 2004-2016 Philip Lembo

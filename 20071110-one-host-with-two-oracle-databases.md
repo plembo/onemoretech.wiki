@@ -131,4 +131,4 @@ INFO: >>>>>>>>>>> The Database Control URL is http://myhost.mydomain.com:1158/em
 Enterprise Manager configuration completed successfully  
 FINISHED EMCA at Nov 8, 2007 10:34:37 PM
 
-That was it.
+That was it.Copyright 2004-2016 Philip Lembo

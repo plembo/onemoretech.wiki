@@ -24,4 +24,4 @@ Over the weekend I accomplished the first part: getting a Windows image up and r
 
 What will follow in a series of posts will be a description of what I did and how I did it. Included will be some tricks and tips on dealing with hardware, transporting and manipulating disk images, and the continuing eccentricities of VMware Server.
 
-Hopefully someone will find it helpful.
+Hopefully someone will find it helpful.Copyright 2004-2016 Philip Lembo

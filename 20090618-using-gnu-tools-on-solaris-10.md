@@ -73,4 +73,4 @@ sudo
 wget  
 xpm`
 
-What _not_ to install? My number one candidate would be the Sunfreeware `binutils` package. In the past I’ve found that the native Sun versions of these utilities (a partial list would be:` ld, as, ar, nm, strings, strip`; see full description on [project site](http://sources.redhat.com/binutils/)). As usual, YMMV.
+What _not_ to install? My number one candidate would be the Sunfreeware `binutils` package. In the past I’ve found that the native Sun versions of these utilities (a partial list would be:` ld, as, ar, nm, strings, strip`; see full description on [project site](http://sources.redhat.com/binutils/)). As usual, YMMV.Copyright 2004-2016 Philip Lembo

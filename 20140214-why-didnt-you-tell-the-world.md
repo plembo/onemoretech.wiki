@@ -12,4 +12,4 @@ post_type: post
 
 # Why didn't you tell the world?
 
-One of my favorite movie scenes of all time.  From Dr. Strangelove, the Doomsday Machine explained: [youtube http://www.youtube.com/watch?v=-mUCLHzWiJo&w;=420&h;=315]
+One of my favorite movie scenes of all time.  From Dr. Strangelove, the Doomsday Machine explained: [youtube http://www.youtube.com/watch?v=-mUCLHzWiJo&w;=420&h;=315]Copyright 2004-2016 Philip Lembo

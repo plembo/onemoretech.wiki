@@ -40,4 +40,4 @@ It doesn’t have to be this way though. There are literally thousands of experi
 
 Might I suggest that school officials consider making a “raid” on these at risk professionals right now, before they move off into more stable and lucrative careers in things like law or medicine?
 
-Just a thought.
+Just a thought.Copyright 2004-2016 Philip Lembo

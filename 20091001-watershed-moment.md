@@ -24,4 +24,4 @@ This is a very important case, whose decision will undeniably shape the course o
 
 > This case offers an opportunity to restore the historical and well-founded boundries for patentable subject matter that exclude abstract ideas from patent eligibility. It also offers an opportunity to reaffirm the rule, supported both by case law and by sound policy, that computer software is among the types of abstract subject matter that are not patentable…
 
-Bilsky v. Kappos, ___U.S.___ (2009), Brief _Amicus Curiae_ of Red Hat, Inc., p. 6.
+Bilsky v. Kappos, ___U.S.___ (2009), Brief _Amicus Curiae_ of Red Hat, Inc., p. 6.Copyright 2004-2016 Philip Lembo

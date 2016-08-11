@@ -67,4 +67,4 @@ Second, the way this is currently written, everything that gets typed by the use
 
 `
 
-The `ReadMode` method in `Term::ReadKey` lets you toggle echoing off and back on again with either a friendly label (’noecho’ or ‘restore’) or a numeric value (2 for ‘noecho’ and 0 for ‘restore’). This little tip was courtesy of [perlfaq8](http://faq.perl.org/perlfaq8.html), which can be accessed by doing a “perldoc perlfaq8”. If you wanted to just pull back the discussion of passwords, you can issue “perldoc -q passwords” and the system will retrieve it for you.
+The `ReadMode` method in `Term::ReadKey` lets you toggle echoing off and back on again with either a friendly label (’noecho’ or ‘restore’) or a numeric value (2 for ‘noecho’ and 0 for ‘restore’). This little tip was courtesy of [perlfaq8](http://faq.perl.org/perlfaq8.html), which can be accessed by doing a “perldoc perlfaq8”. If you wanted to just pull back the discussion of passwords, you can issue “perldoc -q passwords” and the system will retrieve it for you.Copyright 2004-2016 Philip Lembo

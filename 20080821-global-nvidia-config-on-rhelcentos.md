@@ -33,4 +33,4 @@ Here’s a trick I recently picked up on globally fixing an NVIDIA card’s conf
 
 This has come in very handy on my home workstation, whose Dell monitor (an “old” FP1907), has pretty crummy contrast as driven with factory settings on my NVIDIA 6200TC adapter — making it look “washed out” and uncomfortable to use . By turning the gamma down a bit, its now more bearable
 
-Thanks to the user who calls himself kraney in [this](http://www.nvnews.net/vbulletin/archive/index.php/t-61396.html) thread for providing the above procedure.
+Thanks to the user who calls himself kraney in [this](http://www.nvnews.net/vbulletin/archive/index.php/t-61396.html) thread for providing the above procedure.Copyright 2004-2016 Philip Lembo
