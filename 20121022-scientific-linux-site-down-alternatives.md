@@ -46,4 +46,6 @@ Here's my /etc/yum.repos.d/sl.repo:
     gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-sl file:///etc/pki/rpm-gpg/RPM-GPG-KEY-sl6 file:///etc/pki/rpm-gpg/RPM-GPG-KEY-cern
     
 
-Note is you're configured to use sl6x you should also modify sl6x.repo.Copyright 2004-2016 Philip Lembo
+Note is you're configured to use sl6x you should also modify sl6x.repo.
+
+Copyright 2004-2016 Philip Lembo

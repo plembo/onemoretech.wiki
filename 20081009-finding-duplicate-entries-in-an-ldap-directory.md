@@ -100,4 +100,6 @@ As usual, “” at the end of a line indicates it should continue, but for the 
 
 `
 
-There. Doesn’t that feel better now?Copyright 2004-2016 Philip Lembo
+There. Doesn’t that feel better now?
+
+Copyright 2004-2016 Philip Lembo

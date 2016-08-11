@@ -76,4 +76,6 @@ to check for errors. The btsync console should now be available at the url http:
     systemctl disable btsync@backup
     
 
-After doing this for each user you should then whack the ~/.btsync configuration directory in each user's home and then delete the btsync@.service under /etc/systemd/system, and btsync under /usr/local/bin.Copyright 2004-2016 Philip Lembo
+After doing this for each user you should then whack the ~/.btsync configuration directory in each user's home and then delete the btsync@.service under /etc/systemd/system, and btsync under /usr/local/bin.
+
+Copyright 2004-2016 Philip Lembo

@@ -12,4 +12,6 @@ post_type: post
 
 # Here comes the Sun
 
-_This_ is an example of the perfect blending of science, web technology and art:Copyright 2004-2016 Philip Lembo
+_This_ is an example of the perfect blending of science, web technology and art:
+
+Copyright 2004-2016 Philip Lembo

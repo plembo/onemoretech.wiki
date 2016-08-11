@@ -16,4 +16,6 @@ From the [New York Times](http://www.nytimes.com):
 
 [Microsoft is Rebuffed by Standards Body](http://www.nytimes.com/2007/09/04/technology/04cnd-soft.html?ex=1346558400&en=9abed8f7fbef2807&ei=5090&partner=rssuserland&emc=rss)
 
-> MicrosoftCopyright 2004-2016 Philip Lembo
+> Microsoft
+
+Copyright 2004-2016 Philip Lembo

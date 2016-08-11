@@ -20,4 +20,6 @@ To do a global search and replace in vi, use the following at the colon prompt:
 
 The above will search and replace “oldtext” with “newtext ” throughout the document. The “%s” switch tells it to search every line in the file; “/g” says search the entire line; and “/i” says search case-insensitively.
 
-To search only the current line, use “s” instead of “%s”.Copyright 2004-2016 Philip Lembo
+To search only the current line, use “s” instead of “%s”.
+
+Copyright 2004-2016 Philip Lembo

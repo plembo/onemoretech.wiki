@@ -31,4 +31,6 @@ In deployments to over 4,000 users you will want your Java VM to be a bit larger
     <param name="File" value="../logs/error.log" />
     
 
-Note: These changes set the log file location relative to $OPENFIRE_HOME, as shipped log writing does not work because the variable used, $openfire_home (all lower case), is not properly defined. 9\. Start the service back up ($OPENFIRE_HOME/bin/openfire start). After using this procedure a few times I've found that the service has to be restarted one additional time for the new version number to be reflected in the admin console, not sure why exactly, but there it is.Copyright 2004-2016 Philip Lembo
+Note: These changes set the log file location relative to $OPENFIRE_HOME, as shipped log writing does not work because the variable used, $openfire_home (all lower case), is not properly defined. 9\. Start the service back up ($OPENFIRE_HOME/bin/openfire start). After using this procedure a few times I've found that the service has to be restarted one additional time for the new version number to be reflected in the admin console, not sure why exactly, but there it is.
+
+Copyright 2004-2016 Philip Lembo

@@ -26,4 +26,6 @@ Be sure to explicity umount the drive after making this change. Then remove and 
 
 If you need to do this for an ext2 or ext3 formatted stick, use the `e2label` utility:
 
-`e2label /dev/sdb1 KINGS4G1`Copyright 2004-2016 Philip Lembo
+`e2label /dev/sdb1 KINGS4G1`
+
+Copyright 2004-2016 Philip Lembo

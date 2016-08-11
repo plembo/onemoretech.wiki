@@ -30,4 +30,6 @@ Here is the path:
 
 `/opt/fedora-ds/clients/orgchart/html/orgicon.gif`
 
-So now you know.Copyright 2004-2016 Philip Lembo
+So now you know.
+
+Copyright 2004-2016 Philip Lembo

@@ -14,4 +14,6 @@ post_type: post
 
 This is for my mangers. The only question is, will they laugh, or cry?
 
-![](/wp-content/images/23765strip.gif)Copyright 2004-2016 Philip Lembo
+![](/wp-content/images/23765strip.gif)
+
+Copyright 2004-2016 Philip Lembo

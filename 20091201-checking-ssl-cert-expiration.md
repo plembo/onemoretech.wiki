@@ -66,4 +66,6 @@ More [openssl](http://www.openssl.org) command line fun (like how to display the
     
     	print "Cert not expiredn";
     
-    }Copyright 2004-2016 Philip Lembo
+    }
+
+Copyright 2004-2016 Philip Lembo

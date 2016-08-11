@@ -16,4 +16,6 @@ The Federal Communications Commission (FCC) came down on the side of [Net Neutra
 
 The [press release](http://hraunfoss.fcc.gov/edocs_public/attachmatch/DOC-284286A1.pdf) from the Commission sums up the case and their disposition nicely.
 
-“The Commission concluded that the end result of ComcastCopyright 2004-2016 Philip Lembo
+“The Commission concluded that the end result of Comcast
+
+Copyright 2004-2016 Philip Lembo

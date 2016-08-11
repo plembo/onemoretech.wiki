@@ -41,4 +41,6 @@ That said, here’s a short list of issues I found:
 One thing I hope is that the RHEL development makes sure that the final release “does no harm”. For the brief time between the initial release of RHEL 4 and the 4U1 respin there were a number of systems we couldn’t install it on because the shipping drivers couldn’t recognize SATA disk in native mode (running in compatability mode impose such a severe performance hit we chose to stick with RHEL until the problem was resolved). While we could have corrected the problem and done our own respin, that’s not what businesses pay subscriptions for.
 
 ![codeinhell-300.jpg](http://eldapo.lembobrothers.com/wp-content/images/codeinhell-300.jpg)  
-(Fedora 11 is code-named _Leonides_)Copyright 2004-2016 Philip Lembo
+(Fedora 11 is code-named _Leonides_)
+
+Copyright 2004-2016 Philip Lembo

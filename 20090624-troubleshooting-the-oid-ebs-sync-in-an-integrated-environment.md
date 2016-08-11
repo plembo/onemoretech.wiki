@@ -27,4 +27,6 @@ This short paragraph, for example, is worth its weight in gold:
 > 
 > 4\. ODISRV (Oracle Directory Integration Server) will check if any provisioning profile is enabled to pull data from Apps.
 > 
-> 5\. OID provisioning server will consume business events from Apps (11i/R12)Copyright 2004-2016 Philip Lembo
+> 5\. OID provisioning server will consume business events from Apps (11i/R12)
+
+Copyright 2004-2016 Philip Lembo

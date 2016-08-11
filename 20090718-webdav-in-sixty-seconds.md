@@ -31,4 +31,6 @@ Setting this up on an open source Linux system is actually quite simple. If you 
 
 That’s all there is to it! You could also add directives like “IndexOptions FancyIndexing” or “AddDefaultCharset UTF-8” as Vivek does, but the “Options +Indexes” shown will result in an error as an illegal in the context of a standard Apache 2.2 conf file on RHEL 5.3 — so don’t bother. Indexes are turned on further up the conf file in any event, so you won’t lose anything here.
 
-I tested this by using Nautilus to set up a desktop connection object: Places… Connect to Server… WebDAV, filling out the connection details (host, directory name, user ID and connection name), and giving my LDAP password when prompted. An optional step would be saving the password to your Gnome Keyring.Copyright 2004-2016 Philip Lembo
+I tested this by using Nautilus to set up a desktop connection object: Places… Connect to Server… WebDAV, filling out the connection details (host, directory name, user ID and connection name), and giving my LDAP password when prompted. An optional step would be saving the password to your Gnome Keyring.
+
+Copyright 2004-2016 Philip Lembo

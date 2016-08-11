@@ -80,4 +80,6 @@ Then go into the `web.xml` and remove the comment around the `security-constrain
 
 The role and user (username=password) definitions for the Web Console are located under `$JBOSS_HOME/server/all/deploy/management/console-mgr.sar/web-console.war/WEB-INF/classes` in `web-console-roles.properties` and `web-console-users.properties`, respectively. Again, I would at least change the password for the admin user from the default “admin”.
 
-After making all these changes it’s a good idea to stop and then start jboss, making sure to leave a “decent interval” between for it to completely shut down.Copyright 2004-2016 Philip Lembo
+After making all these changes it’s a good idea to stop and then start jboss, making sure to leave a “decent interval” between for it to completely shut down.
+
+Copyright 2004-2016 Philip Lembo

@@ -62,4 +62,6 @@ Note that the first operational line of the script sources an .env file to set a
 
 A useful technique I picked up while writing these is how to parse the ias.properties file for the infrastructure database SID using grep and cut. The most obvious alternative to this would be to hardcode the SID into each copy of the script. That’s not a very palatable solution when you’ve got more than a dozen instances running on your network though. Another option would have been to have the script prompt the user for this value. Again, that seemed too damn tedious to me.
 
-(I considered writing a single script with “case” blocks to enable invoking with a start or stop option, but we’d already widely deployed the separate start and stop scripts in our environment and I wanted to minimize the need for redoing more of our procedural documentation than necessary)Copyright 2004-2016 Philip Lembo
+(I considered writing a single script with “case” blocks to enable invoking with a start or stop option, but we’d already widely deployed the separate start and stop scripts in our environment and I wanted to minimize the need for redoing more of our procedural documentation than necessary)
+
+Copyright 2004-2016 Philip Lembo

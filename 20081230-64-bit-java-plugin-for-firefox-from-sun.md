@@ -24,4 +24,6 @@ After installing was able to watch ol’ Duke do his little dance by going to th
 
 Although I’d really love to use the packaged versions of Java available for my distribution, these are unfortunately too inflexible, and eccentric, for my purposes, just as they are over on [Red Hat](http://www.redhat.com) ([jpackage](http://www.jpackage.org))– especially given that I still need to switch easily from 64 to 32 bit for some applications. Of course, no distro is perfect. Although there’s always time for someone to prove me wrong on that…
 
-Initial Test Results: Passes on most counts. Still fails to properly run [Runescape](http://www.runescape.com), and as a result that site now becomes the new gold standard for compatibility.Copyright 2004-2016 Philip Lembo
+Initial Test Results: Passes on most counts. Still fails to properly run [Runescape](http://www.runescape.com), and as a result that site now becomes the new gold standard for compatibility.
+
+Copyright 2004-2016 Philip Lembo

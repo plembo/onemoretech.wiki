@@ -32,4 +32,6 @@ There will be lots of work ahead. Rebuilding my home workstation is something Iâ
 
 Well, that about says it.
 
-</rant>Copyright 2004-2016 Philip Lembo
+</rant>
+
+Copyright 2004-2016 Philip Lembo

@@ -16,4 +16,6 @@ I’ve only seen the BSOD (Blue Screen Of Death) of a Windows machine inside VMw
 
 A completely virtual system throws a STOP error with the familiar IRQ_LESS_THAN_OR_EQUAL characteristic of a hardware device driver problem. Now that’s something. You know you’ve been running Linux too long when you begin to see such things as … inconvenient.
 
-Proof once again that no matter what hardware you throw at Windows, you always have a better than equal chance that the O/S will find some incompatibility providing it with an excuse to cause you pain.Copyright 2004-2016 Philip Lembo
+Proof once again that no matter what hardware you throw at Windows, you always have a better than equal chance that the O/S will find some incompatibility providing it with an excuse to cause you pain.
+
+Copyright 2004-2016 Philip Lembo

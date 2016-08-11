@@ -26,4 +26,6 @@ More info on [wikipedia](http://www.wikipedia.org) itself, in [this](http://en.w
 
 Oh, yes. The obligatory screenshot, courtesy of the aforementioned wikipedia.
 
-![](/wp-content/images/screenshot-intellipedia.png)Copyright 2004-2016 Philip Lembo
+![](/wp-content/images/screenshot-intellipedia.png)
+
+Copyright 2004-2016 Philip Lembo

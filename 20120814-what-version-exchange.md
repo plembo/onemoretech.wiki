@@ -96,4 +96,6 @@ Microsoft Exchange Server 2010
 14.0.639.21
 
 Microsoft Exchange Server 2010 SP1
-14.1.218.15Copyright 2004-2016 Philip Lembo
+14.1.218.15
+
+Copyright 2004-2016 Philip Lembo

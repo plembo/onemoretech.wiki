@@ -19,4 +19,6 @@ Teaching the kid python today and decided it would be nice to be able to run scr
 
 ` ![](http://eldapo.lembobrothers.com/wp-content/uploads/2011/08/4_python_tool.png)
 
-This tells gedit to use python to execute your current document with the python interpreter when you select this tool. To use the new tool, just open up a script in gedit and then select "Tools... External Tools ... Python. Program output appears in a window that open up in the bottom half of the editor. In addition to python, I've also got gedit to let me execute perl scripts from within the editor. ![](http://eldapo.lembobrothers.com/wp-content/uploads/2011/08/5_perl_tool.png)Copyright 2004-2016 Philip Lembo
+This tells gedit to use python to execute your current document with the python interpreter when you select this tool. To use the new tool, just open up a script in gedit and then select "Tools... External Tools ... Python. Program output appears in a window that open up in the bottom half of the editor. In addition to python, I've also got gedit to let me execute perl scripts from within the editor. ![](http://eldapo.lembobrothers.com/wp-content/uploads/2011/08/5_perl_tool.png)
+
+Copyright 2004-2016 Philip Lembo

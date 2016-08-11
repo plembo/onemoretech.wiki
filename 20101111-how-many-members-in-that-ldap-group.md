@@ -30,4 +30,6 @@ Output would look something like:
 
 **` 1010 3084 67765`**
 
-Number of uniquemembers will be in the leftmost column.Copyright 2004-2016 Philip Lembo
+Number of uniquemembers will be in the leftmost column.
+
+Copyright 2004-2016 Philip Lembo

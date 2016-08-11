@@ -40,4 +40,6 @@ After downloading the package, I extracted it’s contents to a temporary direct
 
 and then copied the files under libstdctmp/usr/lib into /usr/lib32 (/usr/lib being for 64-bit binaries on x86_64 Ubuntu, the reverse of the practice on Red Hat systems — where /usr/lib64 is reserved for 64-bit libs and /usr/lib continues to the hold 32-bit ones). I then ran Sun’s setup program again and voila, it worked!
 
-![](/wp-content/images/sundsconsole_ubuntu1.png)Copyright 2004-2016 Philip Lembo
+![](/wp-content/images/sundsconsole_ubuntu1.png)
+
+Copyright 2004-2016 Philip Lembo

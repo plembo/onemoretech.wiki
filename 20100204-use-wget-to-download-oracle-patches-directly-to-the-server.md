@@ -33,4 +33,6 @@ http-passwd=yeah_right output-document=p6890831_111070_Linux-x86.zip
 http://updates.oracle.com/ARULink/Download/process_form/   
 p6890831_111070_Linux-x86.zip?file_id=25070608&aru=10498637   
 &userid=ml-mlbrown&email=work@mlbrown.com&patch_password=   
-&patch_file=p6890831_111070_Linux-x86.zip`Copyright 2004-2016 Philip Lembo
+&patch_file=p6890831_111070_Linux-x86.zip`
+
+Copyright 2004-2016 Philip Lembo

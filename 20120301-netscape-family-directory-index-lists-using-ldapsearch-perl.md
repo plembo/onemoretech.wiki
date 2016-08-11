@@ -67,4 +67,6 @@ This will just list all the indexes for the "userRoot" database. You can pipe it
     }
     $ldap->unbind;
     close FH;
-    __END__;Copyright 2004-2016 Philip Lembo
+    __END__;
+
+Copyright 2004-2016 Philip Lembo

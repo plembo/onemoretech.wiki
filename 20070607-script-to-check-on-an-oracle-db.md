@@ -24,4 +24,6 @@ echo “db is up”
 else  
 echo “db is down”  
 fi  
-`Copyright 2004-2016 Philip Lembo
+`
+
+Copyright 2004-2016 Philip Lembo

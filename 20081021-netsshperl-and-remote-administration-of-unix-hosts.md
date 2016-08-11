@@ -36,4 +36,6 @@ For those who’ve never tried it, remotely administering Unix hosts, particular
     
     print $stdout, "n";
     
-    __END__;Copyright 2004-2016 Philip Lembo
+    __END__;
+
+Copyright 2004-2016 Philip Lembo

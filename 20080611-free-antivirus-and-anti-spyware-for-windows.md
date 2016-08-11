@@ -22,4 +22,6 @@ ClamWin is the Windows version of the popular [clamav](http://www.clamav.net/) a
 
 ![Spybot Logo](/wp-content/images/spybotsd-222x62.gif)
 
-Spybot Search & Destroy is a product I only recently tried myself. While it is not open source, it is free, and maintained by a team of devoted volunteers led by Patrick Kolla under the umbrella of Safer Networking Limited. In the short time I’ve been running it it’s proved to be an amazingly effective, well-engineered and unintrusive product. While any anti-spyware product is going to be hard on performance when doing a full disk scan, the nice thing about Spybot is that the time it takes to do a scan is significantly less than other products.Copyright 2004-2016 Philip Lembo
+Spybot Search & Destroy is a product I only recently tried myself. While it is not open source, it is free, and maintained by a team of devoted volunteers led by Patrick Kolla under the umbrella of Safer Networking Limited. In the short time I’ve been running it it’s proved to be an amazingly effective, well-engineered and unintrusive product. While any anti-spyware product is going to be hard on performance when doing a full disk scan, the nice thing about Spybot is that the time it takes to do a scan is significantly less than other products.
+
+Copyright 2004-2016 Philip Lembo

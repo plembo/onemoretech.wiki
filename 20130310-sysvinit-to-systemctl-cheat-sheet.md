@@ -69,4 +69,6 @@ Used to list what levels this service is configured on or off
 
 chkconfig httpd --add 
 systemctl daemon-reload 
-Used when you create a new service file or modify any configurationCopyright 2004-2016 Philip Lembo
+Used when you create a new service file or modify any configuration
+
+Copyright 2004-2016 Philip Lembo

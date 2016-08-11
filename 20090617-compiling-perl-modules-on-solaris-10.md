@@ -51,4 +51,6 @@ This may or may not cause problems. Please check your installation of perl
 if you have problems building this extension.  
 Writing Makefile for Text::Iconv 
 
-Well, it passed make and make test so I went ahead and installed.Copyright 2004-2016 Philip Lembo
+Well, it passed make and make test so I went ahead and installed.
+
+Copyright 2004-2016 Philip Lembo

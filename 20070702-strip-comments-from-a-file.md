@@ -34,4 +34,6 @@ Another oldie but goodie from [Gary Utz](http://garyutz.com):
     print O @output;
     close(O);
 
-He _is_ amazing, isn't he?Copyright 2004-2016 Philip Lembo
+He _is_ amazing, isn't he?
+
+Copyright 2004-2016 Philip Lembo

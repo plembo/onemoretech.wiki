@@ -39,4 +39,6 @@ The pipe operator is absolutely essential to making this work, as is the use of 
 
 (I use the full path to the executable as a matter of habit, root’s environment should contain /usr/sbin — well, it _should_.)
 
-Now all I have to do is write a script to invoke it remotely.Copyright 2004-2016 Philip Lembo
+Now all I have to do is write a script to invoke it remotely.
+
+Copyright 2004-2016 Philip Lembo

@@ -45,4 +45,6 @@ Recently I decided to segregate modified modules out from the main perl distribu
 
 The only thing you need to do to make this work is change the package declaration in the first line of the module to:
 
-`package Custom::Net::LDAP::LDIF`Copyright 2004-2016 Philip Lembo
+`package Custom::Net::LDAP::LDIF`
+
+Copyright 2004-2016 Philip Lembo

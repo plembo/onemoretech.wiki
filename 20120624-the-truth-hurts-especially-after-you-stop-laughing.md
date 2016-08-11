@@ -24,4 +24,6 @@ Must have been an Oracle project. With recommended "partner" resources. If not "
 
 > Each victory over the formless hell of Oracle is worthy of you picking up a box of chocolates from the supermarket and sharing them with people passing your desk. The £10 cost pays back very well as you build up an aura as “someone who gets things done”.
 
-Now _that's_ a sentiment I can give my unreserved support. Where chocolates don't do the trick try taking them out for Thai.Copyright 2004-2016 Philip Lembo
+Now _that's_ a sentiment I can give my unreserved support. Where chocolates don't do the trick try taking them out for Thai.
+
+Copyright 2004-2016 Philip Lembo

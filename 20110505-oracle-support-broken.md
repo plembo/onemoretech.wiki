@@ -24,4 +24,6 @@ At times like these I really wish Oracle’s KB was open like Microsoft’s.
 
 Did I just say I preferred the way Microsoft did something?
 
-That’s really rock bottom. Really.Copyright 2004-2016 Philip Lembo
+That’s really rock bottom. Really.
+
+Copyright 2004-2016 Philip Lembo

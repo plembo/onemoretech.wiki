@@ -18,4 +18,6 @@ Among those who actually deserve some credit for getting the job done is [Mike M
 
 As I said in the comments on Mike’s blog, his efforts have earned him consideration for divine status, in a pagan Roman kind of way.
 
-Testing so far: Everything works. Of course. Even [SciFi](http://www.scifi.com). So far the only one of the new 64-bit plugin releases that’s actually useful for something beyond pure research.Copyright 2004-2016 Philip Lembo
+Testing so far: Everything works. Of course. Even [SciFi](http://www.scifi.com). So far the only one of the new 64-bit plugin releases that’s actually useful for something beyond pure research.
+
+Copyright 2004-2016 Philip Lembo

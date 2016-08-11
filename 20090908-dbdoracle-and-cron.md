@@ -31,4 +31,6 @@ Another way is to write a shell script wrapper in which the variable is declared
 
 Finally, for a truly sledge hammer approach, you can simply define the variable at the top of the crontab itself, so it will be set for all scripts that execute out of it. Of course, being a sledge hammer kind of guy, this is the one I’m now using.
 
-If anyone has a better idea, let me know.Copyright 2004-2016 Philip Lembo
+If anyone has a better idea, let me know.
+
+Copyright 2004-2016 Philip Lembo

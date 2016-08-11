@@ -12,4 +12,6 @@ post_type: post
 
 # Cheer up, it's Friday
 
-That's one way to look at things. Here's a bit of something to get you through the weekend -- particularly if you're on call like me.Copyright 2004-2016 Philip Lembo
+That's one way to look at things. Here's a bit of something to get you through the weekend -- particularly if you're on call like me.
+
+Copyright 2004-2016 Philip Lembo

@@ -16,4 +16,6 @@ post_type: post
 
 The techover is [here](https://wiki.ubuntu.com/JauntyJackalope/TechnicalOverview).
 
-Looks good. We’ll have to see whether it will be worth upgrading soon, or better to wait for a few months until the first wave of updates gets posted.Copyright 2004-2016 Philip Lembo
+Looks good. We’ll have to see whether it will be worth upgrading soon, or better to wait for a few months until the first wave of updates gets posted.
+
+Copyright 2004-2016 Philip Lembo

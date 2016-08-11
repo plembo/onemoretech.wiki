@@ -36,4 +36,6 @@ Then you have to mount the new block device:
 
 `pkgadd -d `pwd` SFWvnc`
 
-That’s all there is to it!Copyright 2004-2016 Philip Lembo
+That’s all there is to it!
+
+Copyright 2004-2016 Philip Lembo

@@ -50,4 +50,6 @@ And there you have it. Honesty, integrity, and most of all, courage, are the ans
 
 > Obviously, from the content and the tone of this presentation, I think it is already too late. There is too much momentum to an inherently dangerous process, and it will go forward until there are severe-enough disasters that something has to change. But, consider when you look at an organization like NASA that can lose not one, but two, multibillion-dollar space shuttles and their pilots to the same kind of reality gap, it will take something extremely severe to wake up a national-level response. What might that be? We already have US Pentagon spokespeople alleging that “Chinese hackers” have stolen “10+ terabytes” of information from the DoD’s unclassified networks - such an information leak could result in a superpower transitioning into a 3rd rate power, but the failure would be too complex for anyone to figure out.
 
-I am afraid I have to agree with him.Copyright 2004-2016 Philip Lembo
+I am afraid I have to agree with him.
+
+Copyright 2004-2016 Philip Lembo

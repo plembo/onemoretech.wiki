@@ -28,4 +28,6 @@ Of course over in the perl community we also like to run down Java whenever we�
 > 
 > Perl: s/The temperature is (d+)C/’The temperature is’ . celsius2Fahrenheit($1) . ‘F’)/e
 > 
-> Java: impossibleCopyright 2004-2016 Philip Lembo
+> Java: impossible
+
+Copyright 2004-2016 Philip Lembo

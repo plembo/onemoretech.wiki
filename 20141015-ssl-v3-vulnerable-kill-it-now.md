@@ -47,4 +47,6 @@ If the protocol is not available the message that comes back will include the wa
      fi
     else
       echo "SSL disabled or other error"
-    fiCopyright 2004-2016 Philip Lembo
+    fi
+
+Copyright 2004-2016 Philip Lembo

@@ -39,4 +39,6 @@ The utility will then start a transcript of everything that happens next.
     ldap_int_open_connection^M
     
 
-Those "^M" characters are old-style Windows carriage returns. How user friendly! To end transcription do a "CNTRL-D" in the console.Copyright 2004-2016 Philip Lembo
+Those "^M" characters are old-style Windows carriage returns. How user friendly! To end transcription do a "CNTRL-D" in the console.
+
+Copyright 2004-2016 Philip Lembo

@@ -127,4 +127,6 @@ To enable the service find "dn: cn=HTTP Connection Handler,cn=Connection Handler
                             "emailAddress"    : { "simple" : { "ldapAttribute" : "mail", "isSingleValued" : true } }
                         } },
                         "meta"        : { "object" : {
-                            "created"      : { "simple" : { "ldapAttribute" : "createTimestamp", "isSingleValued" : true, "writability" : "readOnly" } },Copyright 2004-2016 Philip Lembo
+                            "created"      : { "simple" : { "ldapAttribute" : "createTimestamp", "isSingleValued" : true, "writability" : "readOnly" } },
+
+Copyright 2004-2016 Philip Lembo

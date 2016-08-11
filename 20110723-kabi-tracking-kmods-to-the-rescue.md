@@ -20,4 +20,6 @@ I wrote about the advantages of kABI-tracking kmods [some time ago](http://eldap
 
 After uninstalling the [atrpms](http://www.atrpms.net) mod, I first installed the newer elrepo one (version 1.0.24-1). On rebooting I found that one didn’t fix the problem. I then tried the earlier version (1.0.23-1), which did work. My guess is that either my hardware or the other alsa libraries on my system aren’t compatible with the newer version. For those who need this fix, the specific file that I now have installed is [kmod-alsa-1.0.23-1.el6.elrepo.x86_64.rpmp](http://elrepo.org/linux/testing/el6/x86_64/RPMS/kmod-alsa-1.0.23-1.el6.elrepo.x86_64.rpm).
 
-Once again, a big thank you to Phil Perry and the crew at elrepo!Copyright 2004-2016 Philip Lembo
+Once again, a big thank you to Phil Perry and the crew at elrepo!
+
+Copyright 2004-2016 Philip Lembo

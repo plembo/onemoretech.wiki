@@ -34,4 +34,6 @@ Finally, I just issued the command to have `yum install` the package, as if for 
 
 `[root@test ~]# yum install procps`
 
-Boy, that was easy.Copyright 2004-2016 Philip Lembo
+Boy, that was easy.
+
+Copyright 2004-2016 Philip Lembo

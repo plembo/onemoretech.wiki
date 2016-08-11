@@ -241,4 +241,6 @@ To enable TLS (Transport Layer Security). This protocol is newer than SSL, and d
     --hostname ldap2.example.com 
     --port 5445 
     --bindDN "cn=Directory Manager" 
-    --bindPassword xxxxxxxCopyright 2004-2016 Philip Lembo
+    --bindPassword xxxxxxx
+
+Copyright 2004-2016 Philip Lembo

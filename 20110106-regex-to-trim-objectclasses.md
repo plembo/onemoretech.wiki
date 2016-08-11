@@ -40,4 +40,6 @@ After several trials and errors, and reference to [this](http://my-web-base.com/
 
 **
 
-There’s a lot that goes into this handy little command string. Key differences with the usual single-line “edit” method are the use of the “-0777” switch to make perl act on the whole target file at once, rather than line by line, and the lack of any line termination indicator (”$”). The “s” modfier at the end tells the script act as if the search text was all on one line (g and i are for “global” or “greedy” and “case-_in_sensitive”, respectively), and to allow the use of either “.” or “n” for embedded newlines (my preference is to use “n” — using “.” in a script this powerful scares me too much) .Copyright 2004-2016 Philip Lembo
+There’s a lot that goes into this handy little command string. Key differences with the usual single-line “edit” method are the use of the “-0777” switch to make perl act on the whole target file at once, rather than line by line, and the lack of any line termination indicator (”$”). The “s” modfier at the end tells the script act as if the search text was all on one line (g and i are for “global” or “greedy” and “case-_in_sensitive”, respectively), and to allow the use of either “.” or “n” for embedded newlines (my preference is to use “n” — using “.” in a script this powerful scares me too much) .
+
+Copyright 2004-2016 Philip Lembo

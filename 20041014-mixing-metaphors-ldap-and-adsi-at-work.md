@@ -210,4 +210,6 @@ So, without further ado, here is the code:
       my $ldapObj = Win32::OLE->GetObject(’LDAP:’);
       my $usrObj = $ldapObj->OpenDSObject(”LDAP://$adshost/$userdn”,”$adsUsr”, “$adsPass”, 1);
       # Check for disabled account
-      if ($usrObj->AccountDisabled == 1) {Copyright 2004-2016 Philip Lembo
+      if ($usrObj->AccountDisabled == 1) {
+
+Copyright 2004-2016 Philip Lembo

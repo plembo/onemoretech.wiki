@@ -12,4 +12,6 @@ post_type: post
 
 # CentOS Updating
 
+
+
 Copyright 2004-2016 Philip Lembo

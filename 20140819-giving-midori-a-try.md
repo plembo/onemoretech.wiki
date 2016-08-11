@@ -28,4 +28,6 @@ Firefox is big, bloated, slow and tends to crashing on every platform it runs. I
 
 This doesn't mean that Midori will become the only browser I run, or even the primary one.
 
-But it's nice to have options, because exercising those options is what freedom is all about.Copyright 2004-2016 Philip Lembo
+But it's nice to have options, because exercising those options is what freedom is all about.
+
+Copyright 2004-2016 Philip Lembo

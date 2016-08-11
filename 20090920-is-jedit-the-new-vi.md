@@ -30,4 +30,6 @@ Installing jEdit on [CentOS](http://www.centos.org) 5 was a breeze, the version 
 
 There are a number of useful plugins for jEdit installable through the editor’s interface. One thing you need to do before trying to download and install these is to go into the Plugin Manager (off the main toolbar), select “Download Options”, “Update mirror list” and choose a working mirror site (I set mine to Europe’s SWITCH in Amsterdam). Of the plugins currently available I found the one that interested me most to be the PerlSideKick and TextTools, the former offering some IDE-like programming assistance for script writers like me.
 
-![jedit_logo](/wp-content/images/jedit_logo.png)Copyright 2004-2016 Philip Lembo
+![jedit_logo](/wp-content/images/jedit_logo.png)
+
+Copyright 2004-2016 Philip Lembo

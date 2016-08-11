@@ -48,4 +48,6 @@ and extracting `libc-2.5.so` from it:
 
 Of course just because a messy workaround is available, doesn’t mean that some people are going to jump through hoops every time there’s a new security or bug fix update. The fact that VMware can’t use the latest secure and bug fixed code means that VMware itself is now insecure and/or buggy as compared to the rest of the system.
 
-And that’s not good. Not good at all.Copyright 2004-2016 Philip Lembo
+And that’s not good. Not good at all.
+
+Copyright 2004-2016 Philip Lembo

@@ -26,4 +26,6 @@ Here’s my favorite Q & A from the interview:
 
 They’re missing everything. We’ve wasted billions of dollars. On snakeoil.
 
-Sure sounds familiar to this former government lawyer. More things change …Copyright 2004-2016 Philip Lembo
+Sure sounds familiar to this former government lawyer. More things change …
+
+Copyright 2004-2016 Philip Lembo

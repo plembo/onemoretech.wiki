@@ -18,4 +18,6 @@ Favorite quote,
 
 “LDAP is the Cobol of identity systems”
 
-Here’s the video:Copyright 2004-2016 Philip Lembo
+Here’s the video:
+
+Copyright 2004-2016 Philip Lembo

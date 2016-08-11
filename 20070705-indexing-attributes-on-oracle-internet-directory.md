@@ -26,4 +26,6 @@ For OID, like almost everything else, it requires a special tool to reindex the 
 
 You can do a bunch of attributes with the optional “file=” parameter instead of “attribute=”, where the value would be the path to a text file containing a simple list of the attributes to be indexed, one attribute name per line.
 
-Sometimes the change will be effective right after running the command (Oracle actually recommends shutting down OID before indexing — which makes sense on a heavily used production system). Other times you’ll have to restart OID to see the change take place.Copyright 2004-2016 Philip Lembo
+Sometimes the change will be effective right after running the command (Oracle actually recommends shutting down OID before indexing — which makes sense on a heavily used production system). Other times you’ll have to restart OID to see the change take place.
+
+Copyright 2004-2016 Philip Lembo

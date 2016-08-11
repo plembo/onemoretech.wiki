@@ -91,4 +91,6 @@ One of the really fun things about converting from one blog system to another is
     -> where post_author = '1';
     
 
-` And, voila! All my posts are now authored by eldapo!Copyright 2004-2016 Philip Lembo
+` And, voila! All my posts are now authored by eldapo!
+
+Copyright 2004-2016 Philip Lembo

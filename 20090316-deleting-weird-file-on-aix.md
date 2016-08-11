@@ -45,4 +45,6 @@ Like this:
 
 `[root@example ~]# find . -inum 793211 -exec rm -i {} ;`
 
-Just don’t tell the Unix guys you heard it here. They’re pretty jealous of their turf.Copyright 2004-2016 Philip Lembo
+Just don’t tell the Unix guys you heard it here. They’re pretty jealous of their turf.
+
+Copyright 2004-2016 Philip Lembo

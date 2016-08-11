@@ -20,4 +20,6 @@ Most changes can be made while the server is running, and other than database in
 
 The [Ubuntu Server Guide](https://help.ubuntu.com/8.10/serverguide/C/) has a good chapter on configuring the [OpenLDAP Server](https://help.ubuntu.com/8.10/serverguide/C/openldap-server.html) through `cn=config`, and I highly recommend it as a starting point for anyone like me who is new to this way of doing things. Another resource to consult is the latest [OpenLDAP Admin Guide](http://www.openldap.org/doc/admin24/), specifically the chapter on [Configuring slapd](http://www.openldap.org/doc/admin24/slapdconf2.html). If using the latter keep in mine that the file system paths described therein may be different from the way they are on some systems (e.g. Ubuntu and [Red Hat](http://www.redhat.com) heavily customize these paths for their own purposes).
 
-So far I’ve been using the default arrangement set up by the Ubuntu package. In later articles I’ll describe how to do the usual kinds of enhancements: indexing attributes, customizing the schema, enabling for LDAPS (LDAP over SSL), and creating access controls.Copyright 2004-2016 Philip Lembo
+So far I’ve been using the default arrangement set up by the Ubuntu package. In later articles I’ll describe how to do the usual kinds of enhancements: indexing attributes, customizing the schema, enabling for LDAPS (LDAP over SSL), and creating access controls.
+
+Copyright 2004-2016 Philip Lembo

@@ -12,4 +12,6 @@ post_type: post
 
 # Reset the Net on June 5
 
-![reseth](http://onemoretech.files.wordpress.com/2014/06/reseth.jpg?w=300) The [Reset the Net](http://resetthenet.tumblr.com) campaign starts this week, culminating in a day of action on June 5, 2014. Among other things the organizers are asking us to promote their [Privacy Pack](http://resetthenet.tumblr.com/post/84331967485/the-privacy-pack), a collection of software tools intended to help us protect the privacy of our own communications (Yes, that's right, this is about personal responsibility!). Check out the links and do what you can. It's time to stop talking and start doing.Copyright 2004-2016 Philip Lembo
+![reseth](http://onemoretech.files.wordpress.com/2014/06/reseth.jpg?w=300) The [Reset the Net](http://resetthenet.tumblr.com) campaign starts this week, culminating in a day of action on June 5, 2014. Among other things the organizers are asking us to promote their [Privacy Pack](http://resetthenet.tumblr.com/post/84331967485/the-privacy-pack), a collection of software tools intended to help us protect the privacy of our own communications (Yes, that's right, this is about personal responsibility!). Check out the links and do what you can. It's time to stop talking and start doing.
+
+Copyright 2004-2016 Philip Lembo

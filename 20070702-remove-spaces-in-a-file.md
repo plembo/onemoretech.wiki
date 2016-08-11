@@ -17,4 +17,6 @@ Here's another one from my colleague, engineer [Gary Utz](http://garyutz.com). W
     
     perl -pi -e 's/^(s)*$//'
 
-So much for Perl not being a text editor.Copyright 2004-2016 Philip Lembo
+So much for Perl not being a text editor.
+
+Copyright 2004-2016 Philip Lembo

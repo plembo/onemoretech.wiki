@@ -12,4 +12,6 @@ post_type: post
 
 # Eight different bosses
 
-One of my favorite clips from one of my favorite movies of all time.Copyright 2004-2016 Philip Lembo
+One of my favorite clips from one of my favorite movies of all time.
+
+Copyright 2004-2016 Philip Lembo

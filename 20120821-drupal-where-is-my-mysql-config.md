@@ -18,4 +18,6 @@ For recent versions of Drupal the default MySQL client config can be found in [I
     mysqli://root:paswordgoeshere@localhost
     
 
-Replace "root" and "localhost" with the actual user and host for your target MySQL server.Copyright 2004-2016 Philip Lembo
+Replace "root" and "localhost" with the actual user and host for your target MySQL server.
+
+Copyright 2004-2016 Philip Lembo

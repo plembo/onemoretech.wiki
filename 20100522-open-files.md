@@ -72,4 +72,6 @@ That means going into **/etc/security/limits.conf** and making it look like:
     
     * - nofile 65536
 
-Keep in mind this won’t be effective for a user until they log in (or in the case of an application, it gets recycled: /etc/init.d/httpd restart).Copyright 2004-2016 Philip Lembo
+Keep in mind this won’t be effective for a user until they log in (or in the case of an application, it gets recycled: /etc/init.d/httpd restart).
+
+Copyright 2004-2016 Philip Lembo

@@ -19,7 +19,9 @@ Had to do a couple of reports from orasso.wwsso_audit_log_table$ the other day a
     
     SQL*Plus: Release 11.2.0.3.0 Production on Fri Apr 20 11:01:09 2012
     
-    Copyright (c) 1982, 2011, Oracle.  All rights reserved.
+    
+
+Copyright (c) 1982, 2011, Oracle.  All rights reserved.
     
     Connected to:
     
@@ -35,4 +37,6 @@ Had to do a couple of reports from orasso.wwsso_audit_log_table$ the other day a
       4  where USER_NAME = 'L123456'; 
     
 
-This makes for a simple 4 column report giving the user's ID, the action taken (usually "LOGIN"), the message returned (like "Login Failed" or "Login Unsuccessful") and the date and time, down to the second, of the event. If your network topography allows you to see the real IP address of incoming clients you could also add "IP_ADDRESS" for that data element.Copyright 2004-2016 Philip Lembo
+This makes for a simple 4 column report giving the user's ID, the action taken (usually "LOGIN"), the message returned (like "Login Failed" or "Login Unsuccessful") and the date and time, down to the second, of the event. If your network topography allows you to see the real IP address of incoming clients you could also add "IP_ADDRESS" for that data element.
+
+Copyright 2004-2016 Philip Lembo

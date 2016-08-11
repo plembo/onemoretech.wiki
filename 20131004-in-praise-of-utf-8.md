@@ -16,4 +16,6 @@ Another sideways take on things system related up on [The Register](http://www.t
 
 > 1 Purpose of this document To promote usage and support of the UTF-8 encoding, to convince that this should be the default choice of encoding for storing text strings in memory or on disk, for communication and all other uses. We believe that all other encodings of Unicode (or text, in general) belong to rare edge-cases of optimization and should be avoided by mainstream users. 
 
-Amen.Copyright 2004-2016 Philip Lembo
+Amen.
+
+Copyright 2004-2016 Philip Lembo

@@ -18,4 +18,6 @@ Whilst updating [Apache Directory Studio](http://directory.apache.org/studio/) t
     \cp -f * /path/to/old/files
     
 
-That backslash ("\") is the key. What it does is tell the shell to execute plain old cp, not the custom command alias cooked up by the O/S developers that actually triggers confirmation. So there you go.Copyright 2004-2016 Philip Lembo
+That backslash ("\") is the key. What it does is tell the shell to execute plain old cp, not the custom command alias cooked up by the O/S developers that actually triggers confirmation. So there you go.
+
+Copyright 2004-2016 Philip Lembo

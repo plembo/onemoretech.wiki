@@ -44,4 +44,6 @@ libogg
 libsamplerate  
 libsndfile  
 libstdc++  
-libvorbisCopyright 2004-2016 Philip Lembo
+libvorbis
+
+Copyright 2004-2016 Philip Lembo

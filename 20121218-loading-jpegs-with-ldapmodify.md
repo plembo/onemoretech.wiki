@@ -34,4 +34,6 @@ Here's the command line:
     -f loadphotos.ldif
     
 
-That's pretty much it, except remember to keep your images as small as possible (that means lower res than most people are going to like) because LDAP entry size will affect search performance (most web applications actually store the photo on the file system and use a custom attribute in each entry to store a link to the location that photo can be found).Copyright 2004-2016 Philip Lembo
+That's pretty much it, except remember to keep your images as small as possible (that means lower res than most people are going to like) because LDAP entry size will affect search performance (most web applications actually store the photo on the file system and use a custom attribute in each entry to store a link to the location that photo can be found).
+
+Copyright 2004-2016 Philip Lembo

@@ -32,6 +32,8 @@ Next, gdb:
 
 `[root@myhost tmp] **gdb -c core.4575**  
 GNU gdb (GDB) Red Hat Enterprise Linux (7.0.1-23.el5_5.2)  
+
+
 Copyright (C) 2009 Free Software Foundation, Inc.  
 License GPLv3+: GNU GPL version 3 or later   
 This is free software: you are free to change and redistribute it.  
@@ -45,4 +47,6 @@ Program terminated with signal 6, Aborted.
 #0 0×000000385d030265 in ?? ()  
 (gdb)`
 
-In each case above the name of the core file, found in /var/tmp, is named core.4575. Note that I ran these commands as root, since the core file in question was owned by and only readable by that user.Copyright 2004-2016 Philip Lembo
+In each case above the name of the core file, found in /var/tmp, is named core.4575. Note that I ran these commands as root, since the core file in question was owned by and only readable by that user.
+
+Copyright 2004-2016 Philip Lembo

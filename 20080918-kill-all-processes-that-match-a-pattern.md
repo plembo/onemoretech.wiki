@@ -33,4 +33,6 @@ To stop every process associated with this instance of Apache, I issued this one
 Basically what this does is go out and search for all the processes that match the pattern “httpd”, pulls out the 2nd column of the output and pipes this into xargs for it to pass on to the kill command. Given this uses such basic utilities, it should work on any Unix-like system. Note: For some applications, especially where there are multiple instances with the same process name, you might want to get more targeted. For example, if I had 2 httpd processes, one running out of /usr/sbin/httpd and another /opt/apache/sbin/httpd, then I might use something like the following to kill the processes belonging to the former: 
     
     
-    ps -ef | grep '/usr/sbin/httpd' | grep -v grep | awk '{print $2}' | xargs killCopyright 2004-2016 Philip Lembo
+    ps -ef | grep '/usr/sbin/httpd' | grep -v grep | awk '{print $2}' | xargs kill
+
+Copyright 2004-2016 Philip Lembo

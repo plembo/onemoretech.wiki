@@ -30,4 +30,6 @@ This will result in:
     10.1.1.2 - - [14/Dec/2011:10:58:01 -0500] "GET / HTTP/1.1" 200 2629 69.89.31.122
     
 
-where the first IP address is the internal VIP of the forwarding load balancer and the last is the actual client address on the Internet.Copyright 2004-2016 Philip Lembo
+where the first IP address is the internal VIP of the forwarding load balancer and the last is the actual client address on the Internet.
+
+Copyright 2004-2016 Philip Lembo

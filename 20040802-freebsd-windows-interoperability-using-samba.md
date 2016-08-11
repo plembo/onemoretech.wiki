@@ -54,4 +54,6 @@ In the past I’ve set up Windows machines to talk lpd and NFS to UNIX boxes, bu
     oplocks = No
     share modes = No
 
-`Copyright 2004-2016 Philip Lembo
+`
+
+Copyright 2004-2016 Philip Lembo

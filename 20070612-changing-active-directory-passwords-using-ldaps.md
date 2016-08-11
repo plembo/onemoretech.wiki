@@ -66,4 +66,6 @@ The “require” line simply imports config info (bind dn and password, etc.) f
     #
     __END__;
 
-`Copyright 2004-2016 Philip Lembo
+`
+
+Copyright 2004-2016 Philip Lembo

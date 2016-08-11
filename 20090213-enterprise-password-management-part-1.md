@@ -24,4 +24,6 @@ Here’s a conversation that begins to go down that road, specifically discussin
 **(09:53:23 AM) Phil:**_ nope. not a true sync. we can’t capture the pw changes from the ad side without an agent. what we could do is ldaps-enable an ad dc and then force changed down into it from a central web page. password management rather than password sync._  
 **(09:54:57 AM) Phil:**_ of course then you have the replication interval on the deal with, unless pw changes are prioritized over other traffic and are sent immediately. otherwise you’d need to have all dc’s with ssl and have a drop-down to select the user’s home dc._
 
-Enough to make you run to your commercial vendor’s sales rep, ain’t it?Copyright 2004-2016 Philip Lembo
+Enough to make you run to your commercial vendor’s sales rep, ain’t it?
+
+Copyright 2004-2016 Philip Lembo

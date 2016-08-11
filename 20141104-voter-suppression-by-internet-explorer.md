@@ -16,4 +16,6 @@ A colleague alerted me to this notice that appears on the Sandoval County, New M
 
 > The sample ballots will not print properly if opened in the Internet Explorer Web browser. If you wish to print the ballot, you must use either the Google Chrome or Mozilla Firefox Web browser. 
 
-There are some days you just have to feel sorry for Satya Nadella.Copyright 2004-2016 Philip Lembo
+There are some days you just have to feel sorry for Satya Nadella.
+
+Copyright 2004-2016 Philip Lembo

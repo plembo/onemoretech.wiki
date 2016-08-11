@@ -18,4 +18,6 @@ Requires compatibility libraries to run, specifically `libstdc++5`. For Ubuntu d
 
 ![](/wp-content/images/real64-294x300.jpg)
 
-Preliminary testing results: The plugin still fails the BBC and C-SPAN “acid tests” (you know, actually being able to access content), but I’ll be watching this closely to see how things develop. The moral of this story is, don’t give up that alternate 32-bit Firefox install yet! Mine still lives in /opt/firefox32 and is configured as a custom browser for everyday use.Copyright 2004-2016 Philip Lembo
+Preliminary testing results: The plugin still fails the BBC and C-SPAN “acid tests” (you know, actually being able to access content), but I’ll be watching this closely to see how things develop. The moral of this story is, don’t give up that alternate 32-bit Firefox install yet! Mine still lives in /opt/firefox32 and is configured as a custom browser for everyday use.
+
+Copyright 2004-2016 Philip Lembo

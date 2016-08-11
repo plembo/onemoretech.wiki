@@ -16,4 +16,6 @@ My colleague, [Rob Kimball](http://eldapino.blogspot.com), sent this to me. Not 
 ![](/wp-content/images/robrecreating.jpg)  
 [You are useless](/wp-content/images/phil.wav)
 
-Actually, this voice mail was pretty much a riff on one that I heard made by the mainframe services manager at a firm I once worked for. The recipient was always indisputably the most dedicated guy in the room. Without exception. Kind of like Rob. Except when he’s out on the range. There he’s just an amateur.Copyright 2004-2016 Philip Lembo
+Actually, this voice mail was pretty much a riff on one that I heard made by the mainframe services manager at a firm I once worked for. The recipient was always indisputably the most dedicated guy in the room. Without exception. Kind of like Rob. Except when he’s out on the range. There he’s just an amateur.
+
+Copyright 2004-2016 Philip Lembo

@@ -28,4 +28,6 @@ This kernel update includes a number of bug fixes beyond the security issues not
 > 
 > * multiple NULL pointer dereferences were found in various Linux kernel network drivers. These drivers were missing checks for terminal validity, which could allow privilege escalation. (CVE-2008-2812, Moderate)
 
-The upgrade completed without incident. For the two machines with [NVIDIA](http://www.nvidia.com) graphics, I took the opportunity to install the latest proprietary driver package. The same machines also run [VMware](http://www.vmware.com) Server, requiring me to run vmware-config.pl once the new kernel was in place.Copyright 2004-2016 Philip Lembo
+The upgrade completed without incident. For the two machines with [NVIDIA](http://www.nvidia.com) graphics, I took the opportunity to install the latest proprietary driver package. The same machines also run [VMware](http://www.vmware.com) Server, requiring me to run vmware-config.pl once the new kernel was in place.
+
+Copyright 2004-2016 Philip Lembo

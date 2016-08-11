@@ -50,4 +50,6 @@ Now I just have to figure out which animal I want on the cover.
 
 I’m thinking one of these kind, docile, creatures:
 
-![An angry hippo](/wp-content/images/302780_800-300x210.jpg)Copyright 2004-2016 Philip Lembo
+![An angry hippo](/wp-content/images/302780_800-300x210.jpg)
+
+Copyright 2004-2016 Philip Lembo

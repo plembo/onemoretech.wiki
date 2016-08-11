@@ -24,4 +24,6 @@ Quoting Georgia Tech’s Richard Boyd:
 
 The time has long since passed when everyone should be converting from ridiculously weak passwords to more complex pass phrases, trading in hacker bait like “sunny” for the more sophisticated “Th3SunAls0Ri$es”.
 
-Now all we have to do is start pressuring recalcitrant IT managers (and security software vendors) to remove all caps on password length and invest in major user education efforts.Copyright 2004-2016 Philip Lembo
+Now all we have to do is start pressuring recalcitrant IT managers (and security software vendors) to remove all caps on password length and invest in major user education efforts.
+
+Copyright 2004-2016 Philip Lembo

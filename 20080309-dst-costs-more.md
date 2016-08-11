@@ -26,4 +26,6 @@ Of course there is a benefit from DST, albeit not in energy savings.
 
 [One study](http://www.sciencedirect.com/science?_ob=ArticleURL&_udi=B6V5S-48BBXCD-4&_user=10&_rdoc=1&_fmt=&_orig=search&_sort=d&view=c&_acct=C000050221&_version=1&_urlVersion=0&_userid=10&md5=c2610a4ef569ebfe54aa8449037e606a) found that when DST is in effect, there was a 13% decline in pedestrian fatalities and a 3% decline in vehicle passenger fatalities.
 
-And maybe that should be just enough of a real savings for us all.Copyright 2004-2016 Philip Lembo
+And maybe that should be just enough of a real savings for us all.
+
+Copyright 2004-2016 Philip Lembo

@@ -16,4 +16,6 @@ A clip off Vimeo entitled [Kosmonauta](http://vimeo.com/106216724) that has been
 
 [Kosmonauta](http://vimeo.com/106216724) from [Mirjam Veske](http://vimeo.com/user14847657) on [Vimeo](https://vimeo.com).
 
-The premise is that a 1961 recording of the alleged final moments of a failed Soviet space mission was not a hoax, as many have claimed. The visuals present the stark contrast between the makeshift earthbound listening post and the primitive spacecraft's interior, and the soundtrack is a perfect blend of slow, sad music (Ólafur Arnald's "Out To Sea") with the transmissions of the doomed "female cosmonaut".Copyright 2004-2016 Philip Lembo
+The premise is that a 1961 recording of the alleged final moments of a failed Soviet space mission was not a hoax, as many have claimed. The visuals present the stark contrast between the makeshift earthbound listening post and the primitive spacecraft's interior, and the soundtrack is a perfect blend of slow, sad music (Ólafur Arnald's "Out To Sea") with the transmissions of the doomed "female cosmonaut".
+
+Copyright 2004-2016 Philip Lembo

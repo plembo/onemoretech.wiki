@@ -28,4 +28,6 @@ Looks like I’ll get to have a long lunch today.
 
 And to think I could get one of these now over [on eBay](http://cgi.ebay.com/SUN-ENTERPRISE-220-220R-DUAL-450MHZ-+2GB-RAM-SERVER_W0QQitemZ390008376550QQcmdZViewItem) for only $125!
 
-![](/wp-content/images/220r_ebay-300x167.jpg)Copyright 2004-2016 Philip Lembo
+![](/wp-content/images/220r_ebay-300x167.jpg)
+
+Copyright 2004-2016 Philip Lembo

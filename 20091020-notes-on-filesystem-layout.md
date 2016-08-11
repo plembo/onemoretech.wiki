@@ -90,4 +90,6 @@ Here’s a snapshot of my actual first disk:
     /dev/sda10             10G  5.7G  3.9G  60% /usr
     
 
-Swap on my system is 4G (mostly to accommodate the requirements of any memory hungry Java apps that I might be testing).Copyright 2004-2016 Philip Lembo
+Swap on my system is 4G (mostly to accommodate the requirements of any memory hungry Java apps that I might be testing).
+
+Copyright 2004-2016 Philip Lembo

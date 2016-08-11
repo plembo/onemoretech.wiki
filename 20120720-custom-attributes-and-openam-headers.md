@@ -44,4 +44,6 @@ Keeping your cool, then run this command to restore iPlanetAMUserService with yo
     --xmlfile $SSOCFG_HOME/config/xml/amUser.xml
     
 
-This change should be effective immediately according to some people. With OpenAM running on Tomcat that in fact seemed to be the case, but on WebLogic it wasn't. For my WL deployment I had to stop the managed servers (the environment is a two node cluster), delete the cache, and then start them up again. Got a cup of coffee in between. To test this you can protect a random url like http://www.example.com/test and drop a script into the corresponding directory that will bark back the headers, here's one I wrote in php for the purpose: [code language="php"] <?php foreach($_SERVER as $key_name => $key_value) { print $key_name . " = " . $key_value . "<br>"; } ?> [/code]Copyright 2004-2016 Philip Lembo
+This change should be effective immediately according to some people. With OpenAM running on Tomcat that in fact seemed to be the case, but on WebLogic it wasn't. For my WL deployment I had to stop the managed servers (the environment is a two node cluster), delete the cache, and then start them up again. Got a cup of coffee in between. To test this you can protect a random url like http://www.example.com/test and drop a script into the corresponding directory that will bark back the headers, here's one I wrote in php for the purpose: [code language="php"] <?php foreach($_SERVER as $key_name => $key_value) { print $key_name . " = " . $key_value . "<br>"; } ?> [/code]
+
+Copyright 2004-2016 Philip Lembo

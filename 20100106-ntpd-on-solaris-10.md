@@ -30,4 +30,6 @@ Like,
 
 3\. Initialize the ntpd service,
 
-`svcadm enable svc:/network/ntp`Copyright 2004-2016 Philip Lembo
+`svcadm enable svc:/network/ntp`
+
+Copyright 2004-2016 Philip Lembo

@@ -37,4 +37,6 @@ If you’d like to remove that last line, wherever it appears in the file (and u
 
 `
 
-Voila! You’ve edited a file with Perl!Copyright 2004-2016 Philip Lembo
+Voila! You’ve edited a file with Perl!
+
+Copyright 2004-2016 Philip Lembo

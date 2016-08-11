@@ -22,4 +22,6 @@ Because of this continuing effort to improve the codebase I am much more comfort
 
 Perhaps the greatest contribution by the FDS developers so far has been the additional documentation they’ve published. The [Documentation Wiki](http://directory.fedora.redhat.com/wiki/Documentation) provides information and techniques that I’ve found helpful even in my company’s Sun Directory environment. I’m looking forward to using it to build my own reference environment in the home lab.
 
-Look for this blog to be a little more active from this point forward, as I explore FDS in more depth and note my progress here.Copyright 2004-2016 Philip Lembo
+Look for this blog to be a little more active from this point forward, as I explore FDS in more depth and note my progress here.
+
+Copyright 2004-2016 Philip Lembo

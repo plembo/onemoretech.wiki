@@ -25,4 +25,6 @@ Then restart sendmail with an "/etc/init.d/sendmail restart".
 To test whether it's working create a text file named something like "test.txt" with something in it (like "Test from Big Rock 1") and issue this command: 
     
     
-    cat test.txt | mail -s "Test message" youraddress@example.comCopyright 2004-2016 Philip Lembo
+    cat test.txt | mail -s "Test message" youraddress@example.com
+
+Copyright 2004-2016 Philip Lembo

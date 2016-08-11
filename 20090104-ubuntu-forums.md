@@ -16,4 +16,6 @@ post_type: post
 
 The [Ubuntu Forums](http://ubuntuforums.org/index.php) are a really valuable resource for anyone working with Linux. Even back when I was on mostly Red Hat derived systems, searches would often lead me to answers there. To see what’s available, browse on over to:
 
-<http://ubuntuforums.org/index.php>Copyright 2004-2016 Philip Lembo
+<http://ubuntuforums.org/index.php>
+
+Copyright 2004-2016 Philip Lembo

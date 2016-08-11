@@ -46,4 +46,6 @@ That's all there is to it. In earlier versions of Fedora and RHEL the cure was t
     --set /apps/gdm/simple-greeter/disable_user_list true
     
 
-Although the aforementioned bug was closed, the behavior of defaulting to listing all system users on the login page has persisted in RHEL 6. Apparently Microsoft envy has overcome both the Gnome and Red Hat crews to the point that they're incapable of fixing this. As a result we're all going to simply add this to the ever growing list of stupid, juvenile crap that we have to correct before putting a system into production.Copyright 2004-2016 Philip Lembo
+Although the aforementioned bug was closed, the behavior of defaulting to listing all system users on the login page has persisted in RHEL 6. Apparently Microsoft envy has overcome both the Gnome and Red Hat crews to the point that they're incapable of fixing this. As a result we're all going to simply add this to the ever growing list of stupid, juvenile crap that we have to correct before putting a system into production.
+
+Copyright 2004-2016 Philip Lembo

@@ -12,4 +12,6 @@ post_type: post
 
 # Return of the Dragon
 
-![](http://eldapo.lembobrothers.com/wp-content/uploads/2012/05/spacexsplashdown.jpg) Splashdown came at 8:42 AM PDT today, in the Pacific Ocean about 500 miles off the coast of Mexico's Baja Peninsula. The capsule was retrieved by a recovery ship and on its way to the port of Los Angeles at last report. Splashdown. Now that brings back memories.Copyright 2004-2016 Philip Lembo
+![](http://eldapo.lembobrothers.com/wp-content/uploads/2012/05/spacexsplashdown.jpg) Splashdown came at 8:42 AM PDT today, in the Pacific Ocean about 500 miles off the coast of Mexico's Baja Peninsula. The capsule was retrieved by a recovery ship and on its way to the port of Los Angeles at last report. Splashdown. Now that brings back memories.
+
+Copyright 2004-2016 Philip Lembo

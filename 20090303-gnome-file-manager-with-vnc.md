@@ -22,4 +22,6 @@ That’s it. What you’ll get is the same app that you’ll see labeled as “F
 
 Among the things this will let you do is change to View … View as List and then sort by date by clicking on the “Date Modified” column. At that point it’s just a matter of using Cntrl-click to highlight what you want to get rid of and then hitting the Delete key. Simple.
 
-![](/wp-content/images/nautilus_vnc-300x231.png)Copyright 2004-2016 Philip Lembo
+![](/wp-content/images/nautilus_vnc-300x231.png)
+
+Copyright 2004-2016 Philip Lembo

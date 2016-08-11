@@ -26,4 +26,6 @@ Enterprise technology is a swamp. It’s a money pit of monumental proportions.
 
 On your first day in office you need to hire some people who understand that, and who have not only the technical expertise, but also the courage, to think outside the box about re-architecting information technology at the federal level. Make sure they also have a passion for sweating the details, and the tenacity to never give up until the job is done right. Look for most of these people in the ranks of open source developers and system administrators both in and out of government.
 
-Oh, and to be honest, while you’re welcome to call me for my opinion on things, I’m really not interested in moving to Washington, D.C., so unless there’s a position in the government that would allow me to telecommute from right here in the Raleigh, N.C. suburbs, I’ll probably be keeping my day job.Copyright 2004-2016 Philip Lembo
+Oh, and to be honest, while you’re welcome to call me for my opinion on things, I’m really not interested in moving to Washington, D.C., so unless there’s a position in the government that would allow me to telecommute from right here in the Raleigh, N.C. suburbs, I’ll probably be keeping my day job.
+
+Copyright 2004-2016 Philip Lembo

@@ -82,4 +82,6 @@ Special Note: Be sure to include the directive "NM_CONTROLLED=no" in every scrip
     systemctl restart network
     
 
-References: [Red Hat Enterprise Linux 7 Networking Guide](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Networking_Guide/index.html).Copyright 2004-2016 Philip Lembo
+References: [Red Hat Enterprise Linux 7 Networking Guide](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Networking_Guide/index.html).
+
+Copyright 2004-2016 Philip Lembo

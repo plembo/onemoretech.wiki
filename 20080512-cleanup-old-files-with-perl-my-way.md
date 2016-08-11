@@ -59,4 +59,6 @@ Here’s mine:
 
 `
 
-Basically what this does is check the target directory and delete any file whose modification date is more than 10 days old.Copyright 2004-2016 Philip Lembo
+Basically what this does is check the target directory and delete any file whose modification date is more than 10 days old.
+
+Copyright 2004-2016 Philip Lembo

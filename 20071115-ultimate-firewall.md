@@ -30,4 +30,6 @@ You should also check out an [earlier piece](http://www.ranum.com/security/compu
 
 The obligatory graphic below:
 
-![Best Firewall](/wp-content/images/best-firewall.thumbnail.jpg)Copyright 2004-2016 Philip Lembo
+![Best Firewall](/wp-content/images/best-firewall.thumbnail.jpg)
+
+Copyright 2004-2016 Philip Lembo

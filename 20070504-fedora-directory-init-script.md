@@ -23,7 +23,9 @@ Here’s a very basic example, ripped off from Red Hat’s script for OpenLDAP. 
     # nsslapd  Start and stop Fedora Directory
     # chkconfig: - 38 62
     # description: Script to control Fedora Directory server
-    # Derived from /etc/init.d/ldap, Copyright by Red Hat, Inc.
+    # Derived from /etc/init.d/ldap, 
+
+Copyright by Red Hat, Inc.
     #
     DSHOME=/opt/fedora-ds
     HOST=myhost
@@ -50,4 +52,6 @@ Here’s a very basic example, ripped off from Red Hat’s script for OpenLDAP. 
           stop
           start
             ;;
-    esacCopyright 2004-2016 Philip Lembo
+    esac
+
+Copyright 2004-2016 Philip Lembo

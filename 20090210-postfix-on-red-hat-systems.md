@@ -12,4 +12,6 @@ post_type: post
 
 # Postfix on Red Hat systems
 
-Here’s the official [Red Hat Postfix HOWTO](http://www.redhat.com/support/resources/howto/RH-postfix-HOWTO/book1.html).Copyright 2004-2016 Philip Lembo
+Here’s the official [Red Hat Postfix HOWTO](http://www.redhat.com/support/resources/howto/RH-postfix-HOWTO/book1.html).
+
+Copyright 2004-2016 Philip Lembo

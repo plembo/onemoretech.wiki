@@ -20,4 +20,6 @@ The only surprise I had during the initial install was an error message to the e
 
 After installing the database I shut it down (along with emctl, isqlplusctl and lsnrctl) and then turned to the patchset. After unzipping it, I ran the installer and responded to the usual prompt to run root.sh in order to reset permissions on the installation. Once the installer was done I restarted lsnrctl.
 
-The final task is to run the dbua (DataBase Upgrade Assistant) to complete the upgrade. This runs for a long time, but saves a lot of easy to miss steps that would be required for a manual upgrade. Which makes it worth every minute.Copyright 2004-2016 Philip Lembo
+The final task is to run the dbua (DataBase Upgrade Assistant) to complete the upgrade. This runs for a long time, but saves a lot of easy to miss steps that would be required for a manual upgrade. Which makes it worth every minute.
+
+Copyright 2004-2016 Philip Lembo

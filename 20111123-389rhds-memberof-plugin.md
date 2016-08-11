@@ -62,4 +62,6 @@ The script works by setting up a background [memberOf task](http://docs.redhat.c
     filter: (objectclass=groupofuniquenames)
     
 
-(use ldapadd, or ldapmodify with the "-a" switch)Copyright 2004-2016 Philip Lembo
+(use ldapadd, or ldapmodify with the "-a" switch)
+
+Copyright 2004-2016 Philip Lembo

@@ -14,4 +14,6 @@ post_type: post
 
 A couple of days ago I switched the desktop background on my SL (Scientific Linux) 6 workstation at home to the default "slideshow". As a result enjoyed a sunset, evening and now sunrise while pulling an on-call all-nighter.  ![](http://onemoretech.files.wordpress.com/2011/09/1280x1024_dusk.png?w=150&h=150) ![](http://onemoretech.files.wordpress.com/2011/09/1280x1024_night.png?w=150&h=150) ![](http://onemoretech.files.wordpress.com/2011/09/1280x1024_dawn.png?w=150&h=150)
 
-OK, so it doesn't take much to make me happy after 18 hours without sleep.Copyright 2004-2016 Philip Lembo
+OK, so it doesn't take much to make me happy after 18 hours without sleep.
+
+Copyright 2004-2016 Philip Lembo

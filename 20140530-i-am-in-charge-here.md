@@ -16,4 +16,6 @@ With those immortal, very public, words former Secretary of State Alexander Haig
 
 > We have successfully commanded both of ISEE-3's data multiplexers into engineering telemetry mode. The current bitrate is 512 bits/sec. We have been able to verify modulated data through ground stations in Bochum Germany, Morehead State in Kentucky, and the SETI Allen Array in California. 
 
-http://spacecollege.org/isee3/isee-3-spacecraft-status.html Keep track of what comes next via their weblog at http://spacecollege.org/isee3/. *Among this same group are the retired NASA engineers and scientists who succeeded in retrieving volumes of precious imaging data from the 1966-1967 Lunar Orbiter mission by cobbling together the equipment necessary to read 1960's era data off tapes that had been tucked away in government archives for decades (see more at the [Lunar Orbiter Image Recovery Project](http://www.moonviews.com/) web site).Copyright 2004-2016 Philip Lembo
+http://spacecollege.org/isee3/isee-3-spacecraft-status.html Keep track of what comes next via their weblog at http://spacecollege.org/isee3/. *Among this same group are the retired NASA engineers and scientists who succeeded in retrieving volumes of precious imaging data from the 1966-1967 Lunar Orbiter mission by cobbling together the equipment necessary to read 1960's era data off tapes that had been tucked away in government archives for decades (see more at the [Lunar Orbiter Image Recovery Project](http://www.moonviews.com/) web site).
+
+Copyright 2004-2016 Philip Lembo

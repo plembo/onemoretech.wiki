@@ -31,4 +31,6 @@ http://www.redhat.com/partners/hardwarepartners/
 > 
 > that’s at least part of the answer :)
 > 
-> -steveCopyright 2004-2016 Philip Lembo
+> -steve
+
+Copyright 2004-2016 Philip Lembo

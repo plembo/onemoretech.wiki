@@ -23,4 +23,6 @@ Everyone is familiar with the tried and true [printenv.cgi](http://eldapo.lembob
     ?>
     
 
-The only thing I don't like about this is the inability to easily disable it. To disable printenv.cgi all you had to do was make it non-executable. For "printenv.php" you'll need to either move it to someplace the web server can't access, or cripple it by, for example, removing the "php" from "<?php".Copyright 2004-2016 Philip Lembo
+The only thing I don't like about this is the inability to easily disable it. To disable printenv.cgi all you had to do was make it non-executable. For "printenv.php" you'll need to either move it to someplace the web server can't access, or cripple it by, for example, removing the "php" from "<?php".
+
+Copyright 2004-2016 Philip Lembo

@@ -22,4 +22,6 @@ For the WorkCentre Pro 232 that I was working with, what I needed was the latest
 
 After restarting the cups daemon (printconf-gui prompts to do this), I was able to print a test document to verify it was working.
 
-**Note:** I intentionally didn’t provide hyperlinks to the Xerox support pages and the file discussed here, since the company’s site appears to be generated out of a database, increasing the likelihood that any _links du jour_ may not work on the reader’s visit to the site — which kind of defeats the whole purpose of a hyperlink.Copyright 2004-2016 Philip Lembo
+**Note:** I intentionally didn’t provide hyperlinks to the Xerox support pages and the file discussed here, since the company’s site appears to be generated out of a database, increasing the likelihood that any _links du jour_ may not work on the reader’s visit to the site — which kind of defeats the whole purpose of a hyperlink.
+
+Copyright 2004-2016 Philip Lembo

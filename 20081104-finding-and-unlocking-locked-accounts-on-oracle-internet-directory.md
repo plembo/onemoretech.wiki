@@ -42,4 +42,6 @@ orclpwdaccountunlock: 1
 
 Note the instructional information that will tell `ldapmodify` what it needs to do (”modify” by “adding” the attribute with the required value). See my article on [using perl as a text editor](http://onemoretech.wordpress.com/2007/07/02/who-says-perl-isnt-a-text-editor/) for some help with that.
 
-This will result in OID removing the `pwdaccountlockedtime` attribute, as well as it’s companion `pwdfailuretime` attribute, which holds the raw timestamp (in Zulu time, of course) of the original event that caused the account to be locked.Copyright 2004-2016 Philip Lembo
+This will result in OID removing the `pwdaccountlockedtime` attribute, as well as it’s companion `pwdfailuretime` attribute, which holds the raw timestamp (in Zulu time, of course) of the original event that caused the account to be locked.
+
+Copyright 2004-2016 Philip Lembo

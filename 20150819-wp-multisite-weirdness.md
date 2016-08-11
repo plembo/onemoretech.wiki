@@ -18,4 +18,6 @@ I'm sure this is the fault of browser caching, but after experimenting with Word
     define('SUBDOMAIN_INSTALL', false);
     
 
-to 'true', log in (it let me that time), and then log out again, and then finally re-editing wp-config to set the item back to 'false'. Voila!Copyright 2004-2016 Philip Lembo
+to 'true', log in (it let me that time), and then log out again, and then finally re-editing wp-config to set the item back to 'false'. Voila!
+
+Copyright 2004-2016 Philip Lembo

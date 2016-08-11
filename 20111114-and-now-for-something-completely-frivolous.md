@@ -12,4 +12,6 @@ post_type: post
 
 # And now for something completely frivolous
 
-Will anyone take me seriously after this?  ![](http://eldapo.lembobrothers.com/wp-content/uploads/2011/11/oh-the-huge-manatee.jpg)Copyright 2004-2016 Philip Lembo
+Will anyone take me seriously after this?  ![](http://eldapo.lembobrothers.com/wp-content/uploads/2011/11/oh-the-huge-manatee.jpg)
+
+Copyright 2004-2016 Philip Lembo

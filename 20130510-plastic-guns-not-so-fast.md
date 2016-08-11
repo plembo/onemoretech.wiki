@@ -28,4 +28,6 @@ Like those sportsmen who insist they have some rational basis for toting 30 roun
 
 > So what we have here is not, as everyone is saying, proof that 3D printers can be used to make guns. It's proof that they can't, and that 3D printing at the moment is basically pretty useless. 
 
-I really need to get my personal blog up and running again to avoid wasting space on this sort of thing here.Copyright 2004-2016 Philip Lembo
+I really need to get my personal blog up and running again to avoid wasting space on this sort of thing here.
+
+Copyright 2004-2016 Philip Lembo

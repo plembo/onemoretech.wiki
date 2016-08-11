@@ -22,4 +22,6 @@ Most of the above article lays out what the quoted db security expert says are �
 
 The more interesting part of the article comes at the end though, where the horrorific costs of patching are described. Of course the reporter doesn’t mention that these costs exist for almost every software product, including operating systems. The little aside about how much work this involves on the vendor side is a nice touch, leading me (not the reporter, apparently, unless this question was also cut by the editor) to ask: “How many problems go unresolved because of the cost resolving them would represent to [insert name of vendor here]?”
 
-Hey Larry, how’s that offshoring of all your development work turning out anyway?Copyright 2004-2016 Philip Lembo
+Hey Larry, how’s that offshoring of all your development work turning out anyway?
+
+Copyright 2004-2016 Philip Lembo

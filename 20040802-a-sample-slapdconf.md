@@ -157,4 +157,6 @@ This is a sample slapd.conf for those who might be interested in a bdb back-end,
     # index sambadomainname eq
     
 
-`Copyright 2004-2016 Philip Lembo
+`
+
+Copyright 2004-2016 Philip Lembo

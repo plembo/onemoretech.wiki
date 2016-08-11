@@ -31,4 +31,6 @@ The bit of JavaScript that’s at the heart of this process can be grabbed from 
 
 What the script in fact does is rewrite the video’s YouTube url so and then has the browser retrieve an .mp4 formatted version of the content. By looking closely at the code you can see how the author used a regular expression (regex) match and replace to get the job done. The “get_video” control causes the app server to deliver up the content in the desired format.
 
-Of course this trick will only work until YouTube or its Google parent decide to change how content is delivered. If (er, when) they do that, this solution will break. But until then, this is another useful instrument in the toolbox.Copyright 2004-2016 Philip Lembo
+Of course this trick will only work until YouTube or its Google parent decide to change how content is delivered. If (er, when) they do that, this solution will break. But until then, this is another useful instrument in the toolbox.
+
+Copyright 2004-2016 Philip Lembo

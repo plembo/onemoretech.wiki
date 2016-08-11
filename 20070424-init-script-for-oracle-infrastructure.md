@@ -54,4 +54,6 @@ I went crazy the other day looking for this, sure that I’d posted it somewhere
         ;;
     esac
 
-`Copyright 2004-2016 Philip Lembo
+`
+
+Copyright 2004-2016 Philip Lembo

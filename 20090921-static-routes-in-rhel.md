@@ -57,4 +57,6 @@ This is all documented in the [Red Hat Enterprise Linux Deployment Guide](http:/
     netstat -nr
     
 
-at the console.Copyright 2004-2016 Philip Lembo
+at the console.
+
+Copyright 2004-2016 Philip Lembo

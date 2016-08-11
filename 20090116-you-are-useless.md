@@ -12,4 +12,6 @@ post_type: post
 
 # You are useless
 
-A message I recently in a colleagues voice mail.Copyright 2004-2016 Philip Lembo
+A message I recently in a colleagues voice mail.
+
+Copyright 2004-2016 Philip Lembo

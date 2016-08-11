@@ -17,4 +17,6 @@ Another handy utility for those bulk file transfer jobs you need to make to/from
 [WinSCP](http://winscp.net/eng/index.php) is a free, open source, full-featured scp/sftp client for Windows that’s based on the code for the ever-popular PuTTY. So far it seems solid and dependable enough for everyday use. A nice feature is the choice of a Norton Commander or Windows Explorer style interface.  
 Bet you can’t be which one this old veteran of the DOS wars (yes, before the browser wars came the DOS wars) prefers.
 
-WinSCP has an internal scripting engine, is script-friendly (it can be invoked from a script) and has additional goodies like a built-in text editor for modifying files before or after transfer.Copyright 2004-2016 Philip Lembo
+WinSCP has an internal scripting engine, is script-friendly (it can be invoked from a script) and has additional goodies like a built-in text editor for modifying files before or after transfer.
+
+Copyright 2004-2016 Philip Lembo

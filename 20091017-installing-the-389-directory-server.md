@@ -83,4 +83,6 @@ The various pieces install to the usual standard places (at least for a Red Hat 
 
 Once you’re done with the above, the next step is to run the config program program, `/usr/sbin/setup-ds-admin.pl` for a “Typical” install. The result will be directory and admin servers up, running and ready to rock. The `389console` app replaces the former `startconsole` gui for administration, although it looks and behaves just like its predecessor (OK, it _is_ a bit faster and more stable).
 
-![389console](/wp-content/images/389console-300x211.png)Copyright 2004-2016 Philip Lembo
+![389console](/wp-content/images/389console-300x211.png)
+
+Copyright 2004-2016 Philip Lembo

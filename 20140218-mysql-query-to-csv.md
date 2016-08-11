@@ -20,4 +20,6 @@ Outputting MySQL query results to csv is easy.  SQL syntax is like this:
         -> into OUTFILE '/tmp/blogs-list.csv'
         -> fields terminated by ','
         -> enclosed by '"'
-        -> lines terminated by '\n';Copyright 2004-2016 Philip Lembo
+        -> lines terminated by '\n';
+
+Copyright 2004-2016 Philip Lembo

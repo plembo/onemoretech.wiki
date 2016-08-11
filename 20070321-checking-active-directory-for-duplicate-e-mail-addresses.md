@@ -159,4 +159,6 @@ Following is a script I wrote to walk the Active Directory tree and do a quick l
 ```
 
 _Note: In the process of reformatting this big hunk of code in the wake of migrating to WordPress, I’ve come to appreciate the efforts of all those technical editors out there who do this every day.  
-_Copyright 2004-2016 Philip Lembo
+_
+
+Copyright 2004-2016 Philip Lembo

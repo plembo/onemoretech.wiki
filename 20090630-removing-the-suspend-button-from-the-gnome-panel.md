@@ -38,4 +38,6 @@ and here’s how to do it globally (as root):
 
 `gconftool-2 --direct --config-source xml:readwrite:/etc/gconf/gconf.xml.defaults --type boolean --set /apps/gnome-power-manager/can_suspend false`
 
-Log out of the desktop and back in again to see the change.Copyright 2004-2016 Philip Lembo
+Log out of the desktop and back in again to see the change.
+
+Copyright 2004-2016 Philip Lembo

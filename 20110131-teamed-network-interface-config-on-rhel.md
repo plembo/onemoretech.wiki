@@ -41,4 +41,6 @@ Some variations on these instructions can be found over on the <a class="externl
 ">HP Forum and in the [Red Hat Knowledgebase](https://access.redhat.com/kb/docs/DOC-9708). Both of these indicate the “right” way to set up bonding on RHEL 5 is to create a `etc/sysconfig/network-scripts/ifcfg-bondX` script and set the config inside it like this:
     
     
-    BONDING_OPTS="mode=1 miimon=100 primary=ethX"Copyright 2004-2016 Philip Lembo
+    BONDING_OPTS="mode=1 miimon=100 primary=ethX"
+
+Copyright 2004-2016 Philip Lembo

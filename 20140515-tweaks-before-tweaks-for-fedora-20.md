@@ -18,4 +18,6 @@ The Gnome developers just keep moving the target on me. All I wanted to do was s
     gsettings set org.gnome.settings-daemon.plugins.xsettings overrides "{'Gtk/ButtonImages': , 'Gtk/MenuImages': }"
     
 
-(the keys you used to toggle were menus-have-icons and buttons-have-icons under org.gnome.desktop.interface, but they've been stripped out of the schema).Copyright 2004-2016 Philip Lembo
+(the keys you used to toggle were menus-have-icons and buttons-have-icons under org.gnome.desktop.interface, but they've been stripped out of the schema).
+
+Copyright 2004-2016 Philip Lembo

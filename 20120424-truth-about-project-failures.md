@@ -12,4 +12,6 @@ post_type: post
 
 # Truth about project failures
 
-Was looking for a humorous video on this subject, but this is just too good not to share.  "You **can** handle the truth!"Copyright 2004-2016 Philip Lembo
+Was looking for a humorous video on this subject, but this is just too good not to share.  "You **can** handle the truth!"
+
+Copyright 2004-2016 Philip Lembo

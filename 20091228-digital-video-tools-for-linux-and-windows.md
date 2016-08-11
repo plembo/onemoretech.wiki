@@ -18,4 +18,6 @@ For capturing from a dv camera on Linux, open source [dvgrab](http://www.kinodv.
 
 On Windows, after playing around with the Windows Movie Maker, I discovered [WinDV](http://windv.mourek.cz/), which is a kind of Windows gui version of dvgrab. A tutorial on using it can be found [here](http://www.windowsmoviemakers.net/PapaJohn/61/WinDV.aspx).
 
-Happily, video editing can be done on both Linux and Windows with the same application: [avidemux](http://fixounet.free.fr/avidemux/). This little program is pretty intuitive and lets you do basic editing of most kinds of video files. It can also be used to convert video from one format to another (e.g. avi to mp4 video with aac audio). There’s a [documentation wiki](http://www.avidemux.org/admWiki/index.php?title=Main_Page) that provides lots of good information on how to use it.Copyright 2004-2016 Philip Lembo
+Happily, video editing can be done on both Linux and Windows with the same application: [avidemux](http://fixounet.free.fr/avidemux/). This little program is pretty intuitive and lets you do basic editing of most kinds of video files. It can also be used to convert video from one format to another (e.g. avi to mp4 video with aac audio). There’s a [documentation wiki](http://www.avidemux.org/admWiki/index.php?title=Main_Page) that provides lots of good information on how to use it.
+
+Copyright 2004-2016 Philip Lembo

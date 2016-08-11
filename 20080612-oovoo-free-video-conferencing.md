@@ -20,4 +20,6 @@ A neighbor who is an actual real, live, patent-holding, engineer recommended thi
 
 It has [features](http://www.oovoo.com//features/), and a [downloadable client](http://www.oovoo.com//download/). There’s even a [video tutorial](http://www.oovoo.com//tutorial/video_tutorial.shtml).
 
-OOVOO has a partnership with OLPC and MacBook maker [Quanta Computer](http://www.quantatw.com/Quanta/english/Default.aspx) to market and support hi-def video conferencing solutions for home users, but for now you can sign up and use their free service to communicate between any two PC’s (Windows or Mac only) with a web cam.Copyright 2004-2016 Philip Lembo
+OOVOO has a partnership with OLPC and MacBook maker [Quanta Computer](http://www.quantatw.com/Quanta/english/Default.aspx) to market and support hi-def video conferencing solutions for home users, but for now you can sign up and use their free service to communicate between any two PC’s (Windows or Mac only) with a web cam.
+
+Copyright 2004-2016 Philip Lembo

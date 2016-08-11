@@ -12,4 +12,6 @@ post_type: post
 
 # Why passwords are important
 
-This is a TEDx talk by Aron Foster from 2014. Good description of how passwords work, why they're important, and how you can make them strong.  [youtube https://www.youtube.com/watch?v=obXb6Et8UVA&w=560&h=315]Copyright 2004-2016 Philip Lembo
+This is a TEDx talk by Aron Foster from 2014. Good description of how passwords work, why they're important, and how you can make them strong.  [youtube https://www.youtube.com/watch?v=obXb6Et8UVA&w=560&h=315]
+
+Copyright 2004-2016 Philip Lembo

@@ -23,4 +23,6 @@ Well, not exactly new to a lot of folks, just to me. The [Disconnect Private Sea
 
 The case for uBlock Origin is also compelling, as presented in this snippet from its [Github wiki](https://github.com/gorhill/uBlock/wiki/Notes-on-media-coverage-of-uBlock-Origin): 
 
-> uBlock is uncompromisingly pro-user interests, and as such its default installation is to block ads, trackers, malwares, etc.[1] As of writing, uBlock's default installation consists of loading into memory over 46,000 network filters and over 34,000 cosmetic filters. Such a high amount of filters will cause uBlock to block more than any of the other blockers when used with their default settings -- and as a result it's more likely web pages will load faster with uBlock.Copyright 2004-2016 Philip Lembo
+> uBlock is uncompromisingly pro-user interests, and as such its default installation is to block ads, trackers, malwares, etc.[1] As of writing, uBlock's default installation consists of loading into memory over 46,000 network filters and over 34,000 cosmetic filters. Such a high amount of filters will cause uBlock to block more than any of the other blockers when used with their default settings -- and as a result it's more likely web pages will load faster with uBlock.
+
+Copyright 2004-2016 Philip Lembo

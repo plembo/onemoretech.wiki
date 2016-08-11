@@ -12,4 +12,6 @@ post_type: post
 
 # increasing efficiency with a wiki
 
-For anyone who still doubts the usefulness of wikis in facilitating the kind of collaboration that can increase worker efficiency, check out Stewart Mader’s [Future Changes](http://www.ikiw.org/) site. Mader has a couple of books on wiki adoption, as well as a short video series, [21 Days of Wiki Adoption](http://www.ikiw.org/21days/), where he makes the point with such skill that even an executive could get it.Copyright 2004-2016 Philip Lembo
+For anyone who still doubts the usefulness of wikis in facilitating the kind of collaboration that can increase worker efficiency, check out Stewart Mader’s [Future Changes](http://www.ikiw.org/) site. Mader has a couple of books on wiki adoption, as well as a short video series, [21 Days of Wiki Adoption](http://www.ikiw.org/21days/), where he makes the point with such skill that even an executive could get it.
+
+Copyright 2004-2016 Philip Lembo

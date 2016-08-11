@@ -44,4 +44,6 @@ session optional pam_keyring.so
 
 The above config comes from [this](http://www.fedoraforum.org/forum/showthread.php?t=171466) thread on the [Fedora Forum](http://www.fedoraforum.org/).
 
-Before going off and logging in again, be sure to delete ~/.gnome2/keyrings/default.keyring from every user’s home directory, including /root. You’ll be prompted to supply any WEP or other key for any secure wireless AP you want to connect to, but only once. You won’t be prompted for a keyring manager password.Copyright 2004-2016 Philip Lembo
+Before going off and logging in again, be sure to delete ~/.gnome2/keyrings/default.keyring from every user’s home directory, including /root. You’ll be prompted to supply any WEP or other key for any secure wireless AP you want to connect to, but only once. You won’t be prompted for a keyring manager password.
+
+Copyright 2004-2016 Philip Lembo

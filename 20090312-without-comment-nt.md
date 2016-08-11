@@ -14,4 +14,6 @@ post_type: post
 
 ![Dilbert.com](http://dilbert.com/dyn/str_strip/000000000/00000000/0000000/000000/40000/2000/800/42812/42812.strip.gif)
 
-;-)Copyright 2004-2016 Philip Lembo
+;-)
+
+Copyright 2004-2016 Philip Lembo

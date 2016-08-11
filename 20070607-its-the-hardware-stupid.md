@@ -81,4 +81,6 @@ A cheap, $12 card, made in some sweatshop in China, had cost me a week’s worth
 
 The moral of the story? Hardware fails. It’s a physical law. As my middle brother used to say, heat is the greatest enemy of electronics — and computers run awful hot compared to other appliances.
 
-I could go down to the local computer shop and get a replacement card, but I already know they’re only going to have the same low cost card that just failed on me. So instead I’m going up on [Newegg](http://www.newegg.com) and order something slightly more expensive made by SIIG (a company whose components went into the first PCs I built for hire back in the late 80’s). Right now, however, I’m going upstairs to power down the machine and remove the faulty card.Copyright 2004-2016 Philip Lembo
+I could go down to the local computer shop and get a replacement card, but I already know they’re only going to have the same low cost card that just failed on me. So instead I’m going up on [Newegg](http://www.newegg.com) and order something slightly more expensive made by SIIG (a company whose components went into the first PCs I built for hire back in the late 80’s). Right now, however, I’m going upstairs to power down the machine and remove the faulty card.
+
+Copyright 2004-2016 Philip Lembo

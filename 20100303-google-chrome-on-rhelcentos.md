@@ -18,4 +18,6 @@ Before running this you need to add at least the `xdg-utils` and `libXcomposite`
 
 Just unpack, (resulting directory will be “chrome”) move over under /opt, set ownership/permissions and fire up chrome-wrapper (/opt/chrome/chrome-wrapper). Not only will chromium come up, but a new menu item will appear under Applications… Internet for Chromium.
 
-![chromium](/wp-content/images/chromium-300x268.png)Copyright 2004-2016 Philip Lembo
+![chromium](/wp-content/images/chromium-300x268.png)
+
+Copyright 2004-2016 Philip Lembo

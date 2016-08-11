@@ -19,4 +19,6 @@ Before a recent rebuild, I had several kvm guests set up on one host. The rebuil
     Domain test01 defined from /etc/libvirt/qemu/test01.xml
     
 
-5\. Modify guest configuration as needed, like those for network devices (my previous host had included a bridge device for routing guests to my local network, in the new setup they'll all live on the default virtual network). 6\. Start the guest to test.Copyright 2004-2016 Philip Lembo
+5\. Modify guest configuration as needed, like those for network devices (my previous host had included a bridge device for routing guests to my local network, in the new setup they'll all live on the default virtual network). 6\. Start the guest to test.
+
+Copyright 2004-2016 Philip Lembo

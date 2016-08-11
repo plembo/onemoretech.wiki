@@ -33,4 +33,6 @@ Note: If you have enabled other sorts of auth, like Samba, Winbond or Active Dir
      dns_lookup_kdc = true
     
 
-5\. Verify the current configuration with "authconfig --test". If everything looks right, reboot. 6\. Test logging in using the local security system (/etc/passwd). Run "authconfig --test" again to make sure the config is correct.Copyright 2004-2016 Philip Lembo
+5\. Verify the current configuration with "authconfig --test". If everything looks right, reboot. 6\. Test logging in using the local security system (/etc/passwd). Run "authconfig --test" again to make sure the config is correct.
+
+Copyright 2004-2016 Philip Lembo

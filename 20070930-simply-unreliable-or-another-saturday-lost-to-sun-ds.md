@@ -20,4 +20,6 @@ Maybe it’s the aging “highly optimized” Berkely DB back-end. Maybe it’s 
 
 Sure, open source OpenLDAP flakes out too. Especially under load. But it’s alot easier, and faster, to restore an OpenLDAP directory than a Sun or (also Netscape-based) Red Hat Directory. How I wish I could get us onto OpenLDAP, but the time for that has passed. We’re on the road to deploying Oracle over the next couple of years, which isn’t so bad when you consider that chances are the DBA’s will get the call first.
 
-Anyway, that’s the deal as far as I’m concerned. But then, maybe I’m just growing intolerant in my old age — or value the precious time I have with my kids on the weekend more.Copyright 2004-2016 Philip Lembo
+Anyway, that’s the deal as far as I’m concerned. But then, maybe I’m just growing intolerant in my old age — or value the precious time I have with my kids on the weekend more.
+
+Copyright 2004-2016 Philip Lembo

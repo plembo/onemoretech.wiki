@@ -14,4 +14,6 @@ post_type: post
 
 For those of you _still_ using local time in your data center and not UT, this Sunday, November 4, is the day to “Fall Back”. Many of the unprepared and clueless with unpatched systems or various devices with old firmware got a surprise last week (October 28) when the old DST change date rolled around. Well, THIS IS REALLY IT.
 
-Can’t wait until next March 9 to do it all over again here at home (maybe we’ll get on UT in the data center by then — although I doubt it).Copyright 2004-2016 Philip Lembo
+Can’t wait until next March 9 to do it all over again here at home (maybe we’ll get on UT in the data center by then — although I doubt it).
+
+Copyright 2004-2016 Philip Lembo

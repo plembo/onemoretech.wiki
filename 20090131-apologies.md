@@ -24,4 +24,6 @@ There are basically two ways to go here. Take the exact software I have here and
 
 There is a lot of content here that could be converted into static pages without any loss of usability. The one thing I’d need to implement to make that work would be a site-wide search tool of some kind so people could find the information they need. There’s a bunch of code out there to do that, most of it in perl, which is actually a good thing for me since that’s the language I’m most familiar with. The only issue might be with the availability of different modules not currently on my hosted system. As I discovered some time ago when trying to implement Apache::Gallery on my site, not all perl modules are shared-host friendly.
 
-And so the adventure continues.Copyright 2004-2016 Philip Lembo
+And so the adventure continues.
+
+Copyright 2004-2016 Philip Lembo

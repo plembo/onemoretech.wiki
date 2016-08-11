@@ -21,4 +21,6 @@ Just a quick post about an article by [The Register’s](http://www.theregister.
 
 Orlowski is really merciless here, as he should be. But in doing so, he is only echoing the insightful criticisms of the many developers like Mark Wilcox who over the years had endured Nokia mismanagement and had the scars to prove it.
 
-At what point do we require multi-millionaire executives of multi-billion dollar technology companies to be “aware” of the implications of the decisions they make, or fail to make? A question well worth considering, I think.Copyright 2004-2016 Philip Lembo
+At what point do we require multi-millionaire executives of multi-billion dollar technology companies to be “aware” of the implications of the decisions they make, or fail to make? A question well worth considering, I think.
+
+Copyright 2004-2016 Philip Lembo

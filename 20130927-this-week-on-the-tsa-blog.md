@@ -12,4 +12,6 @@ post_type: post
 
 # This week on the TSA blog
 
-[Real security stories](http://blog.tsa.gov/2013/09/tsa-week-in-review-blasting-cap.html).Copyright 2004-2016 Philip Lembo
+[Real security stories](http://blog.tsa.gov/2013/09/tsa-week-in-review-blasting-cap.html).
+
+Copyright 2004-2016 Philip Lembo

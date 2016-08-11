@@ -72,4 +72,6 @@ Postscript:
 
 In the first draft of this post I made a glaring error that came back to bite me. My example code for the “change => ‘1′” option originally read “update => ‘1′”, something that doesn’t exist and would therefore be ignored by the module. Having made this error in this article, I actually copied it out into a script I was writing and kept coming up with an LDIF file bereft of LDAP directives (no changetypes, adds, replaces, or deletes). I finally realized my mistake when comparing the code I had written to an earlier script where I’d gotten it right.
 
-In the world of IT typos may not kill, but they sure result in much loss of sleep.Copyright 2004-2016 Philip Lembo
+In the world of IT typos may not kill, but they sure result in much loss of sleep.
+
+Copyright 2004-2016 Philip Lembo

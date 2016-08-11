@@ -21,4 +21,6 @@ The [System and Server Status](http://doxfer.webmin.com/Webmin/SystemAndServerSt
               'alpha' = 1 },
     
 
-Note that the system ID for AT&T in webmin is 'cingular' because what we now know as AT&T wireless is actually the second coming of what was once called Cingular One, which is why the AT&T web site sports that ugly 70's color pallette Cingular orange navigation ribbon across the top of each page (disclaimer here: I am myself a longtime and very satisfied AT&T wireless customer, in spite of the fact that I find their web site color scheme repulsive).Copyright 2004-2016 Philip Lembo
+Note that the system ID for AT&T in webmin is 'cingular' because what we now know as AT&T wireless is actually the second coming of what was once called Cingular One, which is why the AT&T web site sports that ugly 70's color pallette Cingular orange navigation ribbon across the top of each page (disclaimer here: I am myself a longtime and very satisfied AT&T wireless customer, in spite of the fact that I find their web site color scheme repulsive).
+
+Copyright 2004-2016 Philip Lembo

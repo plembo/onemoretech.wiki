@@ -28,4 +28,6 @@ Note:
 The logo on the SSO login page is found at:
     
     
-    $OH/j2ee/OC4J_SECURITY/applications/sso/web/pages/images/logo.gifCopyright 2004-2016 Philip Lembo
+    $OH/j2ee/OC4J_SECURITY/applications/sso/web/pages/images/logo.gif
+
+Copyright 2004-2016 Philip Lembo

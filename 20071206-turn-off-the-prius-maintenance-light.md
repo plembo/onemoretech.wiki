@@ -32,4 +32,6 @@ This works. “Hacked” my car today to verify it.
 
 There are more neat tips on controlling your vehicle in the cited article.
 
-Welcome to the 21st century.Copyright 2004-2016 Philip Lembo
+Welcome to the 21st century.
+
+Copyright 2004-2016 Philip Lembo

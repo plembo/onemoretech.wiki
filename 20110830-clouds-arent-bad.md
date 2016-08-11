@@ -22,4 +22,6 @@ Not a Microsoft fanboy by any stretch, but this is really funny. And so true it 
 
 > Clouds aren't bad, they're a fad
 
-I had a suit like that once, except mine was brown.Copyright 2004-2016 Philip Lembo
+I had a suit like that once, except mine was brown.
+
+Copyright 2004-2016 Philip Lembo

@@ -51,4 +51,6 @@ $headers = array( 'http' => array( 'method' => "GET", 'header' => "Authorization
 $response = file_get_contents($url, false, $context);
 echo $response;
 ?>
-```Copyright 2004-2016 Philip Lembo
+```
+
+Copyright 2004-2016 Philip Lembo

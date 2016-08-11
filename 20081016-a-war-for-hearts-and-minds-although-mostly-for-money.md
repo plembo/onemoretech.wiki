@@ -18,4 +18,6 @@ A colleague sent me this link to an article on Oracle’s corporate wiki:
 
 “It’s a Jim Jones Kool Aid recipe”
 
-Which if you read the article is an very apt assessment. Still, it _is_ a nice piece of writing.Copyright 2004-2016 Philip Lembo
+Which if you read the article is an very apt assessment. Still, it _is_ a nice piece of writing.
+
+Copyright 2004-2016 Philip Lembo

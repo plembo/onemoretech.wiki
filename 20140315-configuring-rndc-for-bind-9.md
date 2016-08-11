@@ -78,4 +78,6 @@ Because named.conf should be world-readable (but only writable by root), I use t
     systemctl restart named
     
 
-Run rndc status to confirm the utility can talk to the server.Copyright 2004-2016 Philip Lembo
+Run rndc status to confirm the utility can talk to the server.
+
+Copyright 2004-2016 Philip Lembo

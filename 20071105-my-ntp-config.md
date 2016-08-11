@@ -22,4 +22,6 @@ restrict time.nist-a.gov mask 255.255.255.255 nomodify notrap noquery
 server time.nist.gov  
 server time-a.nist.gov
 
-Don’t forget to recycle the ntpd daemon ( on Red Hat systems, `/sbin/service ntpd restart`).Copyright 2004-2016 Philip Lembo
+Don’t forget to recycle the ntpd daemon ( on Red Hat systems, `/sbin/service ntpd restart`).
+
+Copyright 2004-2016 Philip Lembo

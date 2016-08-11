@@ -12,4 +12,6 @@ post_type: post
 
 # Support Wikipedia
 
-Just a brief note to urge everyone to contribute towards the continued existence and success of [Wikipedia](http://www.wikipedia.org). Donation link below. ![Support Wikipedia](//upload.wikimedia.org/wikipedia/commons/2/26/Fundraising_2009-square-thanks-en.png)Copyright 2004-2016 Philip Lembo
+Just a brief note to urge everyone to contribute towards the continued existence and success of [Wikipedia](http://www.wikipedia.org). Donation link below. ![Support Wikipedia](//upload.wikimedia.org/wikipedia/commons/2/26/Fundraising_2009-square-thanks-en.png)
+
+Copyright 2004-2016 Philip Lembo

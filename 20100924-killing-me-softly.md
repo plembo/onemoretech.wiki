@@ -25,4 +25,6 @@ One to thirteen meters.
 
 While peasants in Central Asia and other places where that kind of discrepancy has or may have deadly results will probably have no legal recourse, at least the company whose code was stolen does. As the article relates it they’re now prosecuting a lawsuit against the CIA’s consultants
 
-Ah, another day at the office.Copyright 2004-2016 Philip Lembo
+Ah, another day at the office.
+
+Copyright 2004-2016 Philip Lembo

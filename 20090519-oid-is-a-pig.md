@@ -36,4 +36,6 @@ While it’s becoming clear to most of us in the field that there will be a majo
 
 If I thought anyone at Oracle was listening, my own suggestion would be that they continue to develop the Sun Directory product. Keep the Berkeley DB backend as the default. The built-in DSML gateway is another feature that should be retained. I’d also recommend they not mess with the access control, schema and configuration architectures (if you can’t help changing something, go ahead and rename “o=NetscapeRoot” to “o=OracleRoot” or something like it). I’ve got no problem with them adding an OracleContext node someplace, just don’t make anything in the directory system dependent on it. Leave the directory configuration under “cn=config”, for the love of Pete. As far as new features are concerned, some expanded protocol support, like Simple Paged Results Control, would be nice.
 
-But I know they’re not listening, so I won’t belabor the point.Copyright 2004-2016 Philip Lembo
+But I know they’re not listening, so I won’t belabor the point.
+
+Copyright 2004-2016 Philip Lembo

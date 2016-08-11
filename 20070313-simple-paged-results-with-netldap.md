@@ -63,4 +63,6 @@ Not sure if I’ve posted on this before, but I wanted to capture it now. Useful
         $ldap->search( @args );
     }
     	
-    $ldap->unbind;Copyright 2004-2016 Philip Lembo
+    $ldap->unbind;
+
+Copyright 2004-2016 Philip Lembo

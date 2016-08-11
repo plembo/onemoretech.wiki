@@ -20,4 +20,6 @@ The project also maintains a detailed [operations manual](http://dvdstyler.sourc
 
 This software has some nice features, like a drag-and-drop interface for adding video and sound files, as well as free-form placement of menu buttons. I haven’t really fully explored what it can do, being intent on producing a few long-overdue videos for the grandparents.
 
-All I need now is a good video editor to use in cutting some of my less effective footage.Copyright 2004-2016 Philip Lembo
+All I need now is a good video editor to use in cutting some of my less effective footage.
+
+Copyright 2004-2016 Philip Lembo

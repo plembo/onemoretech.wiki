@@ -38,4 +38,6 @@ For EBS 12 the process is simpler. After setting the environment and changing in
 
 That’s all there is to it.
 
-<[img src="/wp-content/images/destroy-all-monsters-dvd.jpg" alt="" title="KaijCopyright 2004-2016 Philip Lembo
+<[img src="/wp-content/images/destroy-all-monsters-dvd.jpg" alt="" title="Kaij
+
+Copyright 2004-2016 Philip Lembo

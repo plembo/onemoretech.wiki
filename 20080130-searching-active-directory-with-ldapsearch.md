@@ -37,4 +37,6 @@ So, for example:
 
 `
 
-So much for ease of use and Microsoft Products.Copyright 2004-2016 Philip Lembo
+So much for ease of use and Microsoft Products.
+
+Copyright 2004-2016 Philip Lembo

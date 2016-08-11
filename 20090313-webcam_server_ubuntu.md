@@ -12,4 +12,6 @@ post_type: post
 
 # webcam_server_ubuntu
 
-webcam_server, a streaming video server for LinuxCopyright 2004-2016 Philip Lembo
+webcam_server, a streaming video server for Linux
+
+Copyright 2004-2016 Philip Lembo

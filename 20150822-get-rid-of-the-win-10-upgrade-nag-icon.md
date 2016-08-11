@@ -25,4 +25,6 @@ I'm an IT professional. The last thing I need is some commercial behemoth harass
     takeown /a /r /d Y /f "%windir%\System32\Tasks\Microsoft\Windows\Setup\GWXTriggers" && icacls "%windir%\System32\Tasks\Microsoft\Windows\Setup\GWXTriggers" /grant administrators:F
     rmdir /s /q "%windir%\System32\Tasks\Microsoft\Windows\Setup\GWXTriggers"
     
-    exitCopyright 2004-2016 Philip Lembo
+    exit
+
+Copyright 2004-2016 Philip Lembo

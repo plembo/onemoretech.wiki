@@ -30,4 +30,6 @@ Here are a few things I'd like to try:
 
 Over 15 years ago a bad experience with then state-of-the-art laptop network hardware (hardwired, not wireless) led me to swear off involvement with computer hardware for the rest of my career.
 
-Guess I've gotten over it.Copyright 2004-2016 Philip Lembo
+Guess I've gotten over it.
+
+Copyright 2004-2016 Philip Lembo

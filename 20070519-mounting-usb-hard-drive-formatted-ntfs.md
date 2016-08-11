@@ -32,4 +32,6 @@ I did get this error message:
 But when I checked, the disk was now fully writable by root.
 
 While this was an oh-so-fun exercise, my plan is to backup the usb disk and then wipe it clean by restoring it’s original FAT32 formatting. The moral of the story is to always   
-read the directions” — of course in this case there _were_ no directions because WD refuses to acknowledge the existence of the Linux operating system. Well, now you’ve been warned.Copyright 2004-2016 Philip Lembo
+read the directions” — of course in this case there _were_ no directions because WD refuses to acknowledge the existence of the Linux operating system. Well, now you’ve been warned.
+
+Copyright 2004-2016 Philip Lembo

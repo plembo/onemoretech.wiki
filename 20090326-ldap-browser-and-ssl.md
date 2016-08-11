@@ -57,4 +57,6 @@ Note the password provided to create the keystore. Then create an lbe.properties
     cacert.file=/opt/ldapbrowser/lbe.keystore
     cacert.pw=pAssW0rd
 
-Where "pAssW0rd" is the password you set in response to keytool's prompt when the keystore was first created. Finally, I symlink the lbe.properties and keystore files to my personal .lbe directory (~/.lbe, see an [earlier article](http://eldapo.lembobrothers.com/2007/06/18/ldap-browser-on-linux/) on configuring this for LBE). Once all this is in place, you should be able to fire up LBE and make an LDAPS connection to the server.Copyright 2004-2016 Philip Lembo
+Where "pAssW0rd" is the password you set in response to keytool's prompt when the keystore was first created. Finally, I symlink the lbe.properties and keystore files to my personal .lbe directory (~/.lbe, see an [earlier article](http://eldapo.lembobrothers.com/2007/06/18/ldap-browser-on-linux/) on configuring this for LBE). Once all this is in place, you should be able to fire up LBE and make an LDAPS connection to the server.
+
+Copyright 2004-2016 Philip Lembo

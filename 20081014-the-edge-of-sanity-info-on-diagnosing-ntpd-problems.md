@@ -38,4 +38,6 @@ Thumbing your all-American nose at at international standards always leads to tr
 
 Of course since they’ve been running things that way for a long time, there’s almost no hope that your apps have been written to handle timezone adjustments at the front end.
 
-Hah!Copyright 2004-2016 Philip Lembo
+Hah!
+
+Copyright 2004-2016 Philip Lembo

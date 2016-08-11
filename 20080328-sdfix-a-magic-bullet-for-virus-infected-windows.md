@@ -26,4 +26,6 @@ Some Googling around led me to a download link for Andy Manchesta’s [SDFix](ht
 
 Not since the days of the first free version of [F-PROT]() have I seen a utility work so thoroughly and completely to remove a particularly bad infection. Within no more than a half hour Andy’s creation had done its work, only leaving me to deal with a manual change of my home page from the fake spyware vendor’s URL to my company’s website.
 
-All in all, not a bad ending to what could have been a really annoying story.Copyright 2004-2016 Philip Lembo
+All in all, not a bad ending to what could have been a really annoying story.
+
+Copyright 2004-2016 Philip Lembo

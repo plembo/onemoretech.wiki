@@ -58,4 +58,6 @@ Here is a slightly different take on the same operation from [Dibyajyoti Koch](h
     DBMS_OUTPUT.put_line ('Unable to reset password due to'||SQLCODE||' '||SUBSTR(SQLERRM, 1, 100));
     rollback;
     END if;
-    end;Copyright 2004-2016 Philip Lembo
+    end;
+
+Copyright 2004-2016 Philip Lembo

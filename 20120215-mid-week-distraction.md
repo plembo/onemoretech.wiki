@@ -12,4 +12,6 @@ post_type: post
 
 # Mid-week distraction
 
-A movie trailer some may find interesting, after the jump.  [youtube=http://www.youtube.com/watch?v=Py_IndUbcxc&w;=421&h;=237]Copyright 2004-2016 Philip Lembo
+A movie trailer some may find interesting, after the jump.  [youtube=http://www.youtube.com/watch?v=Py_IndUbcxc&w;=421&h;=237]
+
+Copyright 2004-2016 Philip Lembo

@@ -22,4 +22,6 @@ El Guapo
 
 Eldapo
 
-Hope that clears things up.Copyright 2004-2016 Philip Lembo
+Hope that clears things up.
+
+Copyright 2004-2016 Philip Lembo

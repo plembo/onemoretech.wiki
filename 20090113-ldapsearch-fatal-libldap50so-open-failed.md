@@ -20,4 +20,6 @@ when trying to execute any of the scripts or utilities that come with Sun’s Ja
 
 `export LD_LIBRARY_PATH=/opt/sun/directory52/lib:$LD_LIBRARY_PATH`
 
-There are other ways to do this. For example on Red Hat or Ubuntu you could add this path to /etc/ld.so.conf and then run ldconfig to effect the change.Copyright 2004-2016 Philip Lembo
+There are other ways to do this. For example on Red Hat or Ubuntu you could add this path to /etc/ld.so.conf and then run ldconfig to effect the change.
+
+Copyright 2004-2016 Philip Lembo

@@ -14,4 +14,6 @@ post_type: post
 
 There’s a short review of Sun’s Java Systems Directory Server 6.1 by another working directory admin [here](http://kkalev.wordpress.com/2007/10/05/sun-java-directory-server-6x-impressions/). In it Kostas Kalevras talks about his recent experience deploying the product in his org’s data center and provides some initial impressions. The one that really jumped out at me was this:
 
-> Until 6.1 weCopyright 2004-2016 Philip Lembo
+> Until 6.1 we
+
+Copyright 2004-2016 Philip Lembo

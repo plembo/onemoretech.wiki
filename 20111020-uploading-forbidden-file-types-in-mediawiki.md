@@ -86,4 +86,6 @@ that consist of the the entire mime type blacklist minus these lines:
     'application/zip',
     
 
-Please note that none of the above means I don't fully understand _why_ the Mediawiki developers have gone to such great lengths to prevent the uploading of Microsoft Office document types. Allowing these files types has another downside: their contents are not indexed in the wiki database and so can't be searched without installing and configuring an add-on like [Extension:FileIndexer](http://www.mediawiki.org/wiki/Extension:FileIndexer) (which you'll probably want in any event to make .pdf content searchable).Copyright 2004-2016 Philip Lembo
+Please note that none of the above means I don't fully understand _why_ the Mediawiki developers have gone to such great lengths to prevent the uploading of Microsoft Office document types. Allowing these files types has another downside: their contents are not indexed in the wiki database and so can't be searched without installing and configuring an add-on like [Extension:FileIndexer](http://www.mediawiki.org/wiki/Extension:FileIndexer) (which you'll probably want in any event to make .pdf content searchable).
+
+Copyright 2004-2016 Philip Lembo

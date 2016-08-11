@@ -49,4 +49,6 @@ Just now tried to access this site and got the dreaded "Error establishing a dat
     
     repair table wp_options;
 
-` Check [these](http://dev.mysql.com/doc/refman/5.0/en/myisam-table-maintenance.html) MySQL doc pages for more.Copyright 2004-2016 Philip Lembo
+` Check [these](http://dev.mysql.com/doc/refman/5.0/en/myisam-table-maintenance.html) MySQL doc pages for more.
+
+Copyright 2004-2016 Philip Lembo

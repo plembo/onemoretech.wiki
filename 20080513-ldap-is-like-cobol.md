@@ -18,4 +18,6 @@ As Dave says, the main difference between COBOL and LDAP is pretty obvious. COBO
 
 What COBOL and LDAP have in common, as Dave astutely points out, is that they will both “always be with us”, one way or another.
 
-For the record, I always hated COBOL. Which is probably how most of my developer friends feel about LDAP.Copyright 2004-2016 Philip Lembo
+For the record, I always hated COBOL. Which is probably how most of my developer friends feel about LDAP.
+
+Copyright 2004-2016 Philip Lembo

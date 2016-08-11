@@ -34,4 +34,6 @@ The values you want to hit are “Personal” and any of the “My” settings (
 
 Once you’ve done that, there’s one final step to take. Right click on your desktop “My Documents” folder and change the target to the new name and path (if you answer “yes” to the prompt “Copy all files…”, you’ll wind up with a bunch of duplicate files and folders named “Copy of…”).
 
-Because programs, including Microsoft’s, are supposed to use the official Windows environment variables in all paths everything should work. Don’t be surprised, however, if you come across something that’s got the original paths and folder names hardcoded somewhere (e.g. the Resource Kit’s command prompt link).Copyright 2004-2016 Philip Lembo
+Because programs, including Microsoft’s, are supposed to use the official Windows environment variables in all paths everything should work. Don’t be surprised, however, if you come across something that’s got the original paths and folder names hardcoded somewhere (e.g. the Resource Kit’s command prompt link).
+
+Copyright 2004-2016 Philip Lembo

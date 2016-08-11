@@ -16,4 +16,6 @@ Video of a talk by Bob Beck at [BSDCan 2014](http://www.bsdcan.org/2014/) a few 
 
 > Why did “we” let OpenSSL happen? Nobody looked. Or nobody admitted that they looked. We all did it. The code was too horrible to look at. This isn’t just an OpenSSL thing, or just an open source thing. It’s not unique in software development, it’s just the high profile one of the moment. 
 
-[LibreSSL at BSDCan](http://blather.michaelwlucas.com/archives/2071) by Michael W Lucas (17 May 2014).Copyright 2004-2016 Philip Lembo
+[LibreSSL at BSDCan](http://blather.michaelwlucas.com/archives/2071) by Michael W Lucas (17 May 2014).
+
+Copyright 2004-2016 Philip Lembo

@@ -45,4 +45,6 @@ The only criticism I can find to make is that the book lacks a bibliography, whi
 
 This book would be an excellent textbook for use by students learning Internet technologies. It would also make a terrific technical manual for system administrators or developers involved in deploying or maintaining systems and applications that use directory services. Finally, this is the one essential book that all directory administrators should have on their own personal bookshelf.
 
-[Mastering OpenLDAP](http://www.packtpub.com/OpenLDAP-Developers-Server-Open-Source-Linux/book) is published by [Packt Publishing](http://www.packtpub.com). Original release date was August, 2007. ISBN is 978-1847191021.Copyright 2004-2016 Philip Lembo
+[Mastering OpenLDAP](http://www.packtpub.com/OpenLDAP-Developers-Server-Open-Source-Linux/book) is published by [Packt Publishing](http://www.packtpub.com). Original release date was August, 2007. ISBN is 978-1847191021.
+
+Copyright 2004-2016 Philip Lembo

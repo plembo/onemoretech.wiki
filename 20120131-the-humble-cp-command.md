@@ -27,4 +27,6 @@ Like this:
     
     /bin/cp -r -f /media/_home/myuser /home/myuser
 
-Note that in order to capture hidden ("dot files") as well as non-hidden files you don't want to include a wildcard ("*") character in your command string (you'd need to do a "/*." for the visible, and then a "/.*", for the invisible ones). I used this in migrating to a new Scientific Linux 6.1 machine from an older CentOS 5.7 system. In the end I actually wound up having to be more surgical in what I copied, particularly when it came to dot (.) files. The main problem was with the Gnome desktop. Enough differences existed in its configuration on the source and target systems that it was easier to just rebuild the few customizations I really needed (like custom application launcher icons).Copyright 2004-2016 Philip Lembo
+Note that in order to capture hidden ("dot files") as well as non-hidden files you don't want to include a wildcard ("*") character in your command string (you'd need to do a "/*." for the visible, and then a "/.*", for the invisible ones). I used this in migrating to a new Scientific Linux 6.1 machine from an older CentOS 5.7 system. In the end I actually wound up having to be more surgical in what I copied, particularly when it came to dot (.) files. The main problem was with the Gnome desktop. Enough differences existed in its configuration on the source and target systems that it was easier to just rebuild the few customizations I really needed (like custom application launcher icons).
+
+Copyright 2004-2016 Philip Lembo

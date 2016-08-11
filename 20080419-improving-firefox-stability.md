@@ -20,4 +20,6 @@ After deleting the affected user profiles (.mozilla directory), I tried a succes
 
 Finally, I removed all plugins except for Adobe Flash, which is really not optional given that most commercial sites cannot be comfortably viewed without it. This tactic appears to have improved things considerably.
 
-Now if I could just get at least the part of the Internet I use to abandon Flash content …Copyright 2004-2016 Philip Lembo
+Now if I could just get at least the part of the Internet I use to abandon Flash content …
+
+Copyright 2004-2016 Philip Lembo

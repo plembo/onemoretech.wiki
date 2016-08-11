@@ -125,4 +125,6 @@ Then go to CVSROOT and
     
     perl -pi -e 's/project1/projectb/g' *
 
-This will fix all the internal settings, history, etc for the project under which the folder lives. Finally do a "cvs checkout" for the affected project from your remote host to pull down everything under the new name. Delete the old folder from your local machine.Copyright 2004-2016 Philip Lembo
+This will fix all the internal settings, history, etc for the project under which the folder lives. Finally do a "cvs checkout" for the affected project from your remote host to pull down everything under the new name. Delete the old folder from your local machine.
+
+Copyright 2004-2016 Philip Lembo

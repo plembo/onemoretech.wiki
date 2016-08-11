@@ -34,4 +34,6 @@ options gspca GGreen=310
 options gspca GBlue=315  
 `
 
-Thanks to user Excalibur on Skype Community for [this tip](http://forum.skype.com/index.php?showtopic=106357).Copyright 2004-2016 Philip Lembo
+Thanks to user Excalibur on Skype Community for [this tip](http://forum.skype.com/index.php?showtopic=106357).
+
+Copyright 2004-2016 Philip Lembo

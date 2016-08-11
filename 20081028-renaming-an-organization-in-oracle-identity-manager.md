@@ -39,4 +39,6 @@ The following SQL would be executed as the OIM database owner using sqlplus (com
 
 `
 
-For some of the backstory on how we came by this bit of knowledge, see Rob’s [first post](http://eldapino.blogspot.com/2008/10/my-first-blog.html) on his new blog.Copyright 2004-2016 Philip Lembo
+For some of the backstory on how we came by this bit of knowledge, see Rob’s [first post](http://eldapino.blogspot.com/2008/10/my-first-blog.html) on his new blog.
+
+Copyright 2004-2016 Philip Lembo

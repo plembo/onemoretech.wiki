@@ -27,4 +27,6 @@ If you're tracking changes in your source code using [Mercurial](http://mercuria
     public/img/profiles/Z.+\.jpg
     public/img/thumbnails/A.+\.jpg
     public/img/thumbnails/Z.+\.jpg
-    public/img/temp/.+Copyright 2004-2016 Philip Lembo
+    public/img/temp/.+
+
+Copyright 2004-2016 Philip Lembo

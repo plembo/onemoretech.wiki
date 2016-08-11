@@ -49,4 +49,6 @@ The [AuthzLDAPAuthoritative](http://httpd.apache.org/docs/2.2/mod/mod_authnz_lda
 
 Technically you shouldn’t need this directive. The Apache doc says its purpose is to “Prevent other authentication modules from authenticating the user if this one fails.” That makes no sense, of course, because if you use the above config you’ll clearly be authenticating through the mod_authnz_ldap module.
 
-Although I haven’t found anything on the issue yet, my guess is that the problem is some interaction with RHEL’s pam subsystem. I’ll post as soon as I know something more.Copyright 2004-2016 Philip Lembo
+Although I haven’t found anything on the issue yet, my guess is that the problem is some interaction with RHEL’s pam subsystem. I’ll post as soon as I know something more.
+
+Copyright 2004-2016 Philip Lembo

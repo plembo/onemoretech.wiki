@@ -46,4 +46,6 @@ Then right click on the new suffix and select “New Database Link”. Provide a
 
 The form also includes a field for the remote server and port (early versions asked for the “URL”, by which they meant the LDAP _URI_, like “ldap://ldap1.example.com:389/” — that last slash being significant). A nice touch where you don’t have an application load balancer is the ability to list more than one server for failover.
 
-Although it’s not technically required, I usually restart the chaining instance before testing, to make sure everything is properly applied.Copyright 2004-2016 Philip Lembo
+Although it’s not technically required, I usually restart the chaining instance before testing, to make sure everything is properly applied.
+
+Copyright 2004-2016 Philip Lembo

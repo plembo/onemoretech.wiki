@@ -18,4 +18,6 @@ Needed to rename a bunch of files and didn't want to write a program. Bash one-l
     ls linuxc* | awk '{print("mv "$1" "$1)}' | sed 's/linuxc/linuxd/2' | /bin/sh
     
 
-Found this [here](http://hints.macworld.com/article.php?story=20010509130450691). Yes, it appears that Mac users can indeed invent useful one-liners in bash -- something I at least am thankful for.Copyright 2004-2016 Philip Lembo
+Found this [here](http://hints.macworld.com/article.php?story=20010509130450691). Yes, it appears that Mac users can indeed invent useful one-liners in bash -- something I at least am thankful for.
+
+Copyright 2004-2016 Philip Lembo

@@ -38,4 +38,6 @@ VMware Server 2’s console is pretty, but sometimes becomes unresponsive at ino
 
 In sum, although it suffers from the stigma of a 1.0 label, VMware Server 1.0.8 is, in my opinion, actually more capable than either of these 2.0 products. Much like [Apache](http://www.apache.org) 1.x, its owners may want to kill it, but it continues to have significant value for its many users. Unfortunately, both these virtualization products are owned by commercial software companies so in the end the needs of the community may not prevail as they have with the Apache project.
 
-Of course, if that happens then there’s always [QEMU](http://bellard.org/qemu/).Copyright 2004-2016 Philip Lembo
+Of course, if that happens then there’s always [QEMU](http://bellard.org/qemu/).
+
+Copyright 2004-2016 Philip Lembo

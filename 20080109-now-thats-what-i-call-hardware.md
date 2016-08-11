@@ -18,4 +18,6 @@ Important safety tip. If you’re the driver of one of these you want to button 
 
 This was still “state of the art” by the mid to late 70’s, long after production ceased due to reliability issues (mostly in the electronic systems, although there were mechanical breakdowns as well). Only a little more than 500 were made. These were loaded with incredibly complex technology like fire-on-the-move that eventually went into the ubiquitous (and highly effective) M60A3, and later, the M-1 Abrams.
 
-Still, back at the height of the Cold War during REFORGER exercises (when no one complained about moving 5,000 or 8,000 troops from stateside to an overseas post in less than a week), we operated a few of these out in the field.Copyright 2004-2016 Philip Lembo
+Still, back at the height of the Cold War during REFORGER exercises (when no one complained about moving 5,000 or 8,000 troops from stateside to an overseas post in less than a week), we operated a few of these out in the field.
+
+Copyright 2004-2016 Philip Lembo

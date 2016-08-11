@@ -38,4 +38,6 @@ Then edit each script to substitute the old "consistent" device name for the ori
     perl -pi -e 's/p4p1/eth0/g' ifcfg-eth0
     
 
-Finally, reboot.Copyright 2004-2016 Philip Lembo
+Finally, reboot.
+
+Copyright 2004-2016 Philip Lembo

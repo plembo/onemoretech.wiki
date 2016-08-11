@@ -30,4 +30,6 @@ Finally, you'll also want to change the display_name (published as "Nick Name") 
     update wp_users SET display_name = 'Web Manager' WHERE user_login = 'webmgr';
     
 
-So there, you've done it. Renamed your application super administrator so that it appears to be a mere manager.Copyright 2004-2016 Philip Lembo
+So there, you've done it. Renamed your application super administrator so that it appears to be a mere manager.
+
+Copyright 2004-2016 Philip Lembo

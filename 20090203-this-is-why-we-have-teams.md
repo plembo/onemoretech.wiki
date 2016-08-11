@@ -28,4 +28,6 @@ Of course. If this static list were added to whatever was discovered by the audi
 
 Moral of the story? Sometimes it takes a team to get things done. A lone wolf programmer could easily spend hours, days, on a problem that a relatively quick discussion with a colleague could resolve. Two (or more) heads are always better than one. Although this may cause some consternation for the bean counters in corporate finance, in today’s incredibly complex world of information technology no man, or programmer, is an island. We simply can’t do it alone.
 
-This is why we have teams.Copyright 2004-2016 Philip Lembo
+This is why we have teams.
+
+Copyright 2004-2016 Philip Lembo

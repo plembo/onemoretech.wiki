@@ -48,4 +48,6 @@ This will download to default directory, /var/cache/yum. To specify a different 
 Another neat trick the article relates is something I’d forgotten: how to extract a package contents.
     
     
-    rpm2cpio httpd-2.2.3-31.el5_4.2.x86_64.rpm | cpio -idmvCopyright 2004-2016 Philip Lembo
+    rpm2cpio httpd-2.2.3-31.el5_4.2.x86_64.rpm | cpio -idmv
+
+Copyright 2004-2016 Philip Lembo

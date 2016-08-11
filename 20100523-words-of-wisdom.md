@@ -14,4 +14,6 @@ post_type: post
 
 From Ranum’s current [front page](http://www.ranum.com/index.html):
 
-> In cyberspace, the old dictum “the best defense is a strong offense” does not hold. The best defense is a good defense. Cyberwar pundits who talk about pre-emption or retaliation are just hanging a sign around their neck that reads “I don’t actually understand the internet, or warfare, or technology newer than WWII-era strategic bombing.”Copyright 2004-2016 Philip Lembo
+> In cyberspace, the old dictum “the best defense is a strong offense” does not hold. The best defense is a good defense. Cyberwar pundits who talk about pre-emption or retaliation are just hanging a sign around their neck that reads “I don’t actually understand the internet, or warfare, or technology newer than WWII-era strategic bombing.”
+
+Copyright 2004-2016 Philip Lembo

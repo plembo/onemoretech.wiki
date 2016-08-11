@@ -14,4 +14,6 @@ post_type: post
 
 Right. So I’m up on the official website for the new [Cloverfield](http://cloverfieldmovie.com) movie and it says to grab this widget and post it somewhere for your family and friends.
 
-Well, neither of them ever visit this site, but here, as an example of an embedded flash object, it is.Copyright 2004-2016 Philip Lembo
+Well, neither of them ever visit this site, but here, as an example of an embedded flash object, it is.
+
+Copyright 2004-2016 Philip Lembo

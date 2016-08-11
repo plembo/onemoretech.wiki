@@ -20,4 +20,6 @@ Embed below.
   
 
 
-See [How to Solder](http://store.curiousinventor.com/guides/How_to_Solder) page for more.Copyright 2004-2016 Philip Lembo
+See [How to Solder](http://store.curiousinventor.com/guides/How_to_Solder) page for more.
+
+Copyright 2004-2016 Philip Lembo

@@ -12,4 +12,6 @@ post_type: post
 
 # Search on this blog is awful
 
-Yeah, I know. I’ve had more than a few complaints too. This is really the only major issue I’ve had moving from Wordpress to Flatpress, although the search widget in Wordpress wasn’t all that great either. I’m not very php saavy, but this may require some rewriting. Hopefully I’ll be able to find some help in the community, or another alternative. Until then, know that I feel your pain.Copyright 2004-2016 Philip Lembo
+Yeah, I know. I’ve had more than a few complaints too. This is really the only major issue I’ve had moving from Wordpress to Flatpress, although the search widget in Wordpress wasn’t all that great either. I’m not very php saavy, but this may require some rewriting. Hopefully I’ll be able to find some help in the community, or another alternative. Until then, know that I feel your pain.
+
+Copyright 2004-2016 Philip Lembo

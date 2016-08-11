@@ -12,4 +12,6 @@ post_type: post
 
 # Fedora 8 Banner Animation
 
+
+
 Copyright 2004-2016 Philip Lembo

@@ -33,4 +33,6 @@ Make sure that you remove any "master-" statements from my.cnf before restarting
     mysql> reset slave all;
     
 
-You can use "show slave status\G" in either case to verify it has been reset. If the master ever comes back you have the option of re-configuring it as a slave, of course, and then reversing the process to promote it back to master and then re-initialize the slave. If you have a maintenance window it is probably safest to do a mysqldump and rebuild both master and slave.Copyright 2004-2016 Philip Lembo
+You can use "show slave status\G" in either case to verify it has been reset. If the master ever comes back you have the option of re-configuring it as a slave, of course, and then reversing the process to promote it back to master and then re-initialize the slave. If you have a maintenance window it is probably safest to do a mysqldump and rebuild both master and slave.
+
+Copyright 2004-2016 Philip Lembo

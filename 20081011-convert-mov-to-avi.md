@@ -28,4 +28,6 @@ The above can also be done using the [transcode](http://www.transcoding.org/cgi-
 
 Obviously the above uses the default settings, but seems to work well enough with the source files I have.
 
-Did I mention that both MEncoder and transcode are open source and completely free (as in beer)?Copyright 2004-2016 Philip Lembo
+Did I mention that both MEncoder and transcode are open source and completely free (as in beer)?
+
+Copyright 2004-2016 Philip Lembo

@@ -28,4 +28,6 @@ As Groklaw’s PJ puts it:
 
 I could go on here about how corporate, not national, politics has created and sustained Microsoft’s monopoly dominance since before the turn of this century, despite the staggering costs that continued reliance on the company’s products involve. But the same could have been said of AT&T’s monopoly position up into the 1980’s.
 
-We all know how that turned out.Copyright 2004-2016 Philip Lembo
+We all know how that turned out.
+
+Copyright 2004-2016 Philip Lembo

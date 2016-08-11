@@ -27,4 +27,6 @@ After maintaining 3 separate blogs for a few years, first over at [Blogger](http
 
 through my providers’ [phpMyAdmin](http://www.phpmyadmin.net) interface.
 
-As I said, there’s still lots of cleanup to do with regard to Categories. Hopefully I’ll find some super-efficient way to fix those as well.Copyright 2004-2016 Philip Lembo
+As I said, there’s still lots of cleanup to do with regard to Categories. Hopefully I’ll find some super-efficient way to fix those as well.
+
+Copyright 2004-2016 Philip Lembo

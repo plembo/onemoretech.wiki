@@ -43,4 +43,6 @@ And that, as they say, is the real story.
 
 Update:
 
-Two bits of news. (1) Dad installed LibreOffice and used it to open some .wps files, but apparently the formatting is all screwed up. Not surprising given how hard Microsoft has always worked at making files produced by even one of their own programs usable by later versions of the same program — I’m continuing to look at wps2odt as a possible solution ; (2) Oracle has in essence released OpenOffice back to the community — not sure _exactly_ what that means, but the early buzz is that those who left for LibreOffice are in no mood to go back to OpenOffice and if there’s going to be a convergence at some point down the line it may very well be OpenOffice merging into LibreOffice as the main project.Copyright 2004-2016 Philip Lembo
+Two bits of news. (1) Dad installed LibreOffice and used it to open some .wps files, but apparently the formatting is all screwed up. Not surprising given how hard Microsoft has always worked at making files produced by even one of their own programs usable by later versions of the same program — I’m continuing to look at wps2odt as a possible solution ; (2) Oracle has in essence released OpenOffice back to the community — not sure _exactly_ what that means, but the early buzz is that those who left for LibreOffice are in no mood to go back to OpenOffice and if there’s going to be a convergence at some point down the line it may very well be OpenOffice merging into LibreOffice as the main project.
+
+Copyright 2004-2016 Philip Lembo

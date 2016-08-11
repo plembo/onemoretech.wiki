@@ -18,4 +18,6 @@ post_type: post
 
 **proc/*** ** /proc/sys/*sysctl** ** /etc/sysctl.conf**
 **vmo** ** ioo** ** schedo**
-  Highly recommended.Copyright 2004-2016 Philip Lembo
+  Highly recommended.
+
+Copyright 2004-2016 Philip Lembo

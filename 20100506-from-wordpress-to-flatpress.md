@@ -111,4 +111,6 @@ Here’s my code:
 
 With all of my entries processed, I ran a final re-index and archived my local copy of the blog. After that it was just a matter of uploading it to my Internet server and unarchiving (after first renaming my original Wordpress blog folder).
 
-Once I had my new blog in place, it was time to do a little configuring. Apart from downloading and installing a new theme ([Leggero 3c+1](http://wiki.flatpress.org/_media/res:leggero3c_1.zip)), I followed [these suggestions](http://www.flatpress.org/forums/comments.php?DiscussionID=424&page=1#Item_4) to disable comments globally. It’s not that I don’t enjoy comments, on other people’s blogs. Moderating comments, even on a blog as little travelled as this one, is just one chore too many for this overworked sysadmin.Copyright 2004-2016 Philip Lembo
+Once I had my new blog in place, it was time to do a little configuring. Apart from downloading and installing a new theme ([Leggero 3c+1](http://wiki.flatpress.org/_media/res:leggero3c_1.zip)), I followed [these suggestions](http://www.flatpress.org/forums/comments.php?DiscussionID=424&page=1#Item_4) to disable comments globally. It’s not that I don’t enjoy comments, on other people’s blogs. Moderating comments, even on a blog as little travelled as this one, is just one chore too many for this overworked sysadmin.
+
+Copyright 2004-2016 Philip Lembo

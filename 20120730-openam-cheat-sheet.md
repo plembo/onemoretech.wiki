@@ -256,4 +256,6 @@ Check the resulting configuration in both the gui and at the command line (by do
 In comparing web agent configurations it is always a good idea to first sort the results from the show-agent command, since attributes and their values are normally ordered randomly. You can do that like this: 
     
     
-    sort testagent-cfg-01.txt >testagent-cfg-01.txt~Copyright 2004-2016 Philip Lembo
+    sort testagent-cfg-01.txt >testagent-cfg-01.txt~
+
+Copyright 2004-2016 Philip Lembo

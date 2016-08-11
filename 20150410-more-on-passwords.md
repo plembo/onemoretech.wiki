@@ -12,4 +12,6 @@ post_type: post
 
 # More on passwords
 
-A TED Talk by Prof. Laurie Faith Cranor of CMU, whose team did real research to reach some surprising conclusions (for example, that Humanities majors make stronger passwords than Business school students).  [ted id=2030]Copyright 2004-2016 Philip Lembo
+A TED Talk by Prof. Laurie Faith Cranor of CMU, whose team did real research to reach some surprising conclusions (for example, that Humanities majors make stronger passwords than Business school students).  [ted id=2030]
+
+Copyright 2004-2016 Philip Lembo

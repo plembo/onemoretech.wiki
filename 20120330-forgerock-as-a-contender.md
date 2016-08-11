@@ -20,4 +20,6 @@ Saw a couple of posts over on [Martin Sandren's](http://iamreflections.blogspot.
 
 > ... Forgerock offers a very competitive IAM platform that can be customized to fit your needs **without breaking the core application**. In the end it is much easier to build a nice front end for a stable, flexible and strong back end than doing the reverse exercise.
 
-(emphasis mine) That part about being able to customize "without breaking the core application" is a shot across the bow of all the closed source vendors who haunt the upper right corner of Gartner's quadrant. It may even be key. I guess time will tell.Copyright 2004-2016 Philip Lembo
+(emphasis mine) That part about being able to customize "without breaking the core application" is a shot across the bow of all the closed source vendors who haunt the upper right corner of Gartner's quadrant. It may even be key. I guess time will tell.
+
+Copyright 2004-2016 Philip Lembo

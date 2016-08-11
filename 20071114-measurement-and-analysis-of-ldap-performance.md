@@ -34,4 +34,6 @@ A telling statistic is that in an LDAP search over 40% of the time until entry r
 
 There are some other interesting observations. For example, the time to add an entry is roughly 4 times what it takes to search, while modify time, because it involves a search and “add”, usually will take as long as a search and add combined.
 
-Although the study used [OpenLDAP](http://www.openldap.org) for testing, the observations made about the behavior of the LDAP protocol can be applied to any LDAP directory server. Specifics linked to the use of a BerkeleyDB back end would also be substantially the same for commercial directories derived from Netscape, which also use BerkeleyDB.Copyright 2004-2016 Philip Lembo
+Although the study used [OpenLDAP](http://www.openldap.org) for testing, the observations made about the behavior of the LDAP protocol can be applied to any LDAP directory server. Specifics linked to the use of a BerkeleyDB back end would also be substantially the same for commercial directories derived from Netscape, which also use BerkeleyDB.
+
+Copyright 2004-2016 Philip Lembo

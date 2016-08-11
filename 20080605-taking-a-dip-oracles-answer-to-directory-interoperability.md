@@ -26,4 +26,6 @@ After that, we moved on to discussing how to deploy Oracle’s Windows password 
 
 Right now I’m waiting for my class AD domain controller to reboot after installing the agent. Since the system is remote from the training center I’m in, and the hardware is apparently somewhat dated, I’m told it’s going to take awhile.
 
-P.S.: Now we’re moved into covering Advanced (ASR) database-based and LDAP based replication. Release 3 has beefed up the latter to the point that it makes you wonder whay anyone would use ASR. Rumor of the day is that ASR will not be available in 11g. Ha!Copyright 2004-2016 Philip Lembo
+P.S.: Now we’re moved into covering Advanced (ASR) database-based and LDAP based replication. Release 3 has beefed up the latter to the point that it makes you wonder whay anyone would use ASR. Rumor of the day is that ASR will not be available in 11g. Ha!
+
+Copyright 2004-2016 Philip Lembo

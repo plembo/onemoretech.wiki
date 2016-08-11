@@ -57,4 +57,6 @@ This one comes courtesy of my friend Scott Z. It is a way to more surgically tri
     
      exec wwsso_audit_log.cleanup_audit_log(sysdate-60);
 
-` executes a stored procedure that truncates the log at 60 days before SYSDATE (today). The final two commands just confirm the change that has been wrought.Copyright 2004-2016 Philip Lembo
+` executes a stored procedure that truncates the log at 60 days before SYSDATE (today). The final two commands just confirm the change that has been wrought.
+
+Copyright 2004-2016 Philip Lembo

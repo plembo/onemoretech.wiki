@@ -12,4 +12,6 @@ post_type: post
 
 # Mastering OpenLDAP
 
-Best OpenLDAP Book EverCopyright 2004-2016 Philip Lembo
+Best OpenLDAP Book Ever
+
+Copyright 2004-2016 Philip Lembo

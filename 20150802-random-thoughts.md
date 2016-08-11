@@ -15,4 +15,6 @@ post_type: post
 When creating gpg keys the process can be accelerated somewhat by supplying some entropy the smart way: with the rngd tool.  Do this before running "gpg --gen-key": 
     
     
-    rngd -r /dev/urandomCopyright 2004-2016 Philip Lembo
+    rngd -r /dev/urandom
+
+Copyright 2004-2016 Philip Lembo

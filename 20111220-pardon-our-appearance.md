@@ -12,4 +12,6 @@ post_type: post
 
 # Pardon our appearance
 
-Been working through fixing up the appearance of many articles as I come across particularly egregious pages, especially with my older style code examples, written before I enabled GeSHi syntax highlighting here. There are still lots to go, and I apologize for any confusion or frustration people may encounter.Copyright 2004-2016 Philip Lembo
+Been working through fixing up the appearance of many articles as I come across particularly egregious pages, especially with my older style code examples, written before I enabled GeSHi syntax highlighting here. There are still lots to go, and I apologize for any confusion or frustration people may encounter.
+
+Copyright 2004-2016 Philip Lembo

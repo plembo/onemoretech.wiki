@@ -14,4 +14,6 @@ post_type: post
 
 Well, at least there won’t be any new Linux or Unix versions of the once-popular (now Microsoft) [FAST ESP](http://www.microsoft.com/enterprisesearch/en/us/fast.aspx) search server. From [the Horse’s Mouth](http://blogs.msdn.com/enterprisesearch/archive/2010/02/04/innovation-on-linux-and-unix.aspx):
 
-> With our 2010 products scheduled for release in a few months, weCopyright 2004-2016 Philip Lembo
+> With our 2010 products scheduled for release in a few months, we
+
+Copyright 2004-2016 Philip Lembo

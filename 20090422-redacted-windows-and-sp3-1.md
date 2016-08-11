@@ -30,4 +30,6 @@ And does the search facility for that KB have to be _that_ painfully slow?
 
 Will the 8th layer of the OSI model (corporate politics) always sideline better (as in technical quality), faster, cheaper and more open solutions for the commercially acceptable product _du jour_?
 
-In enterprise IT no one can hear you scream.Copyright 2004-2016 Philip Lembo
+In enterprise IT no one can hear you scream.
+
+Copyright 2004-2016 Philip Lembo

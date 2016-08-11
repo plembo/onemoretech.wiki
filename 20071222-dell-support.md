@@ -32,4 +32,6 @@ Man, I _really_ like Dell.
 
 Of course, given the fact that I used to to be a professional hardware tech, I probably made it easy for them. On the other hand, the rep seemed to know her stuff, so she probably could have walked me through the diagnosis if I’d been really hardware-clueless.
 
-As for the corrupted O/S. Well, that’s one advantage to being an RHCT.Copyright 2004-2016 Philip Lembo
+As for the corrupted O/S. Well, that’s one advantage to being an RHCT.
+
+Copyright 2004-2016 Philip Lembo

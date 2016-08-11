@@ -14,7 +14,9 @@ post_type: post
 
 A nice commentary on the new corporatist war against the consumer, in which Apple just scored a major hit for the corporate team, [If you care about your rights, don’t buy an iPhone](http://machinist.salon.com/blog/2007/09/28/unlock_iphone/index.html). The lead in is gripping:
 
-> Late last fall, the Library of Congress issued six exemptions to the Digital Millennium Copyright Act, the far-ranging anti-piracy law that governs virtually all modern technologies. Among the exemptions was this: It is perfectly legal to unlock your mobile phone in order to move it to a cellular network of your choice. 
+> Late last fall, the Library of Congress issued six exemptions to the Digital Millennium 
+
+Copyright Act, the far-ranging anti-piracy law that governs virtually all modern technologies. Among the exemptions was this: It is perfectly legal to unlock your mobile phone in order to move it to a cellular network of your choice. 
 
 The first response by the corporatists is truly “a shot heard round the world”, Apple’s “bricking” of modified and unmodified iPhones through a firmware update (the mods have been all the rage on the Internets because they allow users to break their Apple-required contract with AT&T and use another’s carrrier’s service). Again, the best commentary on this has to be from Salon’s [Machinist](http://machinist.salon.com):
 
@@ -24,4 +26,6 @@ Scoble, whose own son’s (unmodified) iPhone has been damaged, posted that [App
 
 How ironic that the company whose it’s break-out PR event was a commerical evoking the metaphor of Orwell’s 1984, with itself as the lone rebel against the computing Big Brother of the day, IBM, has now been revealed to have morphed into Big Brother itself.
 
-(One blog I read on this had a link to the famous Applie 1984 video, which, of course, was in Quicktime format and required the plugin to view — which true freedom-loving techies like myself who run open source operating systems and browsers can’t access)Copyright 2004-2016 Philip Lembo
+(One blog I read on this had a link to the famous Applie 1984 video, which, of course, was in Quicktime format and required the plugin to view — which true freedom-loving techies like myself who run open source operating systems and browsers can’t access)
+
+Copyright 2004-2016 Philip Lembo

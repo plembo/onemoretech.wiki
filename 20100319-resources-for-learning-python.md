@@ -32,4 +32,6 @@ After that, in no particular order:
 
 [Dive Into Python](http://diveintopython.org/download/diveintopython-pdf-5.4.zip)
 
-[Think Python](http://www.greenteapress.com/thinkpython/thinkpython.pdf)Copyright 2004-2016 Philip Lembo
+[Think Python](http://www.greenteapress.com/thinkpython/thinkpython.pdf)
+
+Copyright 2004-2016 Philip Lembo

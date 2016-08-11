@@ -26,4 +26,6 @@ Where the factor default gamma for my card was, naturally, “1.00”, I found t
 
 ![Gnome Startup Programs](/wp-content/images/startup_prg.png)
 
-That’s all it took.Copyright 2004-2016 Philip Lembo
+That’s all it took.
+
+Copyright 2004-2016 Philip Lembo

@@ -12,4 +12,6 @@ post_type: post
 
 # Algebra would save our lives
 
-This may be my favorite movie moment of all time.  [youtube http://www.youtube.com/watch?v=Mg2Q4MggV_Q&w=560&h=315] And here's my favorite TV moment of all time: [youtube http://www.youtube.com/watch?v=HCnGKF_Ro2A&w=420&h=315]Copyright 2004-2016 Philip Lembo
+This may be my favorite movie moment of all time.  [youtube http://www.youtube.com/watch?v=Mg2Q4MggV_Q&w=560&h=315] And here's my favorite TV moment of all time: [youtube http://www.youtube.com/watch?v=HCnGKF_Ro2A&w=420&h=315]
+
+Copyright 2004-2016 Philip Lembo

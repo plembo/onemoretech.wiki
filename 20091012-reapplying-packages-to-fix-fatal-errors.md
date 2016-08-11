@@ -30,4 +30,6 @@ The solution in my place was to remove and then reinstall the following Sunfreew
 libintl  
 gcc`
 
-Be prepared to drop back to native Solaris tools in the process, because conveniences like the GNU versions of gunzip, sftp and even /usr/local/bin/ls are not going to work until you’re done. I just su’d to root for the duration to avoid being more frustrated than necessary.Copyright 2004-2016 Philip Lembo
+Be prepared to drop back to native Solaris tools in the process, because conveniences like the GNU versions of gunzip, sftp and even /usr/local/bin/ls are not going to work until you’re done. I just su’d to root for the duration to avoid being more frustrated than necessary.
+
+Copyright 2004-2016 Philip Lembo

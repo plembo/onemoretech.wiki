@@ -26,4 +26,6 @@ Of course there’s one small security hole with this arrangement: anything the 
 
 There are ways to make these kinds of mounts automatic, to mount on boot or remount if the connection is interrupted using the automount daemon.
 
-For more on that see [How to mount remote Windows shares](http://wiki.centos.org/TipsAndTricks/WindowsShares).Copyright 2004-2016 Philip Lembo
+For more on that see [How to mount remote Windows shares](http://wiki.centos.org/TipsAndTricks/WindowsShares).
+
+Copyright 2004-2016 Philip Lembo

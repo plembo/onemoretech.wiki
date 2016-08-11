@@ -26,4 +26,6 @@ When the machine finally came back up, voila! After running some checks using gl
 
 Google Earth now ran splendidly, which it should, given the 6200TC ’s 400 MHz GeForce VPU gives and 512 Mb effective RAM (256 Mb on board, the rest from shared memory). Of course glxgears reported “only” 2300 fps, but I could live with that.
 
-The nice thing about loading the driver from yum is that the next time the kernel changes RPMForge should already have a new package with an updated kernel module ready to go. Now I need to go to bed so I can get up for work in 4 hours.Copyright 2004-2016 Philip Lembo
+The nice thing about loading the driver from yum is that the next time the kernel changes RPMForge should already have a new package with an updated kernel module ready to go. Now I need to go to bed so I can get up for work in 4 hours.
+
+Copyright 2004-2016 Philip Lembo

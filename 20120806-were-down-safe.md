@@ -12,4 +12,6 @@ post_type: post
 
 # We're down. Safe.
 
-Here's the view from JPL minutes after touchdown. ![](http://onemoretech.files.wordpress.com/2012/08/curiosity_down.png?w=300&h=224)Copyright 2004-2016 Philip Lembo
+Here's the view from JPL minutes after touchdown. ![](http://onemoretech.files.wordpress.com/2012/08/curiosity_down.png?w=300&h=224)
+
+Copyright 2004-2016 Philip Lembo

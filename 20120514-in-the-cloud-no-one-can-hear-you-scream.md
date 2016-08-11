@@ -16,4 +16,6 @@ The metaphor is so powerful it can bring grown men to tears. At least that's wha
 
 > For does not all this cloud talk sound vaguely familiar? Does it not all point to ideas surrounding, say, impossibly perfect sci-fi utopias, Popular Mechanics magazine covers, geek psychobabble, all the way up to the grand dystopian idea known as the Singularity, that twinkling, apocalyptic moment when our top futurists say artificial intelligence will finally surpass human brainpower, humanity will eat itself alive and the world becomes one giant iPad 1,000? Of course it does. 
 
-My own "In enterprise IT, no one can hear you scream" (found in [[Redacted], Windows and SP3](http://eldapo.lembobrothers.com/2009/04/22/redacted-windows-and-sp3-1/)) pales by comparison to Mark's rant. Wish I could write like that.Copyright 2004-2016 Philip Lembo
+My own "In enterprise IT, no one can hear you scream" (found in [[Redacted], Windows and SP3](http://eldapo.lembobrothers.com/2009/04/22/redacted-windows-and-sp3-1/)) pales by comparison to Mark's rant. Wish I could write like that.
+
+Copyright 2004-2016 Philip Lembo

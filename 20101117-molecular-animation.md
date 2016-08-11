@@ -22,4 +22,6 @@ More after the jump.
   
 
 
-As reported in the above video, these animations were originally created for undergraduate biology students at Harvard. But these amazing movies can be watched by anyone with an interest in biology or the life sciences. Secondary school students would also profit immensely from the stunning visualization of molecular activity they provide.Copyright 2004-2016 Philip Lembo
+As reported in the above video, these animations were originally created for undergraduate biology students at Harvard. But these amazing movies can be watched by anyone with an interest in biology or the life sciences. Secondary school students would also profit immensely from the stunning visualization of molecular activity they provide.
+
+Copyright 2004-2016 Philip Lembo

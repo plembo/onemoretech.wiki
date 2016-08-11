@@ -36,4 +36,6 @@ To verify this restriction is in force for fred, just issue the following:
 
 `NET USER fred`
 
-and you’ll get a nice dump of all the current setting on the account in question, along with the hours during which logon is allowed.Copyright 2004-2016 Philip Lembo
+and you’ll get a nice dump of all the current setting on the account in question, along with the hours during which logon is allowed.
+
+Copyright 2004-2016 Philip Lembo

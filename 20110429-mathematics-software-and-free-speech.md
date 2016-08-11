@@ -26,4 +26,6 @@ From the article:
 > 
 > If you are a computer professional, I hope you pay attention to another aspect of the article, on how the lawyers and judges understand software. This is critical to understanding their point of view. After reading case after case on the topic, I have concluded that the legal view of software relies on beliefs that are in contradiction with known principles of computing. Computer professionals explain their profession based on an understanding that is, on its face, the opposite of a few things the legal profession believes to be established and well understood facts. Moreover, the law is complex and subtle. Computer professionals don’t understand it any better oftentimes than patent lawyers understand software, and so they can make statements that make no legal sense. 
 
-This is a good read. Because of my retired status I’m not really allowed to render legal opinions any more (thankfully!), so I’ll leave people to assess what’s said there for themselves.Copyright 2004-2016 Philip Lembo
+This is a good read. Because of my retired status I’m not really allowed to render legal opinions any more (thankfully!), so I’ll leave people to assess what’s said there for themselves.
+
+Copyright 2004-2016 Philip Lembo

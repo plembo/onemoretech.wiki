@@ -116,4 +116,6 @@ and then pick your background from the menus available. The simplest way to chan
     beefy-miracle/default/normalish
     
 
-The location of the active background file can be found in /usr/share/backgrounds/beefy-miracle/beefy-miracle.xmlCopyright 2004-2016 Philip Lembo
+The location of the active background file can be found in /usr/share/backgrounds/beefy-miracle/beefy-miracle.xml
+
+Copyright 2004-2016 Philip Lembo

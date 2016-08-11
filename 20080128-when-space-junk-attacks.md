@@ -22,4 +22,6 @@ The [article](http://www.theregister.co.uk/2008/01/28/spy_satellite_to_slam_eart
 
 Oh, what the hay. Here it is (along with humorous caption):  
 ![Andromeda Strain Pic](/wp-content/images/andromida_strain_pic.jpg)  
-**Scenes like this…could soon become commonplace**Copyright 2004-2016 Philip Lembo
+**Scenes like this…could soon become commonplace**
+
+Copyright 2004-2016 Philip Lembo

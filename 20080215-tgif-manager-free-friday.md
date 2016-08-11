@@ -17,4 +17,6 @@ Developing into a quiet Friday. I’m waiting for one of my team up at corporate
 Anyway, for what it’s worth, here’s the gratuitous funny graphic of the day, courtesy of [ThinkGeek](http://www.thinkgeek.com):
 
   
-![Bow Before Me](/wp-content/images/bow-before-me.jpg)Copyright 2004-2016 Philip Lembo
+![Bow Before Me](/wp-content/images/bow-before-me.jpg)
+
+Copyright 2004-2016 Philip Lembo

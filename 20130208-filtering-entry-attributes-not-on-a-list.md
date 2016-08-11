@@ -42,4 +42,6 @@ All you need now is to read the LDAP entry, compare the attributes it has with t
     }
     
 
-That's really all there is to it. Attention to little details like normalizing the casing of the attribute names will keep you sane, as will learning how to use perl's "lc" method against a whole array. I was actually really pleased to discover List::Compare and learn how to use it for this small project. Its capabilities are something I'm sure to exploit again in the future.Copyright 2004-2016 Philip Lembo
+That's really all there is to it. Attention to little details like normalizing the casing of the attribute names will keep you sane, as will learning how to use perl's "lc" method against a whole array. I was actually really pleased to discover List::Compare and learn how to use it for this small project. Its capabilities are something I'm sure to exploit again in the future.
+
+Copyright 2004-2016 Philip Lembo

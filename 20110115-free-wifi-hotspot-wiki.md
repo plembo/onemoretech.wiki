@@ -14,4 +14,6 @@ post_type: post
 
 The [Free WiFi Hotspot Directory](http://www.freewifispotr.com) is a neat resource I saw in someone’s comments to a piece on wifi “sharing”. It boast of listings for 5,700 free wifi connections across the country. I checked out my home state of [North Carolina](http://www.freewifispotr.com/freewifi/North_Carolina) and was able to confirm that all the “usual suspects” were listed.
 
-If you do much traveling outside your local area this little directory could be a big help.Copyright 2004-2016 Philip Lembo
+If you do much traveling outside your local area this little directory could be a big help.
+
+Copyright 2004-2016 Philip Lembo

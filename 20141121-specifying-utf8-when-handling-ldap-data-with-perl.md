@@ -16,4 +16,6 @@ When importing or exporting masses of data in a directory environment that inclu
 
 > **:utf8** Declares that the stream accepts perl's internal encoding of characters. (Which really is UTF-8 on ASCII machines, but is UTF-EBCDIC on EBCDIC machines.) This allows any character perl can represent to be read from or written to the stream. The UTF-X encoding is chosen to render simple text parts (i.e. non-accented letters, digits and common punctuation) human readable in the encoded file. 
 
-There's an important caution in the doc, a bare ":utf8" declaration will not validate that the data is UTF-8 encoded. To do that you need to use the ":encoding(utf8)" function as described in the utf8 pragma doc. References: [PerlIO](http://perldoc.perl.org/PerlIO.html) [utf8](http://perldoc.perl.org/utf8.html) [perlunicode](http://perldoc.perl.org/perlunicode.html)Copyright 2004-2016 Philip Lembo
+There's an important caution in the doc, a bare ":utf8" declaration will not validate that the data is UTF-8 encoded. To do that you need to use the ":encoding(utf8)" function as described in the utf8 pragma doc. References: [PerlIO](http://perldoc.perl.org/PerlIO.html) [utf8](http://perldoc.perl.org/utf8.html) [perlunicode](http://perldoc.perl.org/perlunicode.html)
+
+Copyright 2004-2016 Philip Lembo

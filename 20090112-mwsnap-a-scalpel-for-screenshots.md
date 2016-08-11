@@ -24,4 +24,6 @@ MWSnap lets you select any rectangular area on your screen and copy it to the Cl
 
 I’ve found this little tool without peer when capturing images for documentation. My only regret is that its not available for Linux, although it might work under [Wine](http://www.winehq.org/)… Oh, look [at that](http://appdb.winehq.org/objectManager.php?sClass=version&iId=8859&iTestingId=14667)!
 
-![MWSnap](/wp-content/images/mwsnap.jpg)Copyright 2004-2016 Philip Lembo
+![MWSnap](/wp-content/images/mwsnap.jpg)
+
+Copyright 2004-2016 Philip Lembo

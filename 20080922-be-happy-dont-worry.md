@@ -18,4 +18,6 @@ From [El Reg](http://www.theregister.co.uk), _this_ hilarious headline:
 
 The lead paragraph really sums it up sucinctly,
 
-> Oracle comforted distraught investment bankers yesterday by delivering better-than-expected first quarter profits and pointing out it really doesnCopyright 2004-2016 Philip Lembo
+> Oracle comforted distraught investment bankers yesterday by delivering better-than-expected first quarter profits and pointing out it really doesn
+
+Copyright 2004-2016 Philip Lembo

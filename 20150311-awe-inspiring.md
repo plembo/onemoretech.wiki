@@ -14,4 +14,6 @@ post_type: post
 
 [Cassini](http://saturn.jpl.nasa.gov/) at Saturn, in two minutes. [vimeo 24410924 w=500 h=281] 
 
-[CASSINI MISSION](https://vimeo.com/24410924) from [Chris Abbas](https://vimeo.com/cabbas) on [Vimeo](https://vimeo.com).Copyright 2004-2016 Philip Lembo
+[CASSINI MISSION](https://vimeo.com/24410924) from [Chris Abbas](https://vimeo.com/cabbas) on [Vimeo](https://vimeo.com).
+
+Copyright 2004-2016 Philip Lembo

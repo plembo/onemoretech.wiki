@@ -20,4 +20,6 @@ The question now is, does this infect 32-bit as well as 64-bit? And why is my co
 
 Inquiring minds want to know…
 
-Postscript: After seeing the unresponsiveness of the project to this bug, I’ve moved my desktop up to x86_64 Ubuntu 8.10, and taken the latest updates without experiencing this problem. Looks like I’m off 8.04 permanently now. So much for “Long Term Support”.Copyright 2004-2016 Philip Lembo
+Postscript: After seeing the unresponsiveness of the project to this bug, I’ve moved my desktop up to x86_64 Ubuntu 8.10, and taken the latest updates without experiencing this problem. Looks like I’m off 8.04 permanently now. So much for “Long Term Support”.
+
+Copyright 2004-2016 Philip Lembo

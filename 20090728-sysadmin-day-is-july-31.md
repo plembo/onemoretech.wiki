@@ -22,4 +22,6 @@ So go out and buy yourself a beer on Friday, and say a silent toast to your coll
 
 Photo below from [the gallery](http://www.sysadminday.com/gallery.html):
 
-![Cyberain.server](/wp-content/images/Cyberain.server-225x300.jpg)Copyright 2004-2016 Philip Lembo
+![Cyberain.server](/wp-content/images/Cyberain.server-225x300.jpg)
+
+Copyright 2004-2016 Philip Lembo

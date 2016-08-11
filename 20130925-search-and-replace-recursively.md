@@ -19,4 +19,6 @@ My usual method of doing search and replace on a bunch of files is with the "per
     -e 's/dexample/texample/g' {} +
     
 
-Used it to change the host name urls embedded in a few dozen html files from their development to test environment identities. Yeah, the guy comes from the Windows side of the house.Copyright 2004-2016 Philip Lembo
+Used it to change the host name urls embedded in a few dozen html files from their development to test environment identities. Yeah, the guy comes from the Windows side of the house.
+
+Copyright 2004-2016 Philip Lembo

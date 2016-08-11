@@ -53,4 +53,6 @@ Of course the usual disclaimer accompanies these new rules:
 
 > This is not a broad evaluation of the successes or failures of the DMCA. The purpose of the proceeding is to determine whether current technologies that control access to copyrighted works are diminishing the ability of individuals to use works in lawful, noninfringing ways. The DMCA does not forbid the act of circumventing copy controls, and therefore this rulemaking proceeding is not about technologies that control copying.
 
-Would that we could get such a “broad evaluation” of the DCMA over a decade over its original enactment. But then even getting on the legislative calendar nowadays takes an act of God, or at least a wish from Wall Street.Copyright 2004-2016 Philip Lembo
+Would that we could get such a “broad evaluation” of the DCMA over a decade over its original enactment. But then even getting on the legislative calendar nowadays takes an act of God, or at least a wish from Wall Street.
+
+Copyright 2004-2016 Philip Lembo

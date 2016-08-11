@@ -18,4 +18,6 @@ I had actually been running Chromium 34 from the same repo for Fedora 19 but wan
 
 [The problem had to do with the browser's requesting and obtaining access to the system webcam and mic. Versions of Chromium and Firefox on both Linux and Windows prior to v35 worked just fine, later versions failed miserably. So much for the WebRTC revolution!]
 
-On a related note, here is an updated link to Woolyss's [Chromium for Windows Downloads](http://chromium.woolyss.com/download/) (that now include nightly 64-bit builds).Copyright 2004-2016 Philip Lembo
+On a related note, here is an updated link to Woolyss's [Chromium for Windows Downloads](http://chromium.woolyss.com/download/) (that now include nightly 64-bit builds).
+
+Copyright 2004-2016 Philip Lembo

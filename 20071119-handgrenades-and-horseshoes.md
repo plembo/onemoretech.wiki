@@ -44,4 +44,6 @@ A disturbing postscript to this from a quote related by one of the commentors on
 
 > February 25, 1991, during the first Gulf War, the USS Missouri and the Phalanx-equipped USS Jarrett were in the vicinity of an Iraqi Silkworm missile (often referred to as the ‘Seersucker’) that had been fired, either at Missouri or at the nearby British destroyer HMS Gloucester. After Missouri fired its SRBOC chaff, the Phalanx system on Jarrett, operating in the automatic target-acquisition mode, fixed upon Missouri’s chaff and fired a burst of rounds (not destroying the incoming missile). From this burst, four rounds hit Missouri which was two to three miles (5 km) from Jarrett at the time. There were no injuries. The Silkworm missile was then intercepted and destroyed by a Sea Dart missile launched from Gloucester. Incidentally, this is the first validated, successful engagement of a missile by a missile, during combat at sea.
 
-Oh yeah. Nothing like some more facts to reveal that things are even worse than any of us thought.Copyright 2004-2016 Philip Lembo
+Oh yeah. Nothing like some more facts to reveal that things are even worse than any of us thought.
+
+Copyright 2004-2016 Philip Lembo

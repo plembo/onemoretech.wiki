@@ -149,4 +149,6 @@ Dismounting the volume is as easy as doing a
 
 `
 
-More on how to create and use key files and set up auto mounting in another post.Copyright 2004-2016 Philip Lembo
+More on how to create and use key files and set up auto mounting in another post.
+
+Copyright 2004-2016 Philip Lembo

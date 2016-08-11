@@ -55,4 +55,6 @@ My next task will be to script the linking of OID orclguids to EBS user accounts
 
 Some resources I used to do this were [An Introduction to DBD::Oracle](http://www.pythian.com/blogs/wp-content/uploads/introduction-dbd-oracle.html#fetching-data) on the [Pythian](http://www.pythian.com) site. I also used my own [Oracle Instantclient and DBD::Oracle](http://onemoretech.blogspot.com/2007/03/oracle-instantclient.html) to properly make and install the module.
 
-Note: Important addition! The line “$ENV{’TNS_ADMIN’} = “/etc/oracle” sets the $TNS_ADMIN environment variable so the script can use an external tnsnames.ora file — which is handy if you’re working in a multiple database environment and want to be able to test your connect strings using sqlplus (or listener status with tnsping).Copyright 2004-2016 Philip Lembo
+Note: Important addition! The line “$ENV{’TNS_ADMIN’} = “/etc/oracle” sets the $TNS_ADMIN environment variable so the script can use an external tnsnames.ora file — which is handy if you’re working in a multiple database environment and want to be able to test your connect strings using sqlplus (or listener status with tnsping).
+
+Copyright 2004-2016 Philip Lembo

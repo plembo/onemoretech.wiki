@@ -38,4 +38,6 @@ In my case I put the following line just under “AddHandler cgi-script .cgi”,
 
 Note that there’s no equals sign between the variable name and the path being set. The module will supply that. All you need to do is separate the variable and its value with whitespace.
 
-After you’ve made this modification to httpd, restart Apache (`/etc/init.d/httpd restart`) and the runtime environment will now have the required path.Copyright 2004-2016 Philip Lembo
+After you’ve made this modification to httpd, restart Apache (`/etc/init.d/httpd restart`) and the runtime environment will now have the required path.
+
+Copyright 2004-2016 Philip Lembo

@@ -114,4 +114,6 @@ Here’s my most often-used list of tech links:
 
 #### SYSTEMS
 
-[Linux Documentation Project](http://www.tldp.org)Copyright 2004-2016 Philip Lembo
+[Linux Documentation Project](http://www.tldp.org)
+
+Copyright 2004-2016 Philip Lembo

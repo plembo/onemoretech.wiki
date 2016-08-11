@@ -30,4 +30,6 @@ In my case I stuck this directive right after the lines that defined what fonts 
 
 Once I was done, I killed the `vnc` server process and then invoked it again. From that point on any new window that got opened was randomly placed on the desktop without further intervention from me.
 
-I feel better now.Copyright 2004-2016 Philip Lembo
+I feel better now.
+
+Copyright 2004-2016 Philip Lembo

@@ -32,4 +32,6 @@ Before buttoning the laptop back up, I prepared an extra 2.5 inch SATA disk to t
 
 While I might be able to restore the image over the hard disk that will come in the new laptop, I’ve always avoided doing that on a Windows system. In this case my current plan is to simply restore as much as I can by a manual file copy from my test external hard disk to various locations on the new disk.
 
-Given the usual shipping times for this sort of thing, I expect that job will pretty much take all of next weekend to complete. All the more reason to try to relax and enjoy what’s left of this one.Copyright 2004-2016 Philip Lembo
+Given the usual shipping times for this sort of thing, I expect that job will pretty much take all of next weekend to complete. All the more reason to try to relax and enjoy what’s left of this one.
+
+Copyright 2004-2016 Philip Lembo

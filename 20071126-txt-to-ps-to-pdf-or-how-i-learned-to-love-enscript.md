@@ -31,4 +31,6 @@ Converting postscript to PDF is as easy as invoking the ps2pdf utility:
     
     ps2pdf file.ps file.pdf
 
-It’s that easy. Now aren’t you glad you didn’t pay Adobe a gob of money for a site license?Copyright 2004-2016 Philip Lembo
+It’s that easy. Now aren’t you glad you didn’t pay Adobe a gob of money for a site license?
+
+Copyright 2004-2016 Philip Lembo

@@ -22,4 +22,6 @@ After futzing (my Long Island heritage comes through here) around with qdvdautho
 
 Having failed to build a readable DVD with qdvdauthor, I decided to give dvdstyler another try. At first I attempted to build the latest source, but discovered that it assumed a bleeding edge Ubuntu/Debian environment rather than the more stable setup of a Red Hat enterprise distribution. Falling back on [a post](http://eldapo.lembobrothers.com/2007/11/22/dvdstyler-for-centos-5/) I made 2 years ago, I got the source for v1.5.1_2 and was able to successfully built that. I then de-installed (’rm’ is your friend) and built it as an rpm just as I had in 2007.
 
-Although dvdstyler requires you to do a lot of the heavy lifting, like transcoding and mplexing, yourself, on the kind of small productions I do that’s not such a big deal. In many ways it’s more efficient than waiting 10 or 15 minutes for qdvdauthor to fail and then have to go back and debug where the automated scripting engine got it wrong.Copyright 2004-2016 Philip Lembo
+Although dvdstyler requires you to do a lot of the heavy lifting, like transcoding and mplexing, yourself, on the kind of small productions I do that’s not such a big deal. In many ways it’s more efficient than waiting 10 or 15 minutes for qdvdauthor to fail and then have to go back and debug where the automated scripting engine got it wrong.
+
+Copyright 2004-2016 Philip Lembo

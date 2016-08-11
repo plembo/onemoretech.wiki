@@ -12,4 +12,6 @@ post_type: post
 
 # cn=monitor, noninvasive directory monitoring tool
 
-[This](http://cnmonitor.sourceforge.net/) has been out for a couple of years. But I just discovered it and am impressed so far. Just experimenting with it now sans the optional MySQL backend for maintaining history. Nice graphs. Can verify server is up without ICMP. Most of the data comes from querying “cn=monitor” on the target directory server. There’s [this howto](http://directory.fedoraproject.org/wiki/Howto:CN%3DMonitor_LDAP_Monitoring) over on the [389 Directory](http://directory.fedoraproject.org) project site providing some Red Hat/Fedora-centric installation help.Copyright 2004-2016 Philip Lembo
+[This](http://cnmonitor.sourceforge.net/) has been out for a couple of years. But I just discovered it and am impressed so far. Just experimenting with it now sans the optional MySQL backend for maintaining history. Nice graphs. Can verify server is up without ICMP. Most of the data comes from querying “cn=monitor” on the target directory server. There’s [this howto](http://directory.fedoraproject.org/wiki/Howto:CN%3DMonitor_LDAP_Monitoring) over on the [389 Directory](http://directory.fedoraproject.org) project site providing some Red Hat/Fedora-centric installation help.
+
+Copyright 2004-2016 Philip Lembo

@@ -18,4 +18,6 @@ About the best introductory book I’ve found is also one of the more recent, Ge
 
 For a directory administrator like myself, unfortunately, there is currently no advanced book to help with the practical day to day problems of synchronizing (which is really just a function of “transforming” and then “diffing” entries) directories, writing connectors to non-LDAP systems and best practices for data management. While all the books currently out there provide examples of code using the Netscape SDKs and PerLDAP, these tools are now pretty long in the tooth, and don’t have the price/performance punch of the current [Sun Java/JNDI](http://java.sun.com/products/jndi/tutorial/) and the pure Perl [Net::LDAP](http://ldap.perl.org) (a/k/a perl-ldap) offerings. To Gerry Carter’s credit Net::LDAP gets good coverage in his book (as it does in Robbie Allen’s older book, only marketing forces can explain why he went pure VBScript in his newer writings). For OpenLDAP administrators there still is no book with coverage of tuning the Berkeley DB backend, which as I’ve pointed out elsewhere on this blog is a critical task if that product is to be used in an enterprise environment. What is missing, and sorely needed, is an “LDAP Administrator’s Cookbook” and a companion “Advanced LDAP Directory Management” to cover best practices.
 
-I am, of course, open to any offers.Copyright 2004-2016 Philip Lembo
+I am, of course, open to any offers.
+
+Copyright 2004-2016 Philip Lembo

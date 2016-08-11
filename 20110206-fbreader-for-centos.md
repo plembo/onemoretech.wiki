@@ -12,4 +12,6 @@ post_type: post
 
 # FBReader for CentOS
 
-Was running [FBReader 0.8.8](http://www.fbreader.org/) from EPEL to read various e-books (particularly .mobi formatted) on CentOS 5, but that’s a really old version. After searching around a bit I found [CentOS 5 packages](http://www.melvilletheatre.com/articles/el5/index.html) for FBReader 0.10 from Frank Cox. This was a huge improvement, as the newer version can handle images. Of course what I really want is to finally get a successful compile of 0.12 source on CentOS 5, but that’s still a work in progress.Copyright 2004-2016 Philip Lembo
+Was running [FBReader 0.8.8](http://www.fbreader.org/) from EPEL to read various e-books (particularly .mobi formatted) on CentOS 5, but that’s a really old version. After searching around a bit I found [CentOS 5 packages](http://www.melvilletheatre.com/articles/el5/index.html) for FBReader 0.10 from Frank Cox. This was a huge improvement, as the newer version can handle images. Of course what I really want is to finally get a successful compile of 0.12 source on CentOS 5, but that’s still a work in progress.
+
+Copyright 2004-2016 Philip Lembo

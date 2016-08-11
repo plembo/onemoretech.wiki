@@ -38,4 +38,6 @@ To combine multiple video and audio files into one DVD-ready mpg file, use `mple
     
     mplex -f8 -o matrix_dvd.mpg matrix.m2v matrix.ac3
     mplex -f8 -o outtakes_dvd.mpg outtakes.m2v outtakes.ac3
-    mplex -f8 -o thx_dvd.mpg thx.m2v thx.ac3Copyright 2004-2016 Philip Lembo
+    mplex -f8 -o thx_dvd.mpg thx.m2v thx.ac3
+
+Copyright 2004-2016 Philip Lembo

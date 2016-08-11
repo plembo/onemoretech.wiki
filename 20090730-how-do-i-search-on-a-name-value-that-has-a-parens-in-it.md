@@ -22,4 +22,6 @@ why? Because the parens is what LDAP uses to determine where the filter begins a
 
 Just another reason never to let anyone store parens or other non-alphabet characters in name attributes.
 
-(oh well…)Copyright 2004-2016 Philip Lembo
+(oh well…)
+
+Copyright 2004-2016 Philip Lembo

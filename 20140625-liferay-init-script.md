@@ -40,4 +40,6 @@ A Liferay init script This is for the pre systemd init systems in Red Hat/CentOS
     exit 0
     
 
-On my test systems a liferay user and group own /data/app/liferay, which is also their $HOME. I am currently testing with OpenJDK 1.7.0_55, as this is the standard JDK in use at my company for most open source software. Note that I'm using the latest Liferay zip bundle that includes Tomcat 7.0.42, and that I've created a "tomcat" symlink to the versioned app server directory to avoid having to change things when the version changes (all I'll need to do is re-create the symlink).Copyright 2004-2016 Philip Lembo
+On my test systems a liferay user and group own /data/app/liferay, which is also their $HOME. I am currently testing with OpenJDK 1.7.0_55, as this is the standard JDK in use at my company for most open source software. Note that I'm using the latest Liferay zip bundle that includes Tomcat 7.0.42, and that I've created a "tomcat" symlink to the versioned app server directory to avoid having to change things when the version changes (all I'll need to do is re-create the symlink).
+
+Copyright 2004-2016 Philip Lembo

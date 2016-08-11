@@ -16,4 +16,6 @@ A 5.9 (estimated) magnitude earthquake [just rattled](http://www.newsobserver.co
 
 > For Brett Wujek’s children, the brief earthquake was a wish come true. “Ironically, just last night I was reading a book about earthquakes to my kids, and they asked if we could have one here,” Wujek, a Cary resident, said by email. “I told them it was possible but very unlikely. I think I lost some credibility when we all felt the house shaking for about 15 seconds today.”
 
-Those of us here in North Carolina have a whole lot more apocalyptic fun to look forward to with the [anticipated arrival](http://www.wunderground.com/tropical/tracking/at201109_5day.html) of hurricane Irene this weekend. Boy I picked a bad time to take a few vacation days off!Copyright 2004-2016 Philip Lembo
+Those of us here in North Carolina have a whole lot more apocalyptic fun to look forward to with the [anticipated arrival](http://www.wunderground.com/tropical/tracking/at201109_5day.html) of hurricane Irene this weekend. Boy I picked a bad time to take a few vacation days off!
+
+Copyright 2004-2016 Philip Lembo

@@ -17,4 +17,6 @@ O’Reilly’s [Perl 5 Pocket Reference](http://oreilly.com/catalog/978059600374
 
 Larry Wall said it best in his Forward to this terrific little book by Johan Vromans:
 
-> Really, I can only think of one thing wrong with this pocket reference: it came too late. It would have made things ever so much easier if I’d had it _before_ I started writing Perl…Copyright 2004-2016 Philip Lembo
+> Really, I can only think of one thing wrong with this pocket reference: it came too late. It would have made things ever so much easier if I’d had it _before_ I started writing Perl…
+
+Copyright 2004-2016 Philip Lembo

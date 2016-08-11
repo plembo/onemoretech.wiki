@@ -62,4 +62,6 @@ So “eldapo ALL=(ALL) ALL” basically means that system user eldapo can on **a
 
 Further down the line “LDADM LDSRV = DSROOT,DSINIT,SYSUTIL,KILL” means that anyone defined in the LDADM user alias (in this example all members of the system diradmin group plus the eldapo and eldapino system users) on the hosts listed in LDSRV can run the commands defined in DSROOT, DSINIT, SYSUTIL and KILL as root (by default root is always included in the “As User” spec). Note that if you employ consultants or others who you’re not comfortable giving unrestricted kill rights over all processes, you might want to remove the KILL alias from your user spec here.
 
-There are almost unlimited variations on the above. For example, you could include /bin/bash in a command alias (e.g. Cmnd_Alias ROOTSH=/usr/bin/bash), allowing anyone associated with it to shell to root (not that I recommend this).Copyright 2004-2016 Philip Lembo
+There are almost unlimited variations on the above. For example, you could include /bin/bash in a command alias (e.g. Cmnd_Alias ROOTSH=/usr/bin/bash), allowing anyone associated with it to shell to root (not that I recommend this).
+
+Copyright 2004-2016 Philip Lembo

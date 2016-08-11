@@ -18,4 +18,6 @@ post_type: post
     pwsafe --createdb
     
 
-Also note that the latest package for Fedora is a bit old. To get the latest download from the Password Safe project web site instead.Copyright 2004-2016 Philip Lembo
+Also note that the latest package for Fedora is a bit old. To get the latest download from the Password Safe project web site instead.
+
+Copyright 2004-2016 Philip Lembo

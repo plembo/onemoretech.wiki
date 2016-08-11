@@ -20,4 +20,6 @@ I’ve had mixed success with other LDAP proxy products, and spent a hellish fir
 
 This should prove to be instructive, and may even be useful for at least one project at work.
 
-I’ll provide details of my configurations as testing proceeds.Copyright 2004-2016 Philip Lembo
+I’ll provide details of my configurations as testing proceeds.
+
+Copyright 2004-2016 Philip Lembo

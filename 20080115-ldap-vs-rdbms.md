@@ -62,4 +62,6 @@ LDAP directories, in addition to being inefficient for applications that need to
 
 A good RDBMS is not going to have that kind of problem. But it does have others. First, the best of them are expensive to purchase. Even [MySQL](http://www.mysql.com), although free to download, should not be deployed for a business without some level of paid support. Second, putting aside Oracle’s Internet Directory and IBM’s eDirectory (both of which use an RDBMS backend) for the moment, a typical LDAP directory has few dependencies and can be installed very quickly with minimal effort. Maintaining an LDAP directory also usually takes less work, and skill, than maintaining an RDBMS. This is one of the reasons for the “Lightweight” in “Lightweight Directory Access Protocol” (LDAP).
 
-As many others have said many times before, the whole LDAP vs. RDBMS debate really comes down to understanding what each type of repository is best for. To do that you need to get past the slick vendor promotional materials and get advice from people who have had some experience in the trenches with both.Copyright 2004-2016 Philip Lembo
+As many others have said many times before, the whole LDAP vs. RDBMS debate really comes down to understanding what each type of repository is best for. To do that you need to get past the slick vendor promotional materials and get advice from people who have had some experience in the trenches with both.
+
+Copyright 2004-2016 Philip Lembo

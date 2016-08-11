@@ -22,4 +22,6 @@ So I’ve floated the suggestion that maybe it’s time to think about getting h
 
 Of course the real question isn’t whether my Dad is ready for Linux. I think I can make the case for that. No, the real question is, is Linux ready for Dad? Are the usual snarky geeks in forums like [linuxquestions.org](http://linuxquestions.org) ready to provide help to an octagenerian ex-cop whose main interface with computers through most of his professional career was a Burroughs “large system”. Suddenly I’m having to consider whether I want to trust a member of my family to the good will of the open source community.
 
-Food for thought.Copyright 2004-2016 Philip Lembo
+Food for thought.
+
+Copyright 2004-2016 Philip Lembo

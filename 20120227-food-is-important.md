@@ -12,4 +12,6 @@ post_type: post
 
 # Food is important
 
-No joke. It really is. If you get that check out my friend James Dowd's [Little Jimmy's Food Blog](http://littlejimmysfood.blogspot.com/). If not, check it out anyway and maybe you will. Get it, that is.Copyright 2004-2016 Philip Lembo
+No joke. It really is. If you get that check out my friend James Dowd's [Little Jimmy's Food Blog](http://littlejimmysfood.blogspot.com/). If not, check it out anyway and maybe you will. Get it, that is.
+
+Copyright 2004-2016 Philip Lembo

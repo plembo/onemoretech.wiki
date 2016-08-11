@@ -18,4 +18,6 @@ Freeing up X over telnet on RedHat/Fedora is actually pretty simple, if you know
 
 What you need to do is make a change in the system’s gdm configuation. The easiest way to do this is run gdmsetup and click on the “Remote” tab. Go to the drop-down menu for “Style” and pick something, anything, other than “Remote Login Disabled”. You can also do this from the command line by going to /etc/gdm/custom.conf and adding “Enable=true” under the “[xdmcp]” section of the file.
 
-Oh, yeah, also remmember to enable telnetd on the remote server (it’s not installed by default). Even if you’ve installed the legacy server packages you still need to go to /etc/xinetd.d/telnet and change “disable” to “no” and restart xinetd.Copyright 2004-2016 Philip Lembo
+Oh, yeah, also remmember to enable telnetd on the remote server (it’s not installed by default). Even if you’ve installed the legacy server packages you still need to go to /etc/xinetd.d/telnet and change “disable” to “no” and restart xinetd.
+
+Copyright 2004-2016 Philip Lembo

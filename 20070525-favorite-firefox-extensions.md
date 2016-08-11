@@ -20,4 +20,6 @@ LiveHTTPHeaders
 Wizz News Reader (RSS)  
 Total Validator
 
-Get these from the [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/browse/type:1) page.Copyright 2004-2016 Philip Lembo
+Get these from the [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/browse/type:1) page.
+
+Copyright 2004-2016 Philip Lembo

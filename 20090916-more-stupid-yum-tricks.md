@@ -101,4 +101,6 @@ Other repos are given lower priority. For example, Dag’s rpmforge.repo is set 
 
 Because updates are key to avoiding bugs that allow security exploits or make the system unreliable, it’s important to use a management package system like yum. As stated above, Red Hat now recommends use of yum as its preferred package manager.
 
-![Yellow Dog Updater \(Modified\)](/wp-content/images/yum.png)Copyright 2004-2016 Philip Lembo
+![Yellow Dog Updater \(Modified\)](/wp-content/images/yum.png)
+
+Copyright 2004-2016 Philip Lembo

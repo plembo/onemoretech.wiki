@@ -237,4 +237,6 @@ Just a simple script to list locked accounts on an Oracle Internet Directory (OI
      unlink("$cmdfile") or warn $!;
     
     }
-    __END__;Copyright 2004-2016 Philip Lembo
+    __END__;
+
+Copyright 2004-2016 Philip Lembo

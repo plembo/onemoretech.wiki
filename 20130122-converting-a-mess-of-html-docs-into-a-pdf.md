@@ -61,4 +61,6 @@ I've got a mess of html page dumps from an [Openfire](www.igniterealtime.org/pro
     index.jsp.html server-properties.jsp.html ...
     
 
-8\. Ran the script in the directory where all the .html files were located. 9\. Opened the resulting file in my favorite pdf reader. To be honest the output I got was serviceable but contained some pages where text was cut off along the right hand margin (one of the reasons I chose the "--landscape" option was to try and avoid that), so this is still a very experimental procedure.Copyright 2004-2016 Philip Lembo
+8\. Ran the script in the directory where all the .html files were located. 9\. Opened the resulting file in my favorite pdf reader. To be honest the output I got was serviceable but contained some pages where text was cut off along the right hand margin (one of the reasons I chose the "--landscape" option was to try and avoid that), so this is still a very experimental procedure.
+
+Copyright 2004-2016 Philip Lembo

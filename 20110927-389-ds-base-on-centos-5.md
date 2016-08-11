@@ -153,4 +153,6 @@ And here are the results from running `/usr/sbin/setup-ds.pl` for the first time
     Exiting . . .
     Log file is '/tmp/setup3DcAOs.log'
     
-    You have new mail in /var/spool/mail/rootCopyright 2004-2016 Philip Lembo
+    You have new mail in /var/spool/mail/root
+
+Copyright 2004-2016 Philip Lembo

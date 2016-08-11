@@ -34,4 +34,6 @@ Ludo did an eye-opening article awhile back, [Cache strategy for OpenDJ LDAP dir
     -j /path/to/your/pwd/file 
     --backend-name userRoot 
     --set db-cache-percent:50 
-    -X -nCopyright 2004-2016 Philip Lembo
+    -X -n
+
+Copyright 2004-2016 Philip Lembo

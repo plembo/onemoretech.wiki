@@ -48,4 +48,6 @@ Here’s typical output:
 
 `ipcrm -m 50`
 
-Running `ipcrm` with the -M switch allows you to use the hex KEY instead of the ID.Copyright 2004-2016 Philip Lembo
+Running `ipcrm` with the -M switch allows you to use the hex KEY instead of the ID.
+
+Copyright 2004-2016 Philip Lembo

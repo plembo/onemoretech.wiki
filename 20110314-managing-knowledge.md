@@ -20,4 +20,6 @@ If systems administrators are knowledge workers, that means that their managers 
 
 So where’s the knowledge management? Or rather, where’s the knowledge that they’re managing?
 
-P.S. Did I mention what an awesome win searchable mail list archives could be?Copyright 2004-2016 Philip Lembo
+P.S. Did I mention what an awesome win searchable mail list archives could be?
+
+Copyright 2004-2016 Philip Lembo

@@ -26,4 +26,6 @@ Oh yeah. Pretty GUI interfaces with lots of neat buttons and fields (as well as 
 
 Also nice of the programmers to leave the “secure” WEP key in the clear, visible to all. Not a very good design considering you’re configuring security with it. Even Microsoft’s wizard defaults to obscurity, making you check off before revealing the actual text.
 
-Right.Copyright 2004-2016 Philip Lembo
+Right.
+
+Copyright 2004-2016 Philip Lembo

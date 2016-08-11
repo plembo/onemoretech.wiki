@@ -26,4 +26,6 @@ My only consolation is that the years of posts covering some of the more difficu
 
 Oh, and THANK GOD FOR [DAG WIEERS](http://dag.wieers.com/blog/) AND [RPMFORGE](https://rpmrepo.org/RPMforge)!
 
-Without their hard work I’d still be compiling all the stuff I need that that upstream doesn’t ship!Copyright 2004-2016 Philip Lembo
+Without their hard work I’d still be compiling all the stuff I need that that upstream doesn’t ship!
+
+Copyright 2004-2016 Philip Lembo

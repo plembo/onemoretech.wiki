@@ -49,4 +49,6 @@ Now push your local repo up to the remote repo:
     git push -u origin master
     
 
-Personally I'm not a big fan of generic special accounts, but using one in this instance definitely avoids the file ownership and access issues that can arise when multiple users are involved with a repo. 2If you're on Linux setting this up is easy. Just run "ssh-keygen" and accept the defaults. Then cd into .ssh and copy "id_rsa.pub" to "authorized_keys". Make sure the .ssh directory is chmod 700 (rwx user only). If on Windows, you may want to try [this suggested setup](http://onemoretech.wordpress.com/2010/11/23/putty-and-passwordless-ssh-logins/).Copyright 2004-2016 Philip Lembo
+Personally I'm not a big fan of generic special accounts, but using one in this instance definitely avoids the file ownership and access issues that can arise when multiple users are involved with a repo. 2If you're on Linux setting this up is easy. Just run "ssh-keygen" and accept the defaults. Then cd into .ssh and copy "id_rsa.pub" to "authorized_keys". Make sure the .ssh directory is chmod 700 (rwx user only). If on Windows, you may want to try [this suggested setup](http://onemoretech.wordpress.com/2010/11/23/putty-and-passwordless-ssh-logins/).
+
+Copyright 2004-2016 Philip Lembo

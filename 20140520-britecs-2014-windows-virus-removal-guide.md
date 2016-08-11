@@ -12,4 +12,6 @@ post_type: post
 
 # Britec's 2014 Windows Virus Removal Guide
 
-Updated video from Brian [here](http://briteccomputers.co.uk/posts/virus-removal-guide-2014/).Copyright 2004-2016 Philip Lembo
+Updated video from Brian [here](http://briteccomputers.co.uk/posts/virus-removal-guide-2014/).
+
+Copyright 2004-2016 Philip Lembo

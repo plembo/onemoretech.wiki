@@ -14,4 +14,6 @@ post_type: post
 
 My friend and colleague, Carl, sent this to me today. Says it’s now his favorite quote. I’m thinking I’m going to have to find a way to put a link on my sidebar to the Daily Dilbert.
 
-![A big kettle of crazy](/wp-content/images/68620.strip.gif)Copyright 2004-2016 Philip Lembo
+![A big kettle of crazy](/wp-content/images/68620.strip.gif)
+
+Copyright 2004-2016 Philip Lembo

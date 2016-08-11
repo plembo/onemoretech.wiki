@@ -12,4 +12,6 @@ post_type: post
 
 # melting metal
 
-What is it about the US DoD and faulty electrical work anyway? [NSA data centre launch delayed as power surges 'melt metal, zap racks': 'Flash of lightning inside a 2-foot box' causes year-long delays](http://www.theregister.co.uk/2013/10/08/nsa_data_centre_electrical_meltdown/)Copyright 2004-2016 Philip Lembo
+What is it about the US DoD and faulty electrical work anyway? [NSA data centre launch delayed as power surges 'melt metal, zap racks': 'Flash of lightning inside a 2-foot box' causes year-long delays](http://www.theregister.co.uk/2013/10/08/nsa_data_centre_electrical_meltdown/)
+
+Copyright 2004-2016 Philip Lembo

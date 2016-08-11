@@ -40,4 +40,6 @@ Quoting almost entirely from the above-cited thread:
 
 7\. Reboot and let the system load that modified first initrd.
 
-If all goes well the system should boot sans the “unable to access resume device” error. If not, you should be able to boot using your original initrd by choosing the second boot entry displayed by grub.Copyright 2004-2016 Philip Lembo
+If all goes well the system should boot sans the “unable to access resume device” error. If not, you should be able to boot using your original initrd by choosing the second boot entry displayed by grub.
+
+Copyright 2004-2016 Philip Lembo

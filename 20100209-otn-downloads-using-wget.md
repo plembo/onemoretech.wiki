@@ -28,4 +28,6 @@ For example:
 
 `wget --load-cookies=/tmp/cookies.txt  
 http://download.oracle.com/otn/linux/ias/  
-101401 /as_linux_x86_mrca_101401_disk1.cpio`Copyright 2004-2016 Philip Lembo
+101401 /as_linux_x86_mrca_101401_disk1.cpio`
+
+Copyright 2004-2016 Philip Lembo

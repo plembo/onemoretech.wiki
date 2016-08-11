@@ -22,4 +22,6 @@ Anyway, widescreens just don’t work for me, and since all the major laptop man
 
 That’s around $600 - $800 of revenue Dell, HP, Toshiba, et. al. won’t be getting from ‘ol [eldapo](http://eldapo.blogspot.com) this year. Sorry guys. You’re busted.
 
-P.S. For those of you out there who run Linux, one of the quick fixes for issues with getting widescreens to work on our favorite O/S is to configure X-Windows to do 1280×800 resolution, which for some of us is something of a step down from the 1280×1024 we usually run at. Nothing like “widescreen performance”!Copyright 2004-2016 Philip Lembo
+P.S. For those of you out there who run Linux, one of the quick fixes for issues with getting widescreens to work on our favorite O/S is to configure X-Windows to do 1280×800 resolution, which for some of us is something of a step down from the 1280×1024 we usually run at. Nothing like “widescreen performance”!
+
+Copyright 2004-2016 Philip Lembo

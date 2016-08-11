@@ -19,4 +19,6 @@ If you see an error message like "no valid DS" or "no valid RSIG" in you system 
     dnssec-validation no;
     
 
-Then restart named (on Fedora 17+, "systemctl restart named.service"). Depending upon how named was compiled for your particular machine, DNSSEC may be the default, so if these lines don't appear anywhere in the file you should insert them. If DNSSEC is explicitly turned on with a "yes" alongside these directives, it is best to explicitly change them to "no".Copyright 2004-2016 Philip Lembo
+Then restart named (on Fedora 17+, "systemctl restart named.service"). Depending upon how named was compiled for your particular machine, DNSSEC may be the default, so if these lines don't appear anywhere in the file you should insert them. If DNSSEC is explicitly turned on with a "yes" alongside these directives, it is best to explicitly change them to "no".
+
+Copyright 2004-2016 Philip Lembo

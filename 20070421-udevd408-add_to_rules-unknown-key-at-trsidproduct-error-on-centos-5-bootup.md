@@ -20,4 +20,6 @@ Finally found the cause. It was kino. Specifically /etc/udev/rules.d/kino.rules,
 
 Deleting the file cleared the error.
 
-I used kino to do video editing on my main workstation, which has the necessary firewire (IEEE 1394) port. Although the laptop isn’t equipped to firewire, I like to have kino there so I can do some off line editing.Copyright 2004-2016 Philip Lembo
+I used kino to do video editing on my main workstation, which has the necessary firewire (IEEE 1394) port. Although the laptop isn’t equipped to firewire, I like to have kino there so I can do some off line editing.
+
+Copyright 2004-2016 Philip Lembo

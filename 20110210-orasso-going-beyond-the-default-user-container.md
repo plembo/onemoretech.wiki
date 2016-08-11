@@ -57,4 +57,6 @@ As near as I can tell the only acl necessary to make SSO work is the one that al
 SQL > @ssoreoid  
 `**
 
-(b) Restart OSSO. I just did an **`opmnctl stopall`** and then **`opmnctl startall`** as the system user (with the SSO environment already sourced).Copyright 2004-2016 Philip Lembo
+(b) Restart OSSO. I just did an **`opmnctl stopall`** and then **`opmnctl startall`** as the system user (with the SSO environment already sourced).
+
+Copyright 2004-2016 Philip Lembo

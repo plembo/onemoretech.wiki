@@ -133,4 +133,6 @@ To verify all is well, use the dbtest utility:
     -b dc=example,dc=com
     
 
-Note per attribute index entry limits are not set in this example. The assumption is that the default limit will be set absurdly high because the current version of OpenDJ will behave badly if you try setting to unlimited ("0"). Believe me, you don't want to go there.Copyright 2004-2016 Philip Lembo
+Note per attribute index entry limits are not set in this example. The assumption is that the default limit will be set absurdly high because the current version of OpenDJ will behave badly if you try setting to unlimited ("0"). Believe me, you don't want to go there.
+
+Copyright 2004-2016 Philip Lembo

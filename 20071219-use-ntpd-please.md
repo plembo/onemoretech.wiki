@@ -38,4 +38,6 @@ Finally, start the daemon and set things up so it’s automatically restarted wh
 
 That’s all there is to it.
 
-If your local Unix sysadmin who’s spent a few too many years managing Solaris or AIX systems gives you a hard time about this tell ‘em Eldapo said this is the way things work in ID Management, and if they have a problem with it — to go talk to the auditors.Copyright 2004-2016 Philip Lembo
+If your local Unix sysadmin who’s spent a few too many years managing Solaris or AIX systems gives you a hard time about this tell ‘em Eldapo said this is the way things work in ID Management, and if they have a problem with it — to go talk to the auditors.
+
+Copyright 2004-2016 Philip Lembo

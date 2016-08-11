@@ -59,4 +59,6 @@ Here’s another of my (infamously) simplistic Perl scripts that I used to get t
     #
     __END__;
 
-`Copyright 2004-2016 Philip Lembo
+`
+
+Copyright 2004-2016 Philip Lembo

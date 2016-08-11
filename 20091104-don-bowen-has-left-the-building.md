@@ -16,4 +16,6 @@ post_type: post
 
 Although I never had the privilege to meet Don, like many others I benefited from his work in identity management systems when he was at Sun, and most recently, UnboundID. By all accounts Don was a great guy, devoted husband and father, and someone whose faith inspired others.
 
-_Requiescat in pace_ Don, you’ve earned it.Copyright 2004-2016 Philip Lembo
+_Requiescat in pace_ Don, you’ve earned it.
+
+Copyright 2004-2016 Philip Lembo

@@ -12,4 +12,6 @@ post_type: post
 
 # tech politics: Is Open Document Format "Inevitable"?
 
-> In 1999, a scientist wanted to look at some data from soil samples collected on Mars in 1975 by the Viking lander. He wanted to test a theory about detecting the existence of Martian bacteria and microbesCopyright 2004-2016 Philip Lembo
+> In 1999, a scientist wanted to look at some data from soil samples collected on Mars in 1975 by the Viking lander. He wanted to test a theory about detecting the existence of Martian bacteria and microbes
+
+Copyright 2004-2016 Philip Lembo

@@ -22,4 +22,6 @@ One thing I really wanted to know was the load-balanced url for OID itself. Whil
 
 The load-balanced OID url would be found as the value for OIDhost in $OH/config/ias.properties.
 
-The load-balanced SSO url would be found as the value for login_url_host in $OH/sso/conf/ssoem.properties (the load balanced url for SSO can also be found in OID at “cn=Operational URLs, cn=DAS, cn=Products, cn=OracleContext” as the value for orcldasurlbase).Copyright 2004-2016 Philip Lembo
+The load-balanced SSO url would be found as the value for login_url_host in $OH/sso/conf/ssoem.properties (the load balanced url for SSO can also be found in OID at “cn=Operational URLs, cn=DAS, cn=Products, cn=OracleContext” as the value for orcldasurlbase).
+
+Copyright 2004-2016 Philip Lembo

@@ -22,4 +22,6 @@ All leaves are cancelled. Panic level has been raised.
 
 To be honest I don’t really buy the whole move to another company thing. In fact I’ve suspected for a long time that there’s a lot more to Carl that any of us suspect.
 
-![carls_secret_identity.jpg](http://eldapo.lembobrothers.com/wp-content/images/.thumbs/carls_secret_identity.jpg)Copyright 2004-2016 Philip Lembo
+![carls_secret_identity.jpg](http://eldapo.lembobrothers.com/wp-content/images/.thumbs/carls_secret_identity.jpg)
+
+Copyright 2004-2016 Philip Lembo

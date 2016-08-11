@@ -30,4 +30,6 @@ In my case the second solution proposed in the aforementioned thread worked just
 
 3\. Starting the server (`/etc/init.d/vmware start`).
 
-At that point you should be able to connect remotely using http (e.g. http://myserver.example.com:8222/ui).Copyright 2004-2016 Philip Lembo
+At that point you should be able to connect remotely using http (e.g. http://myserver.example.com:8222/ui).
+
+Copyright 2004-2016 Philip Lembo

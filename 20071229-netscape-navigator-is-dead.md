@@ -24,4 +24,6 @@ Rest in peace Netscape Navigator. We all pray you don’t get bought by CA.
 
 _P.S.: Some were positively unmoved when AOL bought Netscape in ‘99, having given up any hope that the company could ever rise from the depths to which it had sunk. Then we laughed when, in a characteristic flourish of hubris, Time-Warner “merged” with AOL in 2001. The execs, board and shareholders of Time-Warner laughed too, believing they’d just struck the deal of the century.
 
-They aren’t laughing any more._Copyright 2004-2016 Philip Lembo
+They aren’t laughing any more._
+
+Copyright 2004-2016 Philip Lembo

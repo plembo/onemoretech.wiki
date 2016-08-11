@@ -55,4 +55,6 @@ Calif. IT honchos were marooned in their hotel rooms’ during riots
 
 which is a verbatim a reprint of a story in [The Bangalore Blog](http://bangalorebuzz.blogspot.com) entitled [Silicon Volcano](http://bangalorebuzz.blogspot.com/2006/04/silicon-volcano.html). here’s a snippet:
 
-> Rarely do seven days pass, without a head honcho of an international technology company or two, passing through BangaloreCopyright 2004-2016 Philip Lembo
+> Rarely do seven days pass, without a head honcho of an international technology company or two, passing through Bangalore
+
+Copyright 2004-2016 Philip Lembo

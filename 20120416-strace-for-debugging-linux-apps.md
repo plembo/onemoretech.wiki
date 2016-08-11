@@ -32,4 +32,6 @@ To check a running process, use the "-p" option with the process number:
     
     strace -o strace.out -fp 48511
 
-When using this last mode you'll need to CNTRL-c to exit tracing.Copyright 2004-2016 Philip Lembo
+When using this last mode you'll need to CNTRL-c to exit tracing.
+
+Copyright 2004-2016 Philip Lembo

@@ -102,4 +102,6 @@ Getting the version and patchset level of an EBS instance, i.e. which patchsets 
     13 rows selected.
     
 
-`Copyright 2004-2016 Philip Lembo
+`
+
+Copyright 2004-2016 Philip Lembo

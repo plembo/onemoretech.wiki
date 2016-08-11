@@ -38,4 +38,6 @@ Yesterday, [Jonathan Schwartz](http://en.wikipedia.org/wiki/Jonathan_I._Schwartz
 > 
 > Do I actually want to get fired? No. But I want to work for a company I can respect. And there is a lot of rot right at the heart of this one. It’s not evil, its not malice, it’s unchallenged people living up to low expectations.
 > 
-> Posted by A Sun Employee on August 24, 2007 at 01:55 AM PDT #Copyright 2004-2016 Philip Lembo
+> Posted by A Sun Employee on August 24, 2007 at 01:55 AM PDT #
+
+Copyright 2004-2016 Philip Lembo

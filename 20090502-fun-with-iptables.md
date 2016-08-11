@@ -66,4 +66,6 @@ Then run the command to delete by chain (either PREROUTING, POSTROUTING or OUTPU
 
 `iptables -D -t nat PREROUTING 2`
 
-Keep in mind that if you were to start by deleting rule #1, the rule just below it becomes rule #1. A good practice is to relist things after each delete to avoid confusion (and deleting something you want to keep!).Copyright 2004-2016 Philip Lembo
+Keep in mind that if you were to start by deleting rule #1, the rule just below it becomes rule #1. A good practice is to relist things after each delete to avoid confusion (and deleting something you want to keep!).
+
+Copyright 2004-2016 Philip Lembo

@@ -50,4 +50,6 @@ In response to [a diary](http://www.dailykos.com/storyonly/2009/3/2/12830/42423/
 > 
 > By the way, I think I’ll make it through this year with two fill ups for car. Can’t beat that. :-(0) 
 
-[Extended comment ](http://www.dailykos.com/comments/2009/3/2/12830/42423/803#c803) from someone with the handle [Dburn](http://www.dailykos.com/user/uid:23833).Copyright 2004-2016 Philip Lembo
+[Extended comment ](http://www.dailykos.com/comments/2009/3/2/12830/42423/803#c803) from someone with the handle [Dburn](http://www.dailykos.com/user/uid:23833).
+
+Copyright 2004-2016 Philip Lembo

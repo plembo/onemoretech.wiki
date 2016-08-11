@@ -22,4 +22,6 @@ message under “Services”. Guess that meant I shouldn’t have been surprised
 
 But back to business. If you’re a sysadmin you really need to watch this. Just make sure the kids (and probably the wife) are out of the room. The language is, well, reality-based. For that reason its also probably not a good idea to watch it at full volume while at work. Enjoy and have a good night.
 
-**[The Website is Down](http://thewebsiteisdown.com/)</bCopyright 2004-2016 Philip Lembo
+**[The Website is Down](http://thewebsiteisdown.com/)</b
+
+Copyright 2004-2016 Philip Lembo

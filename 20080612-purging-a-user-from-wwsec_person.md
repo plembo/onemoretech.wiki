@@ -28,4 +28,6 @@ and then a
 
 `commit;`
 
-The user should now be able to log in.Copyright 2004-2016 Philip Lembo
+The user should now be able to log in.
+
+Copyright 2004-2016 Philip Lembo

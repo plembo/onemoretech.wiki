@@ -22,4 +22,6 @@ One theme I’m talking about is [Blog.txt](http://www.plaintxt.org/themes/blogt
 
 Although I’ve made some adjustments by modifying sidebar.php and changing some of the defaults for overall page width and base font (in Blog.txt I’ve widened the page to improve the display of the large chunks of source code shared on my technical blogs, and changed the base font to a mid-sized sans-serif), I’m basically very pleased with these themes — sharing the author’s affinity to things minimalist. For my personal blog I like the newspaper-like look of the veryplaintxt theme, and have left the base font as Times Roman in spite of my long-standing loathing of that typeface. It seems to work in this case.
 
-What I’d really like to do is try the open source multi-site version of WordPress (called [Lyceum](http://lyceum.ibiblio.org/about/)), to see how it performs as on overarching CMS for a collection of sites. Right now [Bluehost](http://bluehost.com) doesn’t offer it as a Fantastico-installable application, and I’m not yet ready to roll my own. Just yet.Copyright 2004-2016 Philip Lembo
+What I’d really like to do is try the open source multi-site version of WordPress (called [Lyceum](http://lyceum.ibiblio.org/about/)), to see how it performs as on overarching CMS for a collection of sites. Right now [Bluehost](http://bluehost.com) doesn’t offer it as a Fantastico-installable application, and I’m not yet ready to roll my own. Just yet.
+
+Copyright 2004-2016 Philip Lembo

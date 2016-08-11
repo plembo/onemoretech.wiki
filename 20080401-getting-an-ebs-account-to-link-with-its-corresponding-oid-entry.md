@@ -79,4 +79,6 @@ Finally, Auto Linking will also change the value in the corresponding EBS accoun
 `ldapsearch -h [OID Host] -D "cn=orcladmin" -w [OID passwd] -b  
 [realm, like "dc=example,dc=com"] -s sub "cn=[User OID Name]" orclguid`
 
-You would need this if you wanted to go completely manual and bypass Auto Linking (not recommended, but possible).Copyright 2004-2016 Philip Lembo
+You would need this if you wanted to go completely manual and bypass Auto Linking (not recommended, but possible).
+
+Copyright 2004-2016 Philip Lembo

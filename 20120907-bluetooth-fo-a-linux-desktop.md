@@ -62,4 +62,6 @@ But the snapshot link still worked. I got this file: linux-firmware-4bbe08c.tar.
     Bus 001 Device 008: ID 0cf3:3005 Atheros Communications, Inc. AR3011 Bluetooth
     
 
-Wait, you say! How is it you got away with not having to compile anything? [kABI tracking kmods](http://eldapo.lembobrothers.com/2011/07/23/kabi-tracking-kmods-to-the-rescue/), that's how! That elrepo package I installed earlier created all the hooks needed by the kernel to use the raw firmware file. Now all of a sudden my Gnome desktop lights up with the Bluetooth icon on the taskbar and wants to know if it should make my computer discoverable as a Bluetooth device. Hell yeah. That's part 1. Part 2 will be all about how you actually use Bluetooth to do useful stuff.Copyright 2004-2016 Philip Lembo
+Wait, you say! How is it you got away with not having to compile anything? [kABI tracking kmods](http://eldapo.lembobrothers.com/2011/07/23/kabi-tracking-kmods-to-the-rescue/), that's how! That elrepo package I installed earlier created all the hooks needed by the kernel to use the raw firmware file. Now all of a sudden my Gnome desktop lights up with the Bluetooth icon on the taskbar and wants to know if it should make my computer discoverable as a Bluetooth device. Hell yeah. That's part 1. Part 2 will be all about how you actually use Bluetooth to do useful stuff.
+
+Copyright 2004-2016 Philip Lembo

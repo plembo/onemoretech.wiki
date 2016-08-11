@@ -89,6 +89,8 @@ and then followed the prompts to complete the task. Here’s the console output:
 
 > STARTED EMCA at Nov 8, 2007 10:31:52 PM  
 EM Configuration Assistant, Version 10.2.0.1.0 Production  
+
+
 Copyright (c) 2003, 2005, Oracle. All rights reserved.
 > 
 > Enter the following information:  
@@ -131,4 +133,6 @@ INFO: >>>>>>>>>>> The Database Control URL is http://myhost.mydomain.com:1158/em
 Enterprise Manager configuration completed successfully  
 FINISHED EMCA at Nov 8, 2007 10:34:37 PM
 
-That was it.Copyright 2004-2016 Philip Lembo
+That was it.
+
+Copyright 2004-2016 Philip Lembo

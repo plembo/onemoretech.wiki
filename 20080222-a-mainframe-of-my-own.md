@@ -24,4 +24,6 @@ Apart from anything else, one of the things that separates _real_ sysadmins from
 
 Besides, mainframes aren’t dead. They are still a lot running out there, both in the private and public sectors. While public domain MVS may not be very popular nowadays, open source [Linux for S/390](http://linux.s390.org/) and zSeries has been deployed all over.
 
-Now I have to get back to figuring out how to get this thing to output to my printer …Copyright 2004-2016 Philip Lembo
+Now I have to get back to figuring out how to get this thing to output to my printer …
+
+Copyright 2004-2016 Philip Lembo

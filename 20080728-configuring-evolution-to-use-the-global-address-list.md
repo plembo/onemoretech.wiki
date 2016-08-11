@@ -19,4 +19,6 @@ Ignore anything you’ve read on any Linux forum or mailing list about how to ge
 The GAL, it is true, primarily resides on the machine hosting the Global Catalog for Active Directory. But if you want to connect to it I would not recommend going searching for that machine. For a lot of reasons I won’t bother to mention here, that could only cause you grief later on.
 
 The right way to do this is to put the fully qualified domain name of your login domain in the “Global Catalog Server” field on the “Receiving Options” tab for your particular Mail Account configuration. So, instead of inputting “bigadserver.bigdomain.example.com”, you’d put “bigdomain.example.com”.  
-I’m still putting evolution through the paces of being my Outlook substitute for now. One of the things I need to test, now that I’ve got it connecting to the GAL, is if it can get address book entries over the Internet, without having to get onto my company VPN.Copyright 2004-2016 Philip Lembo
+I’m still putting evolution through the paces of being my Outlook substitute for now. One of the things I need to test, now that I’ve got it connecting to the GAL, is if it can get address book entries over the Internet, without having to get onto my company VPN.
+
+Copyright 2004-2016 Philip Lembo

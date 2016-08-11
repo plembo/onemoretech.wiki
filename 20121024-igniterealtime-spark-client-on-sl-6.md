@@ -94,4 +94,6 @@ to install the client. The packagers made no effort to include a .desktop file o
     Encoding=UTF-8
     
 
-Too early to tell whether the Linux client has all the features of the Windows edition (they are many).Copyright 2004-2016 Philip Lembo
+Too early to tell whether the Linux client has all the features of the Windows edition (they are many).
+
+Copyright 2004-2016 Philip Lembo

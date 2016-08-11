@@ -40,4 +40,6 @@ List bugs covered by all applied patches on an EBS system:
 `SQL> spool /tmp/patchlist.txt;  
 SQL> select * from ad_bugs;`
 
-You will have to play around with the formatting the output to get some of these to be usable for reporting purposes.Copyright 2004-2016 Philip Lembo
+You will have to play around with the formatting the output to get some of these to be usable for reporting purposes.
+
+Copyright 2004-2016 Philip Lembo

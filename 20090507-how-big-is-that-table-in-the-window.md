@@ -67,4 +67,6 @@ Go into the infra db as ODS (the OID schema user) and run:
 
 `
 
-Oh, _that_ is no fun at all.Copyright 2004-2016 Philip Lembo
+Oh, _that_ is no fun at all.
+
+Copyright 2004-2016 Philip Lembo

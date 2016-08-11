@@ -60,4 +60,6 @@ and log in as root to test.
     Server version: 5.0.77 Source distribution
     
     Type 'help;' or 'h' for help. Type 'c' to clear the buffer.
-    mysql>Copyright 2004-2016 Philip Lembo
+    mysql>
+
+Copyright 2004-2016 Philip Lembo

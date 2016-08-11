@@ -32,4 +32,6 @@ make install`.
 
 `extension=oci8.so`
 
-6\. Recycle Apache (`/etc/init.d/httpd restart`).Copyright 2004-2016 Philip Lembo
+6\. Recycle Apache (`/etc/init.d/httpd restart`).
+
+Copyright 2004-2016 Philip Lembo

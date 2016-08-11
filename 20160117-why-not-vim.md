@@ -24,4 +24,6 @@ Executing any shell command in vim is as easy as hitting the colon key and then 
     :!perl %
     
 
-That's all there is to it!Copyright 2004-2016 Philip Lembo
+That's all there is to it!
+
+Copyright 2004-2016 Philip Lembo

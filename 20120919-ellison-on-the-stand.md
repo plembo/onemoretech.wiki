@@ -12,4 +12,6 @@ post_type: post
 
 # Ellison on the stand
 
-A better title would probably be "Oracle under oath". They say the first casualty of war is the truth. Apparently the same is true of intellectual property disputes. [Groklaw](http://www.groklaw.net) has put up [the transcript](http://www.groklaw.net/pdf3/OraGoogle-943.pdf) of Larry Ellison's testimony in Oracle v. Google. Interesting read. Explanatory article [here](http://www.groklaw.net/article.php?story=20120908230727457).Copyright 2004-2016 Philip Lembo
+A better title would probably be "Oracle under oath". They say the first casualty of war is the truth. Apparently the same is true of intellectual property disputes. [Groklaw](http://www.groklaw.net) has put up [the transcript](http://www.groklaw.net/pdf3/OraGoogle-943.pdf) of Larry Ellison's testimony in Oracle v. Google. Interesting read. Explanatory article [here](http://www.groklaw.net/article.php?story=20120908230727457).
+
+Copyright 2004-2016 Philip Lembo

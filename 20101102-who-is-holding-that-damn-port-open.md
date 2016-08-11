@@ -32,4 +32,6 @@ You can get pretty much the same result by running [netstat](http://linux.die.ne
     COMMAND  PID  USER   FD   TYPE DEVICE SIZE NODE NAME
     mysqld  2493 mysql   10u  IPv4   7506       TCP *:mysql (LISTEN)
     [root@usmlrs425 ~]# netstat -anp | grep 3306
-    tcp        0      0 0.0.0.0:3306                0.0.0.0:*                   LISTEN      2493/mysqldCopyright 2004-2016 Philip Lembo
+    tcp        0      0 0.0.0.0:3306                0.0.0.0:*                   LISTEN      2493/mysqld
+
+Copyright 2004-2016 Philip Lembo

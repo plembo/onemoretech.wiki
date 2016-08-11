@@ -12,4 +12,6 @@ post_type: post
 
 # python 2.6 on RHEL 5
 
-So I'm back to experimenting with [web2ldap](http://www.web2ldap.de) again and I need [python](http://www.python.org) 2.6 on my [RHEL](http://www.redhat.com) 5 testbed. So right now I'm yumming down the python26 packages from [EPEL](http://fedoraproject.org/wiki/EPEL). Car wreck film at 11.Copyright 2004-2016 Philip Lembo
+So I'm back to experimenting with [web2ldap](http://www.web2ldap.de) again and I need [python](http://www.python.org) 2.6 on my [RHEL](http://www.redhat.com) 5 testbed. So right now I'm yumming down the python26 packages from [EPEL](http://fedoraproject.org/wiki/EPEL). Car wreck film at 11.
+
+Copyright 2004-2016 Philip Lembo

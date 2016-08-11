@@ -21,4 +21,6 @@ desktop_opens_home_dir true`
 
 ![](/wp-content/images/open_terminal.png)
 
-Note: In releases of Fedora Linux since the Gnome Shell became the default desktop getting the terminal to open in the root of the user's home directory rather than in the Desktop folder is done by using the gconf-editor utility to modify the /apps/nautilus-open-terminal key so that desktop_opens_home_dir is checked (true). _Copyright 2004-2016 Philip Lembo
+Note: In releases of Fedora Linux since the Gnome Shell became the default desktop getting the terminal to open in the root of the user's home directory rather than in the Desktop folder is done by using the gconf-editor utility to modify the /apps/nautilus-open-terminal key so that desktop_opens_home_dir is checked (true). _
+
+Copyright 2004-2016 Philip Lembo

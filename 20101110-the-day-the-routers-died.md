@@ -28,4 +28,6 @@ Video after the jump.
 
 Song was written and performed live at [RIPE 55](http://www.ripe.net/ripe/meetings/ripe-55/) in 2007 by Gary Feldman.
 
-Complete lyrics are [here](http://www.catonmat.net/download/gary_feldman-the_day_the_routers_died-lyrics.txt).Copyright 2004-2016 Philip Lembo
+Complete lyrics are [here](http://www.catonmat.net/download/gary_feldman-the_day_the_routers_died-lyrics.txt).
+
+Copyright 2004-2016 Philip Lembo

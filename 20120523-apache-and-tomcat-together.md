@@ -12,4 +12,6 @@ post_type: post
 
 # Apache and Tomcat together
 
-Link-a-pallooza to follow.  A page chock full of links to other pages explaining some very important stuff: [Apache httpd and Apache Tomcat together tips](http://www.wellho.net/mouth/1006_Apache-httpd-and-Apache-Tomcat-together-tips.html)Copyright 2004-2016 Philip Lembo
+Link-a-pallooza to follow.  A page chock full of links to other pages explaining some very important stuff: [Apache httpd and Apache Tomcat together tips](http://www.wellho.net/mouth/1006_Apache-httpd-and-Apache-Tomcat-together-tips.html)
+
+Copyright 2004-2016 Philip Lembo

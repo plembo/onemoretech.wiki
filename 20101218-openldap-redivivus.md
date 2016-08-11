@@ -24,4 +24,6 @@ Here’s the blurb:
 
 > Convert your Enterprise Directory from a proprietary and expensive closed-source supplier to OpenLDAP, a modern, more efficient, and less expensive Open Source software solution. Typically, enterprises dramatically reduce their annual cost converting to OpenLDAP from Sun, Oracle, Netscape, or iPlanet Directory Services products. The workload requires half or less the power and capacity for substantially improved performance. This is a relatively easy transition to make because LDAPv3 is highly standardized and OpenLDAP conforms to the most demanding requirements of the Internet Standards (RFC 4511 and related RFCs).
 
-Having spent a lot of time working with both vendor (Red Hat, Ubuntu, SuSE) and built-from-source OpenLDAP, I’m well aware of the challenges that deploying it in an enterprise environment. It would be interesting to see just what Symas has to offer in their migration program.Copyright 2004-2016 Philip Lembo
+Having spent a lot of time working with both vendor (Red Hat, Ubuntu, SuSE) and built-from-source OpenLDAP, I’m well aware of the challenges that deploying it in an enterprise environment. It would be interesting to see just what Symas has to offer in their migration program.
+
+Copyright 2004-2016 Philip Lembo

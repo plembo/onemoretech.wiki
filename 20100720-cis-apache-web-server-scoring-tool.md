@@ -21,7 +21,9 @@ Here’s the link to the code: [CIS Apache Web Server Scoring Tool for the 2.1.0
     #=========[ CIS Apache Benchmark Scoring Tool 2.10 ]==========#
      Score an Apache configuration file with the CIS Apache Benchmark.
      Version: 2.10
-     Copyright 2003-2005, CISecurity. All rights reserved.
+     
+
+Copyright 2003-2005, CISecurity. All rights reserved.
     #=============================================================#
     
      CIS Apache Benchmark requires answers to the following questions:
@@ -132,4 +134,6 @@ Here’s the link to the code: [CIS Apache Web Server Scoring Tool for the 2.1.0
     
      [Section 1.18] Access Control Directives
      [PASSED]       Directory entry for "/" is properly configured. allowoverride None
-     [FAILEDCopyright 2004-2016 Philip Lembo
+     [FAILED
+
+Copyright 2004-2016 Philip Lembo

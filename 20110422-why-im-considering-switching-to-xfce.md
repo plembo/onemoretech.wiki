@@ -28,4 +28,6 @@ Of course for some of us, the whole point of going to Linux on the desktop was t
 
 And so I’ve now installed the xfce4 rpms from the [CentOS Extras Repository](http://wiki.centos.org/AdditionalResources/Repositories) and am now in the process of learning how to configure it.
 
-Where things go from here remains to be seen. Be assured I’ll let you know when I get there.Copyright 2004-2016 Philip Lembo
+Where things go from here remains to be seen. Be assured I’ll let you know when I get there.
+
+Copyright 2004-2016 Philip Lembo

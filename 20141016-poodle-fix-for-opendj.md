@@ -70,4 +70,6 @@ Following find a simple bash script to apply the changes recommended in [POODLE 
     -X -n
     echo "Administration Connector"
     
-    echo "End of file"Copyright 2004-2016 Philip Lembo
+    echo "End of file"
+
+Copyright 2004-2016 Philip Lembo

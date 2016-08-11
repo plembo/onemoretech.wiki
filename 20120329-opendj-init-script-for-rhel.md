@@ -40,7 +40,9 @@ The "-u" option sets the name of the user you want the server to run as. Once yo
     # trunk/opends/resource/legal-notices/OpenDS.LICENSE.  If applicable,
     # add the following below this CDDL HEADER, with the fields enclosed
     # by brackets "[]" replaced with your own identifying information:
-    #      Portions Copyright [yyyy] [name of copyright owner]
+    #      Portions 
+
+Copyright [yyyy] [name of copyright owner]
     # 
     # CDDL HEADER END
     # chkconfig: 345 95 25
@@ -74,4 +76,6 @@ The "-u" option sets the name of the user you want the server to run as. Once yo
       echo "Usage:  $0 { start | stop | restart }"
       exit 1
       ;;
-    esacCopyright 2004-2016 Philip Lembo
+    esac
+
+Copyright 2004-2016 Philip Lembo

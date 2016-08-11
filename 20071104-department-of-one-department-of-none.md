@@ -20,4 +20,6 @@ Meanwhile, further bureaucratization through implementation of standards like [I
 
 We’ve reached, or are about to reach, a turning point, I think. There are many highly paid and highly skilled IT pros who are about ready to throw in the towel and direct their considerable intellectual energy elsewhere. The use of offshoring or outsourcing as an end game strategy for further reducing costs (the _real_ plan) or a backstop against short-term shortages of available talent (what they _tell_ you they’re doing), is only accelerating this process.
 
-For every cause there is an effect.Copyright 2004-2016 Philip Lembo
+For every cause there is an effect.
+
+Copyright 2004-2016 Philip Lembo

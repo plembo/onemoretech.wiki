@@ -72,4 +72,6 @@ UPDATE: See [later post](http://eldapo.lembobrothers.com/2009/01/05/virtual-mach
 
 `none /proc/bus/usb usbfs devgid=46,devmode=666 0 0`
 
-and that it is now unnecessary to add a blacklist-visor file, as the required statement is already included in the file /etc/modprobe.d/libpisock9. Everything else remains the same, including the necessity for configuring the guest .vmx file as described above.Copyright 2004-2016 Philip Lembo
+and that it is now unnecessary to add a blacklist-visor file, as the required statement is already included in the file /etc/modprobe.d/libpisock9. Everything else remains the same, including the necessity for configuring the guest .vmx file as described above.
+
+Copyright 2004-2016 Philip Lembo

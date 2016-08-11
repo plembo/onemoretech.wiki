@@ -41,7 +41,9 @@ You should get something back like:
     
     [oracle@host1.example.com ~]$ emctl config agent listtargets
     Oracle Enterprise Manager 10g Release 5 Grid Control 10.2.0.5.0.  
-    Copyright (c) 1996, 2009 Oracle Corporation.  All rights reserved.
+    
+
+Copyright (c) 1996, 2009 Oracle Corporation.  All rights reserved.
     [portal.host1.example.com:3872, oracle_emd]
     [portal.host1.example.com_Discoverer, oracle_discoverer]
     [portal.host1.example.com_HTTP Server, oracle_apache]
@@ -64,4 +66,6 @@ This syntax is not at all intuitive, and the documentation really does the subje
     emctl start blackout disco portal.host1.example.com_Discoverer:oracle_discoverer -d 2 0:00
     
 
-Which blacks out Discoverer for your weekend. Good times.Copyright 2004-2016 Philip Lembo
+Which blacks out Discoverer for your weekend. Good times.
+
+Copyright 2004-2016 Philip Lembo

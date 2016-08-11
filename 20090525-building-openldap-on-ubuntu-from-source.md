@@ -45,4 +45,6 @@ The “–prefix” parameter to locate the final installation in the directory 
 `/opt/openldap/libexec/slapd --d 16383 -h 'openldap:///' -g openldap  
 -u openldap -4`
 
-This will start slapd as an application with full debugging turned on.Copyright 2004-2016 Philip Lembo
+This will start slapd as an application with full debugging turned on.
+
+Copyright 2004-2016 Philip Lembo

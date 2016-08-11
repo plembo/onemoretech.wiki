@@ -37,4 +37,6 @@ CPAN: File::HomeDir loaded ok (v0.69)
 > $ cpan YAML  
 CPAN: File::HomeDir loaded ok (v0.69) 
 
-Thanks to [Michael Schwern](http://schwern.org/) for being one of those generous souls who respond to questions like this.Copyright 2004-2016 Philip Lembo
+Thanks to [Michael Schwern](http://schwern.org/) for being one of those generous souls who respond to questions like this.
+
+Copyright 2004-2016 Philip Lembo

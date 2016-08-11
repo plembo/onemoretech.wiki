@@ -63,4 +63,6 @@ Decided to try installing [ownCloud](http://www.owncloud.org) this evening (well
     Installed size: 27 M
     
 
-And for heaven's sake, don't forget php-imap! :-)Copyright 2004-2016 Philip Lembo
+And for heaven's sake, don't forget php-imap! :-)
+
+Copyright 2004-2016 Philip Lembo

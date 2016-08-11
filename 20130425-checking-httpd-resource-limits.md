@@ -86,7 +86,9 @@ Pretty impressive, if you ask me. So much so that I'm about to post the longest 
     
     #!/usr/bin/perl
      
-    # Copyright 2012 - Jean-Sebastien Morisset - http://surniaulula.com/
+    # 
+
+Copyright 2012 - Jean-Sebastien Morisset - http://surniaulula.com/
     #
     # This script is free software; you can redistribute it and/or modify it under
     # the terms of the GNU General Public License as published by the Free Software
@@ -218,4 +220,6 @@ Pretty impressive, if you ask me. So much so that I'm about to post the longest 
     for my $ver ( keys %cf_defaults ) {
         for my $mpm ( keys %{$cf_defaults{$ver}} ) {
             for my $el ( keys %{$cf_defaults{$ver}{$mpm}} ) {
-                $cf_read{$ver}{$mpm}{$el} = $cf_defaults{$ver}{$mpm}{$el};Copyright 2004-2016 Philip Lembo
+                $cf_read{$ver}{$mpm}{$el} = $cf_defaults{$ver}{$mpm}{$el};
+
+Copyright 2004-2016 Philip Lembo

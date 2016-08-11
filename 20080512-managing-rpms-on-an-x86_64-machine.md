@@ -46,4 +46,6 @@ Because yum also understands this notation, you can actually avoid installing a 
 
 `yum install firefox.i386`
 
-will cause only the 32-bit version of the firefox package to install. By default yum would normally load both 32 and 64-bit versions, resulting in your launching the 64-bit version (the executable /usr/bin/firefox is the 64-bit version).Copyright 2004-2016 Philip Lembo
+will cause only the 32-bit version of the firefox package to install. By default yum would normally load both 32 and 64-bit versions, resulting in your launching the 64-bit version (the executable /usr/bin/firefox is the 64-bit version).
+
+Copyright 2004-2016 Philip Lembo

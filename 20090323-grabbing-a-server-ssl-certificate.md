@@ -25,4 +25,6 @@ You would substitute the actual port number for “https” if it was anything o
 Again, if the server SSL port is anything other than the standard 636 for LDAPS, you would put in the actual port number instead of “ldaps”. The certificate is everything between the “—–BEGIN CERTIFICATE—–” and “—–END CERTIFICATE—–” lines. To make a certificate file simply copy those lines (including the BEGIN and END) into a file and save as something like “server.pem”. To get the certificate of the CA (Certificate Authority) who signed the server certificate, use this command: 
     
     
-    openssl s_client -showcerts -connect www.example.com:httpsCopyright 2004-2016 Philip Lembo
+    openssl s_client -showcerts -connect www.example.com:https
+
+Copyright 2004-2016 Philip Lembo

@@ -18,4 +18,6 @@ Back a couple of years ago when the Supreme Court was hearing arguments in [Bils
 
 > Google aren't doing anything patentable, so they couldn't be infringing on someone else's patent.
 
-Note: In case anyone was wondering, my own progenitors were, in fact, Sicilian. But that's a subject for another time.Copyright 2004-2016 Philip Lembo
+Note: In case anyone was wondering, my own progenitors were, in fact, Sicilian. But that's a subject for another time.
+
+Copyright 2004-2016 Philip Lembo

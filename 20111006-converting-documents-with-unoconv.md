@@ -17,4 +17,6 @@ If it can be read by [OpenOffice](http://www.openoffice.org) (or its more up-to-
     
     unoconv test.doc
 
-Could anything be simpler? I don't think so.Copyright 2004-2016 Philip Lembo
+Could anything be simpler? I don't think so.
+
+Copyright 2004-2016 Philip Lembo

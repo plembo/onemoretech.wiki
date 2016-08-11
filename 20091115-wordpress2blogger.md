@@ -28,4 +28,6 @@ Of course there remains the question of “why?”
 
 Well, although my present setup is quite nice, I’m painfully aware that most people either can’t afford or don’t want their own domain and web host (although it’s incredibly cheap nowadays). As a sysadmin the challenge of getting things to work under the more limited resources available to the average user is just too tempting to pass up.
 
-Stay tuned here for my progress on this project as I dive in, as usual, for the full immersion experience.Copyright 2004-2016 Philip Lembo
+Stay tuned here for my progress on this project as I dive in, as usual, for the full immersion experience.
+
+Copyright 2004-2016 Philip Lembo

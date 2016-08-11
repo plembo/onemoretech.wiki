@@ -26,4 +26,6 @@ This will create the file in your .cpan directory (on my systems I set this to /
 
 If you were to use autobundle to install the modules on another machine, rather than the system’s native package manager, you’d do a
 
-`perl -MCPAN -eCopyright 2004-2016 Philip Lembo
+`perl -MCPAN -e
+
+Copyright 2004-2016 Philip Lembo

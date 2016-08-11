@@ -40,4 +40,6 @@ You may need to play around with the size (alas, in a downward direction), becau
 
 `ext2online -v /`
 
-Restart the machine again and verify the volume is now larger, using `du -h`.Copyright 2004-2016 Philip Lembo
+Restart the machine again and verify the volume is now larger, using `du -h`.
+
+Copyright 2004-2016 Philip Lembo

@@ -40,4 +40,6 @@ The fix in this case was to just edit the offending line to omit the stupid ‘o
 
 What seems to happening is that executing tar with the “-o” switch confuses the utility into thinking it needs to restore the original permissions in the archive during extraction. This is very odd behavior because, at least for GNU tar, when coupled with “-x” the “-o” switch is supposed to prevent tar from trying to do this. Of course not restoring ownership when extracting is the default behavior for non-root users, since they wouldn’t have the privileges to perform a “chown” operation in any case.
 
-If anyone over at Sun wants to discuss this, I’ll be happy to walk them through it. For now, I’ve got a directory to configure …Copyright 2004-2016 Philip Lembo
+If anyone over at Sun wants to discuss this, I’ll be happy to walk them through it. For now, I’ve got a directory to configure …
+
+Copyright 2004-2016 Philip Lembo

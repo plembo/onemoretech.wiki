@@ -52,4 +52,6 @@ and added
 
 Finally, I added all users I wanted to access tools like `dvgrab` or `kino` to the system `disk` group.
 
-I did a system reboot to effect all these changes and then used `dvgrab` to dump some video off my minicam as a test.Copyright 2004-2016 Philip Lembo
+I did a system reboot to effect all these changes and then used `dvgrab` to dump some video off my minicam as a test.
+
+Copyright 2004-2016 Philip Lembo

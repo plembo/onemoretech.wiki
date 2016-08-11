@@ -34,4 +34,6 @@ At this point you are probably asking yourself, "How do I get this /dev/urandom 
     EXTRAOPTIONS="-r /dev/urandom"
     
 
-Then do a "service rngd start", and make sure it's enabled on startup by doing a "chkconfig rngd on".Copyright 2004-2016 Philip Lembo
+Then do a "service rngd start", and make sure it's enabled on startup by doing a "chkconfig rngd on".
+
+Copyright 2004-2016 Philip Lembo

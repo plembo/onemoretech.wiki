@@ -37,4 +37,6 @@ like:
     
     truss -fp 14588
 
-3\. Once the command has completed (or if it continues and you need to break out with a CNTRL-c) type exit to stop writing to the dump file. 4\. Open the truss.out file and check it for issues. A good strategy is to start by looking for all the "open" statements to see what files the command tried to open and the status of each.Copyright 2004-2016 Philip Lembo
+3\. Once the command has completed (or if it continues and you need to break out with a CNTRL-c) type exit to stop writing to the dump file. 4\. Open the truss.out file and check it for issues. A good strategy is to start by looking for all the "open" statements to see what files the command tried to open and the status of each.
+
+Copyright 2004-2016 Philip Lembo

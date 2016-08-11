@@ -42,4 +42,6 @@ If you get anything back other than a good result for the time server(s) listed 
 
 If this is an intranet system you should always use an internal time source that’s synchronized with another Stratum 2 server where available.
 
-Even for Internet connected systems I’m not a big fan of using the one of the “free” pools. I’ve seen too many instances where a pool server was off just enough to cause headaches. if you’re going to direct connect to something on the Internet use a pair of reliable servers like those here in the States sponsored by or associated with NIST (e.g. utcnist.colorado.edu and/or time-a.nist.gov and time-b.nist.gov).Copyright 2004-2016 Philip Lembo
+Even for Internet connected systems I’m not a big fan of using the one of the “free” pools. I’ve seen too many instances where a pool server was off just enough to cause headaches. if you’re going to direct connect to something on the Internet use a pair of reliable servers like those here in the States sponsored by or associated with NIST (e.g. utcnist.colorado.edu and/or time-a.nist.gov and time-b.nist.gov).
+
+Copyright 2004-2016 Philip Lembo

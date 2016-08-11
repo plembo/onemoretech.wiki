@@ -38,4 +38,6 @@ In the example above, the “ebshostname” would be the hostname of the EBS ser
 
 The output would include something like:
 
-`http://intebs1.example.com:8000/pls/intebs_portal30/portal30.home`Copyright 2004-2016 Philip Lembo
+`http://intebs1.example.com:8000/pls/intebs_portal30/portal30.home`
+
+Copyright 2004-2016 Philip Lembo

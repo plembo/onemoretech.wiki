@@ -40,4 +40,6 @@ Here it is in context:
        }
     
 
-NOTE: If you're running a distribution in the Red Hat Family (Red Hat Enterprise, CentOS, Fedora), you'll find that permissions on some system folders have been set with the assumption that the local web server is Apache. For example, the subfolders under /var/lib/php. For some applications to work correctly you will need to switch nginx for apache. So instead of root:apache being the owner of /var/lib/php/session, it will need to be root:nginx. I _do not_, however, recommend running nginx as the apache user, as that could result in unanticipated issues.Copyright 2004-2016 Philip Lembo
+NOTE: If you're running a distribution in the Red Hat Family (Red Hat Enterprise, CentOS, Fedora), you'll find that permissions on some system folders have been set with the assumption that the local web server is Apache. For example, the subfolders under /var/lib/php. For some applications to work correctly you will need to switch nginx for apache. So instead of root:apache being the owner of /var/lib/php/session, it will need to be root:nginx. I _do not_, however, recommend running nginx as the apache user, as that could result in unanticipated issues.
+
+Copyright 2004-2016 Philip Lembo

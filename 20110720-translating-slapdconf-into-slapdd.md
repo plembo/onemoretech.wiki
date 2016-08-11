@@ -141,4 +141,6 @@ Finally, here's the primary dbd database configuration, which to me looks eerily
     structuralObjectClass: olcBdbConfig
     
 
-Really not looking forward to having to create one of these from scratch. Makes me yearn for the days when I used to roll my own slapd.conf from memory (and reminds me of why we all should dump sendmail for postfix).Copyright 2004-2016 Philip Lembo
+Really not looking forward to having to create one of these from scratch. Makes me yearn for the days when I used to roll my own slapd.conf from memory (and reminds me of why we all should dump sendmail for postfix).
+
+Copyright 2004-2016 Philip Lembo

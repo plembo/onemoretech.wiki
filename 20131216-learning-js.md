@@ -24,4 +24,6 @@ That's javascript, or ECMAScript (pronounced "ek-mah-script", per Doug Crockford
 
 ### Misc
 
-A couple of interesting videos of a more philosophical bent: [JavaScript: Your New Overlord](http://www.youtube.com/watch?v=Trurfqh_6fQ) [Angelina Fabbro: JavaScript Masterclass](http://www.youtube.com/watch?v=v0TFmdO4ZP0)Copyright 2004-2016 Philip Lembo
+A couple of interesting videos of a more philosophical bent: [JavaScript: Your New Overlord](http://www.youtube.com/watch?v=Trurfqh_6fQ) [Angelina Fabbro: JavaScript Masterclass](http://www.youtube.com/watch?v=v0TFmdO4ZP0)
+
+Copyright 2004-2016 Philip Lembo

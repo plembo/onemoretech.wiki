@@ -115,4 +115,6 @@ Note what I do here in order to leverage my existing script config file that def
 my ($usrID, $superior) = split(',', $usrDN);  
 for($usrID) { s/uid=//gi; s/cn=//gi; }`
 
-These lines take a user dn ($myUsr), assign it to a new variable ($usrID) and then strip the dn elements from it so that you’re left with a userID-like value suitable for submitting to the DSML server.Copyright 2004-2016 Philip Lembo
+These lines take a user dn ($myUsr), assign it to a new variable ($usrID) and then strip the dn elements from it so that you’re left with a userID-like value suitable for submitting to the DSML server.
+
+Copyright 2004-2016 Philip Lembo

@@ -28,4 +28,6 @@ Wading through all the comments, some of which characteristically include dispar
 
 (Still no acknowledgement of other annoyances, like the latest Adobe Acrobat acroread script [failing](http://onemoretech.blogspot.com/2007/04/centos-5-on-dell-inspiron-1200-part-one.html) to work on anything after Red Hat Enterprise 4/Fedora 5)
 
-As a result of all this I decided to rebuild my machine with Fedora 6 instead, which went very smoothly. Of course I’ll keep checking in on bugzilla to see what, if any, progress is made fixing the Dell dual core CPU issue. Ironically, my free copies of the install discs for Ubuntu 7.04 i386 and x86_64 just arrived. Timing is everything. Still, I think I’ll put those Ubuntu disks someplace where I can get to them quickly. Just in case. Being a sysadmin means ALWAYS having a Plan B.Copyright 2004-2016 Philip Lembo
+As a result of all this I decided to rebuild my machine with Fedora 6 instead, which went very smoothly. Of course I’ll keep checking in on bugzilla to see what, if any, progress is made fixing the Dell dual core CPU issue. Ironically, my free copies of the install discs for Ubuntu 7.04 i386 and x86_64 just arrived. Timing is everything. Still, I think I’ll put those Ubuntu disks someplace where I can get to them quickly. Just in case. Being a sysadmin means ALWAYS having a Plan B.
+
+Copyright 2004-2016 Philip Lembo

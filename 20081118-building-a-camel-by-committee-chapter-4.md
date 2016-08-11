@@ -28,4 +28,6 @@ You can’t make this stuff up.
 
 Bad enough that passwords in EBS aren’t case-sensitive, and therefore are completely unacceptable from a security best practices standpoint, but to continue enforcing case sensitivity of user names when integrated with another product you publish where user IDs are case-insensitive? That takes real talent.
 
-(Yes Larry, I’m making fun of you again)Copyright 2004-2016 Philip Lembo
+(Yes Larry, I’m making fun of you again)
+
+Copyright 2004-2016 Philip Lembo

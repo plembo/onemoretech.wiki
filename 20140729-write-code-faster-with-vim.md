@@ -12,4 +12,6 @@ post_type: post
 
 # Write code faster with vim
 
-Ben Orenstein gave [this talk](http://www.youtube.com/watch?v=SkdrYWhh-8s) back in 2012 at [Railsberry](http://www.railsberry.com/) in Europe, "Write code faster: expert-level VIM".  [youtube https://www.youtube.com/watch?v=SkdrYWhh-8s&w=560&h=315]Copyright 2004-2016 Philip Lembo
+Ben Orenstein gave [this talk](http://www.youtube.com/watch?v=SkdrYWhh-8s) back in 2012 at [Railsberry](http://www.railsberry.com/) in Europe, "Write code faster: expert-level VIM".  [youtube https://www.youtube.com/watch?v=SkdrYWhh-8s&w=560&h=315]
+
+Copyright 2004-2016 Philip Lembo

@@ -42,4 +42,6 @@ But if you’re using WordPress or some other web app that sets up its own elabo
 
 There’s a neat service that lets you try hotlinking to sites for testing purposes called, amazingly enough, the [Free Hotlinking Checker](http://www.free-webhosts.com/hotlinking-checker.php). This tool is invaluable in debugging your rewrite directives.
 
-[This](http://altlab.com/htaccess_tutorial.html) is another good, clear tutorial on creating the kind of .htaccess file I describe above. Unfortunately the hotlinking checker there doesn’t appear to be working.Copyright 2004-2016 Philip Lembo
+[This](http://altlab.com/htaccess_tutorial.html) is another good, clear tutorial on creating the kind of .htaccess file I describe above. Unfortunately the hotlinking checker there doesn’t appear to be working.
+
+Copyright 2004-2016 Philip Lembo

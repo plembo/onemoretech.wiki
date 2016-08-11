@@ -25,4 +25,6 @@ For example, to capture errors when trying to add entries use ldapadd with the f
 
 This command string will cause the utility to perform the op in verbose mode (”-v”) and write any messages to the named file (the -S option works differently in ldapsearch, where it is used to indicate the output should be sorted on a specified attribute).
 
-(in the above “-x” tells the utility to not use SASL auth, “-h” sets the server host name, “-D” is the user dn, “-W” causes a prompt for the user’s password, “-c” has the script continue on error and “-f” is the name of the input file)Copyright 2004-2016 Philip Lembo
+(in the above “-x” tells the utility to not use SASL auth, “-h” sets the server host name, “-D” is the user dn, “-W” causes a prompt for the user’s password, “-c” has the script continue on error and “-f” is the name of the input file)
+
+Copyright 2004-2016 Philip Lembo

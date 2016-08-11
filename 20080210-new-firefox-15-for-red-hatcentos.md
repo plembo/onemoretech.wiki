@@ -26,4 +26,6 @@ Postscript:
 
 Well that didn’t last long. I’m editing this post inside a Firefox 2 window on my trusty CentOS laptop. The latest Firefox 1.5 seemed pretty stable at first, but that stability was short lived. As a compromise I’ve gone back to an official Mozilla install of 2.0.0.12, which also crashes quite frequently, but includes a nifty add-on to restore your browser session to what it was before the crash. Unfortunately this doesn’t work where the page is protected by authentication, since your security token is lost with the crash.
 
-Long live open source.Copyright 2004-2016 Philip Lembo
+Long live open source.
+
+Copyright 2004-2016 Philip Lembo

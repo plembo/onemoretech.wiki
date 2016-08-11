@@ -27,4 +27,6 @@ It was still that way when I left Google in October of 2001, but I have heard th
 The moral of the story is that sometimes, and in particular with free software, you get more than what you pay for. There are a lot of companies out there paying dearly for commercial databases (and operating systems for that matter). As far as I’m concerned they might as well be flushing that money down the toilet. Actually, they might be better off. We certainly would have been.  
 ***
 
-Amen.Copyright 2004-2016 Philip Lembo
+Amen.
+
+Copyright 2004-2016 Philip Lembo

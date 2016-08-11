@@ -18,4 +18,6 @@ For those of us who lived through the explosive growth in home networking in the
 
 Of course, time moves on — as do network requirements. In my house it’s mostly the increased load from media streaming devices. I’ve recently begun looking around for a new router to replace the venerable 54GL. Most of the new models have twice the memory and nearly twice the CPU speed of the 54GL, which would help tremendously. Then there’s the potential added benefit of wireless N, although many report that the reliability of an N signal isn’t all it’s cracked up to be.
 
-Guess that calls for more research.Copyright 2004-2016 Philip Lembo
+Guess that calls for more research.
+
+Copyright 2004-2016 Philip Lembo

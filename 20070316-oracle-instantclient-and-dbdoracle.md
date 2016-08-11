@@ -83,4 +83,6 @@ That’s it. You’re done!
 
 Additional notes:
 
-Since writing this I’ve successfully installed DBD::Oracle v1.21 on various platforms, but not anything later than that yet. As I’ve said in other posts, it’s crucial to use instantclient for the same architecture as the perl you’re building against. A “perl -v” will show you the arch of yours. Most systems, even 64-bit ones (e.g. Solaris), ship with 32-bit perl, as recommended by the project. The latest installs I’ve done have been with instantclient 11.1.0.7.0, and that’s worked on every platform I’ve tried so far (RHEL 4/5, Ubuntu 8.10, Solaris 8 & 10).Copyright 2004-2016 Philip Lembo
+Since writing this I’ve successfully installed DBD::Oracle v1.21 on various platforms, but not anything later than that yet. As I’ve said in other posts, it’s crucial to use instantclient for the same architecture as the perl you’re building against. A “perl -v” will show you the arch of yours. Most systems, even 64-bit ones (e.g. Solaris), ship with 32-bit perl, as recommended by the project. The latest installs I’ve done have been with instantclient 11.1.0.7.0, and that’s worked on every platform I’ve tried so far (RHEL 4/5, Ubuntu 8.10, Solaris 8 & 10).
+
+Copyright 2004-2016 Philip Lembo

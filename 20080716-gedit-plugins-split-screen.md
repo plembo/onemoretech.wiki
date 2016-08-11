@@ -20,4 +20,6 @@ Googling around a bit today I stumbled on the [Gedit Plugins](http://live.gnome.
 
 ![](/wp-content/images/splitviewv2-300x234.png)
 
-Operation is pretty simple. Load up the first file, click on “View” … “Toggle Split View”, then hit “View other file”, and there you are. Installing is as simple as extracting the plugin package into ~/.gnome2/gedit/plugins.Copyright 2004-2016 Philip Lembo
+Operation is pretty simple. Load up the first file, click on “View” … “Toggle Split View”, then hit “View other file”, and there you are. Installing is as simple as extracting the plugin package into ~/.gnome2/gedit/plugins.
+
+Copyright 2004-2016 Philip Lembo

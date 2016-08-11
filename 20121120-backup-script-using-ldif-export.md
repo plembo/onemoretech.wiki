@@ -42,4 +42,6 @@ Simple shell script using [OpenDJ](http://opendj.forgerock.org) ldif-export util
     cp ${JAVACFG} ${BAKDIR}/
     
     cd ${BAKDIR}
-    find . -type f -name "*.ldif" -mtime +30 -exec rm -f {} \;Copyright 2004-2016 Philip Lembo
+    find . -type f -name "*.ldif" -mtime +30 -exec rm -f {} \;
+
+Copyright 2004-2016 Philip Lembo

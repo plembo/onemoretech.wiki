@@ -12,4 +12,6 @@ post_type: post
 
 # crontab syntax
 
-Here is a nice graphic that lays out the basic syntax for a crontab entry:  ![crontab-syntax](http://onemoretech.files.wordpress.com/2010/07/crontab-syntax.jpg) Not much more I can add to that.Copyright 2004-2016 Philip Lembo
+Here is a nice graphic that lays out the basic syntax for a crontab entry:  ![crontab-syntax](http://onemoretech.files.wordpress.com/2010/07/crontab-syntax.jpg) Not much more I can add to that.
+
+Copyright 2004-2016 Philip Lembo
