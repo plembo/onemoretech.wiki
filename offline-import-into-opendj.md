@@ -2,9 +2,9 @@
 
 August 30, 2016
 
-Offline import is the fastest way to populate an OpenDJ LDAP directory.
+Offline import is the fastest way to populate an [OpenDJ](https://forgerock.org/opendj/) LDAP directory.
 
-The tool to use for this is import-ldif.
+The tool to use for this is [import-ldif](https://forgerock.org/opendj/doc/bootstrap/reference/index.html#import-ldif-1).
 
 Here's a real-world example of how to use the tool, along with the heretofore unrevealed top secret options required to actually make it work with real data. Thanks to my colleague S. Soogur for sharing this with me.
 
