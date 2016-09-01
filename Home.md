@@ -1,4 +1,4 @@
-Welcome to the onemoretech wiki!
+Welcome to the [onemoretech wiki](https://github.com/plembo/onemoretech/wiki)!
 
 Content substantially converted to markdown from the soon-to-be-defunct [Onemoretech](https://onemoretech.wordpress.com) blog.
 
