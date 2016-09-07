@@ -20,7 +20,7 @@ The following changes should be made in Configuration... Global... Session: Acti
 
 ### Per Server Changes
 
-1\. For external instances: change security cookie name from iPlanetDirectoryPro to "ourfed" under Security for each server. 2\. For internal instances: (a) Change Cookie Name to ourint. In the gui, Configuration... Servers and Sites... [ServerName]... Security... Cookies. (default is iPlanetDirectoryPro and can only be changed by going into Inheritance Settings and un-checking inherited value) 
+1\. For external instances: change security cookie name from iPlanetDirectoryPro to "ourfed" (or something else unique to your network) under Security for each server. 2\. For internal instances: (a) Change Cookie Name to ourint. In the gui, Configuration... Servers and Sites... [ServerName]... Security... Cookies. (default is iPlanetDirectoryPro and can only be changed by going into Inheritance Settings and un-checking inherited value) 
     
     
     com.iplanet.am.cookie.name=ourint
