@@ -4,7 +4,7 @@ September 7, 2016
 
 This is new. [KASLR](https://lwn.net/Articles/569635/) is supposed to be good for us, but like so many things its implementers decided to get right up into our faces with a warning on boot "kaslr not on cmdline (hibernation selected)".
 
-Notice how that LWN article is from 3 years ago. Well, in the meantime KASLR wound up in Linus's kernel tree and is now busily announcing itself to anyone with the latest 4.7.2 kernel.
+Notice how that LWN article is from 3 years ago. Well, in the meantime KASLR wound up in Linus's kernel tree and is now busily announcing itself to anyone with the latest 4.7.2 kernel (Fedora 24, kernel-4.7.2-200.fc24; Fedora 23, kernel-4.7.2-101.fc23).
 
 Fixing things is easy, assuming you're OK with ditching hibernation (which has always been dicey on Linux anyway) and enabling KASLR explicitly with a couple of command line options in your kernel boot configuration.
 
