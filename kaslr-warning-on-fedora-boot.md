@@ -2,7 +2,7 @@
 
 September 7, 2016
 
-This is new. [KASLR](https://lwn.net/Articles/569635/) is a security enhancement that's supposed to be good for us, but like so many things its implementers decided to get right up into our faces with a warning on boot "kaslr not on cmdline (hibernation selected)".
+This is new. [KASLR](https://lwn.net/Articles/569635/) is a security enhancement that's supposed to be good for us, but like so many things its implementers decided to get right up into our faces with a warning on boot *"kaslr not on cmdline (hibernation selected)"*.
 
 Notice how that LWN article is from 3 years ago. Well, in the meantime KASLR wound up in Linus's kernel tree and is now busily announcing itself to anyone with the latest 4.7.2 kernel (Fedora 24, kernel-4.7.2-200.fc24; Fedora 23, kernel-4.7.2-101.fc23). Ironically the method used by KASLR to secure the kernel [may be completely ineffective](http://forums.fedoraforum.org/showthread.php?p=1770102) in newer Intel processors.
 
