@@ -62,7 +62,7 @@ ldapsearch -h ldap.example.com -D "cn=directory manager" -w xxxxxxxxxx \
 
 You may have seen the '*' + before in an article I wrote about using ldapsearch to retrieve hidden operational attributes.
 
-4\. The "isMemberOf" operational attribute shows the distinguished names of every group an entry is a member of, similar to Active Directory's "MemberOf" attribute. Because it is operational in nature it can only be seen if explicitly requested, or using an LDAP browser's "fetch operational attributes" function. It works both with static ("unqiuemember") and dynamic ("memberurl") groups -- but it does not appear to understand how to handle double-nesting of dynamic groups.
+4\. The "isMemberOf" operational attribute shows the distinguished names of every group an entry is a member of, similar to Active Directory's "MemberOf" attribute. Because it is operational in nature it can only be seen if explicitly requested, or using an LDAP browser's "fetch operational attributes" function. It works both with static ("uniquemember") and dynamic ("memberurl") groups -- but it does not appear to understand how to handle double-nesting of dynamic groups.
 
 This would be where the target is a dynamic group whose members are another dynamic group. So adding a dynamic group called "Help Desk", whose members are everyone with "businesscategory=Help Desk", to the "User Administrators" group above will not work but pointing directly at the "Help Desk" group will.
 
