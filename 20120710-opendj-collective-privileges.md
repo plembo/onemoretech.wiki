@@ -55,8 +55,10 @@ Just a few notes on the above:
 
 To use ldapsearch to retrieve these subentries, including their normally hidden operational attributes:
 
-   ldapsearch -h ldap.example.com -D "cn=directory manager" -w xxxxxxxxxx \
-   -b "dc=example,dc=com" -s one "(objectclass=subentry)" '*' +
+```
+ldapsearch -h ldap.example.com -D "cn=directory manager" -w xxxxxxxxxx \
+-b "dc=example,dc=com" -s one "(objectclass=subentry)" '*' +
+```
 
 You may have seen the '*' + before in an article I wrote about using ldapsearch to retrieve hidden operational attributes.
 
