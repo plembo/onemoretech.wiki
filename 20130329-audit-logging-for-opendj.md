@@ -36,11 +36,17 @@ OpenDJ provides a facility to log all changes made on the directory to a file ca
     creatorsName: cn=Directory Manager,cn=Root DNs,cn=config
     
 
-In OpenDJ, the audit log is not enabled by default. This is actually more a hat tip of convenience to administrators who usually make substantial numbers of changes their directory data before turning an environment over into general release (a/k/a "production"). 
+In OpenDJ, the audit log is not enabled by default. This is actually more a hat tip of convenience to administrators who usually make substantial numbers of changes their directory data before turning an environment over into general release (a/k/a "production").
+
+Having an audit log (or audit logs) in hand can be a huge benefit when trying to determine the origin of an unexplained change on the directory. The OpenDJ audit log records changes in LDIF format, just the way the replication Changelog does when enabled. The big difference is that while operations recorded in the Changelog are obsfuscated by special encoding, they are (except for password strings and encrypted data) in plain text in an audit log.
 
 ### Checking audit log status
 
 There are a few ways to do this. For example, you could just look under $DSHOME/logs to see if there's an "audit" file and then tail it to determine if it's being written to. The other way is to check the configuration, read on. 
+
+### Replicated Environments
+
+In a replicated environment it isn't necessary to have the audit logging enabled on both nodes. If audit logging is enabled on node 1 of a two node cluster, changes made on node 2 will be picked up by the audit log when the corresponding change is made on node 1.
 
 ### Audit Log Configuration
 
@@ -119,5 +125,17 @@ Here is the dsconfig syntax to accomplish the same result:
     
 
 See my [OpenDJ Cheat Sheet](http://onemoretech.wordpress.com/2012/03/29/opendj-cheat-sheet/) for more info on using the dsconfig commands.
+
+### Customizing Logger Policies
+
+The default configuration for the Audit Logger on OpenDJ uses the built-in 24-hour Log Rotation, 10 files Log Retention and 500 MB File Size Limit policies that can be inspected by following the dns appearing in the File Based Audit Logger object. Here are the three shipping policies that are used by default:
+
+```
+cn=File Count Retention Policy,cn=Log Retention Policies,cn=config
+cn=24 Hours Time Limit Rotation Policy,cn=Log Rotation Policies,cn=config
+cn=Size Limit Rotation Policy,cn=Log Rotation Policies,cn=config
+```
+
+If you want to customize the values provided in a policy do not modify the existing policy. Instead, create your own custom entry rooted in the appropriate policy container by using the built in entry as an example. Always remember to give your custom policy a unique cn in both its dn and the body of the entry.
 
 Copyright 2004-2016 Philip Lembo
