@@ -12,7 +12,7 @@ post_type: post
 
 # Sublime tweaks
 
-Not really tweaks, just basic config for me. I really like [Sublime 3](https://www.sublimetext.com/3) and have it set up on all my machines. I've purchased a personal license because, well, it was the right thing to do.
+Not really tweaks, just basic config for me. I really like [Sublime Text 3](https://www.sublimetext.com/3) and have it set up on all my machines. I've purchased a personal license because, well, it was the right thing to do.
 
 Tab stops at 4 spaces is fine, but definitely set translate_tabs_to_spaces to true if other editors like vi are going to be working with your files.
 
