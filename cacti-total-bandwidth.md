@@ -48,4 +48,4 @@ G. Graph Management... Interface - Total Bandwidth Consumed. Configure data sour
 ```
 H. Check Graphs.
 
-*On my Mikrotik router the factory default name for the first ethernet port, which is connected to the cable modem, is "ether1-gateway".
+*On my Mikrotik router the factory default name for the first GB ethernet port, which is connected to the cable modem, is "ether1-gateway".
