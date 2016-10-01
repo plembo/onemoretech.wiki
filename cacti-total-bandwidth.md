@@ -13,12 +13,14 @@ After reading it and then some experimentation, I came up with this recipe:
 A. Graph Templates... check "Interface - Traffic (bits/sec, Total Bandwidth)" and then Duplicate.
 
 B. Edit template to rename:
+```
    Name: Interface - Total Bandwidth Consumed
    Title: [host_description - Total Bandwidth Consumed
-
+```
 C. Click "Add" on taskbar at top.
 
 D. Fill in fields as follows:
+```
    Data Source: None
    Color: None
    Opacity: Grayed out
@@ -29,16 +31,19 @@ D. Fill in fields as follows:
    GPRINT Type: Normal
    Text Format: Total Amount
    Insert Hard Return: checked
+```
 E. Click "Create".
 
 F. New Graphs... Graph Templates
+```
    Create: Interface - Total Bandwidth Consumed
    "Create"
-
+```
 G. Graph Management... Interface - Total Bandwidth Consumed. Configure data sources:
+```
    Inbound Data Source: yourgatewayinterface* (traffic_in)
    Outbound Data Source: yourgatewayinterface (traffic_out)
-
+```
 H. Check Graphs.
 
 *On my Mikrotik router the factory settings name this "ether1-gateway".
