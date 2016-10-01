@@ -6,11 +6,11 @@ There are a lot of links on the Internet that purport to give a solution to a si
 
 After trying a couple of plugins and a recommended template I discovered that most unofficial plugins are incompatible with the latest version of Cacti that I have (currently the v0.8.8h for CentOS 7). They not only don't work, but they break some of the shipping features of Cacti core.
 
-After searching for days, I finally found one post that gave me a clue:
+Another few days of searching turned up one post that finally gave me a clue:
 
 http://serverfault.com/questions/359918/how-to-add-total-to-cacti-graph
 
-After reading it and then some experimentation, I came up with this recipe for my home network's Cacti installation, which pulls SNMP data from my Mikrotik router:
+Upon reading it and then some experimentation, I came up with this recipe for my home network's Cacti installation, which pulls SNMP data from my Mikrotik router:
 
 A. Graph Templates... check "Interface - Traffic (bits/sec, Total Bandwidth)" and then Duplicate.
 
