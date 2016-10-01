@@ -10,14 +10,12 @@ http://serverfault.com/questions/359918/how-to-add-total-to-cacti-graph
 
 After reading it and then some experimentation, I came up with this recipe:
 
-\1 Graph Templates... check "Interface - Traffic (bits/sec, Total Bandwidth)" and then Duplicate.
-\2 Edit template to rename:
-```   Name: Interface - Total Bandwidth Consumed
+A. Graph Templates... check "Interface - Traffic (bits/sec, Total Bandwidth)" and then Duplicate.
+B. Edit template to rename:
+   Name: Interface - Total Bandwidth Consumed
    Title: [host_description - Total Bandwidth Consumed
-```
-\3 Click "Add" on taskbar at top.
-\4 Fill in fields as follows:
-```
+C. Click "Add" on taskbar at top.
+D. Fill in fields as follows:
    Data Source: None
    Color: None
    Opacity: Grayed out
@@ -28,16 +26,13 @@ After reading it and then some experimentation, I came up with this recipe:
    GPRINT Type: Normal
    Text Format: Total Amount
    Insert Hard Return: checked
-```
-5. Click "Create".
-6. New Graphs... Graph Templates
-    Create: Interface - Total Bandwidth Consumed
-    "Create"
-7. Graph Management... Interface - Total Bandwidth Consumed. Configure data sources:
-```
+E. Click "Create".
+F. New Graphs... Graph Templates
+   Create: Interface - Total Bandwidth Consumed
+   "Create"
+G. Graph Management... Interface - Total Bandwidth Consumed. Configure data sources:
    Inbound Data Source: yourgatewayinterface* (traffic_in)
    Outbound Data Source: yourgatewayinterface (traffic_out)
-```
-8. Check Graphs.
+H. Check Graphs.
 
 *On my Mikrotik router the factory settings name this "ether1-gateway".
