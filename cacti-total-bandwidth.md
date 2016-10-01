@@ -4,7 +4,7 @@ October 1, 2016
 
 There are a lot of links on the Internet that purport to give a solution to a simple problem: Graphing total bandwidth consumed in [Cacti](http://www.cacti.net/). The problem is that most of those links are to solutions that are either: outdated, too clever by half or simply incomprehensible due to their cryptic nature.
 
-After trying a couple of plugins and a recommended template I discovered that most unofficial plugins are incompatible with the latest version of Cacti that I have (currently v0.88). They not only don't work, but they break some of the shipping features of Cacti core.
+After trying a couple of plugins and a recommended template I discovered that most unofficial plugins are incompatible with the latest version of Cacti that I have (currently the v0.8.8h for CentOS 7). They not only don't work, but they break some of the shipping features of Cacti core.
 
 After searching for days, I finally found one post that gave me a clue:
 
