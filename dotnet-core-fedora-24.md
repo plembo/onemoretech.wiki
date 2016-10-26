@@ -22,7 +22,7 @@ http://rpm.pbone.net/index.php3/stat/4/idpl/31841829/dir/fedora_23/com/libicu-54
 Unpack the downloaded rpm using rpm2cpio:
 
 ```
-rpm2cpio libicu-54.1-5.fc23.x86_64.rpm | cpio -idmv
+[me@mine tmp]$ rpm2cpio libicu-54.1-5.fc23.x86_64.rpm | cpio -idmv
 ```
 
 Drill down into usr/lib64 and copy the libicu-54 files found there to /usr/lib64 on the target machine.
@@ -45,7 +45,7 @@ Configuring...
 A command is running to initially populate your local package cache, to improve restore speed and enable offline access. This command will take up to a minute to complete and will only happen once.
 Decompressing 100% 2316 ms
 Expanding 100% 4114 ms
-Created new C# project in /home/philip/projects/hwapp.
+Created new C# project in /home/me/tmp/hwapp.
 [me@mine hwapp]$ 
 ```
 
