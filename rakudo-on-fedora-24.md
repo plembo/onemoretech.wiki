@@ -1,5 +1,7 @@
 #Rakudo Star (Perl 6) on Fedora 24
 
+October 25, 2016
+
 Inspired by [this](https://developers.slashdot.org/story/16/07/14/1349207/the-slashdot-interview-with-larry-wall) interview with Larry Wall, I've decided to get started with Perl 6.
 
 ```
