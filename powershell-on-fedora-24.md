@@ -50,3 +50,13 @@ Contents of shell script:
 LD_LIBRARY_PATH=/opt/microsoft/powershell/lib /usr/bin/powershell
 ```
 
+Here's the prompt:
+
+```bash
+[me@mine ~]$ powershell
+PowerShell 
+Copyright (C) 2016 Microsoft Corporation. All rights reserved.
+
+PS /home/me>
+```
+
