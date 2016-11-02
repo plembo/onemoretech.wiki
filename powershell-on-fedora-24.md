@@ -16,9 +16,9 @@ dnf install icu lldb lldb-devel lttng-tools lttng-ust
 
 Download these necessary obsolete packages from Fedora 17 and 19:
 
-http://archives.fedoraproject.org/pub/archive/fedora/linux/releases/17/Everything/x86_64/os/Packages/o/openssl-1.0.0i-1.fc17.x86_64.rpm
+[penssl-1.0.0i-1.fc17.x86_64.rpm](http://archives.fedoraproject.org/pub/archive/fedora/linux/releases/17/Everything/x86_64/os/Packages/o/openssl-1.0.0i-1.fc17.x86_64.rpm)
 
-http://archives.fedoraproject.org/pub/archive/fedora/linux/releases/19/Everything/x86_64/os/Packages/l/libicu-50.1.2-5.fc19.x86_64.rpm
+[libicu-50.1.2-5.fc19.x86_64.rpm](http://archives.fedoraproject.org/pub/archive/fedora/linux/releases/19/Everything/x86_64/os/Packages/l/libicu-50.1.2-5.fc19.x86_64.rpm)
 
 Install the Microsoft package with deps turned off:
 
