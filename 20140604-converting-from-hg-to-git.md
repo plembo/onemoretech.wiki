@@ -23,19 +23,22 @@ The former is for my Mercurial repositories, the latter for git. Here are the st
 1\. Create temporary git repo.
 
 ```
-$ cd ~/source/git $ git init --bare lemboscripts.git
+$ cd ~/source/git
+$ git init --bare lemboscripts.git
 ```
 
 2\. Push your existing Mercurial repo into this new git repo.
 
 ```
-$ cd ~/source/hg/lemboscripts $ hg push ~/source/git/lemboscripts.git
+$ cd ~/source/hg/lemboscripts
+$ hg push ~/source/git/lemboscripts.git
 ``` 
 
 3\. Now clone to a fresh repository.
 
 ```
-$ cd ~/source/git $ git clone lemboscripts.git lemboscripts
+$ cd ~/source/git
+$ git clone lemboscripts.git lemboscripts
 ```
 
 4\. Verify everything worked by doing a "git status" and then "git log" to see the history.
