@@ -40,7 +40,8 @@ $ cd ~/source/git $ git clone lemboscripts.git lemboscripts
 4\. Verify everything worked by doing a "git status" and then "git log" to see the history.
 
 ```
-$ git log commit 93280e90158e905886ee330c3025a2c124142b5f
+$ git log
+commit 93280e90158e905886ee330c3025a2c124142b5f
 Author: Phil Lembo <philipATlembobrothers.com>
 Date: Sun May 18 10:03:27 2014 -0400
 Scripts used in installing & running Fedora 20 on the Acer C720.
