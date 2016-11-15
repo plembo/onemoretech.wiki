@@ -25,6 +25,7 @@ The former is for my Mercurial repositories, the latter for git. Here are the st
 ```
 $ cd ~/source/git $ git init --bare lemboscripts.git
 ```
+
 2\. Push your existing Mercurial repo into this new git repo.
 
 ```
