@@ -24,7 +24,9 @@ Here are some others for checking the strength of your pass phrases:
 
 [Password Strength Tester](http://rumkin.com/tools/password/passchk.php)
 
-[Secure Password Check](https://blog.kaspersky.com/password-check/) from [Kaspersky Labs](https://www.kaspersky.com). 
+[Secure Password Check](https://blog.kaspersky.com/password-check/) from [Kaspersky Labs](https://www.kaspersky.com) 
+
+(the test algorithm used seems to favor the use of special characters over string length and syntactical dissonence) 
 
 Finally, inspired by the famous [XKCD](http://xkcd.com) comic strip [on strong passwords](http://xkcd.com/936/):
 
