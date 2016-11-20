@@ -20,6 +20,8 @@ While the Diceware system is probably the best available, here's a little app to
 
 > If you set Words to 2 and check Upper case, the results are excellent candidates for codenames for operational missions, for example, "LAMENTED BIGMOUTH", "CHROMIC TATTOO", "DRIZZLE INNUENDO", and "DRIBBLE HUMILITY". 
 
+After some experimentation I found that setting this particular generator to at least three words resulted in greater entropy than those with only two.
+
 Here are some others for checking the strength of your pass phrases:
 
 [Password Strength Tester](http://rumkin.com/tools/password/passchk.php)
