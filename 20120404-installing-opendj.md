@@ -28,7 +28,11 @@ Note that because OpenDJ is a Java application it cannot be started as a non-pri
 
 ### Preparation
 
-Create auxiliary directories: /data/install/opendj OpenDJ version 2.6.0 works with either Java 1.6 or 1.7, but 1.7 is recommended. The standard RHEL OpenJDK is preferred. Version 1.7 is not set as the default java by default on RHEL 6. You must use "/sbin/alternatives --configure" to do this. Check that "$JAVA_HOME/bin/java -version" returns the correct version and platform. Create application group and user opendj as root: 
+Create auxiliary directory for the download: /data/install/opendj.
+
+OpenDJ version 2.6.0 works with either Java 1.6 or 1.7, but 1.7 is recommended. The standard RHEL OpenJDK is preferred. Version 1.7 is not set as the default java by default on RHEL 6. You must use "/sbin/alternatives --configure" to do this. Check that "$JAVA_HOME/bin/java -version" returns the correct version and platform.
+
+Create application group and user opendj as root: 
     
     
     groupadd -g 2017 opendj
@@ -43,7 +47,6 @@ Create auxiliary directories: /data/install/opendj OpenDJ version 2.6.0 works wi
     
 
 Create directory structure for application: 
-    
     
     /opt/opendj
 
