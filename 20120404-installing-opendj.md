@@ -12,11 +12,19 @@ post_type: post
 
 # Installing OpenDJ
 
-This is a brief article on how [OpenDJ](http://opendj.forgerock.org) gets installed around here.  NOTE: The order of operations described below IS significant. 
+This is a brief article on how [OpenDJ](http://opendj.forgerock.org) gets installed around here.
+
+NOTE: The order of operations described below IS significant. 
 
 ### Introduction
 
-NOTE: Latest version of OpenDJ available is OpenDJ 2.6.0. It incorporates many bug fixes and improvements that are highly recommended. This page will document a standard build of the [OpenDJ](http://opendj.forgerock.org) LDAP directory server on Red Hat Enterprise Linux (RHEL) 6. This procedure was developed from material contained in the [OpenDJ Installation Guide](http://opendj.forgerock.org/doc/install-guide/index.html). Standard practice for most organizations is to run directory servers on port 389. This practice will be followed below with a twist: the server itself will run as a non-root user on ports above 1000, but the local server firewall (in Linux, iptables) will be used to redirect traffic coming in on standard ports 389 {for LDAP) and 636 (for LDAPS, or LDAP over SSL). Read about how to set that up [here](http://onemoretech.wordpress.com/2013/02/27/using-iptables-to-redirect-ldap-ports/). Standard file system layouts are specified below. These should be followed to avoid the necessity of customizing maintenance scripts (and documented procedures) to accommodate serendipitous installations. Use of the volume name "/opt/" is for illustrative purposes only. For example, you could substitute "/u01/" if your shop is married to that convention. Note that because OpenDJ is a Java application it cannot be started as a non-privileged user if it is to listen on the standard LDAP/LDAPS ports 389/636. To run on ports lower than 1000, it must be owned by, and run as, root. The trick of using port redirection referred to above is used to get around this limitation. The steps described here must be performed on all nodes unless otherwise noted. 
+NOTE: Latest version of OpenDJ available is OpenDJ 2.6.0. It incorporates many bug fixes and improvements that are highly recommended. This page will document a standard build of the [OpenDJ](http://opendj.forgerock.org) LDAP directory server on Red Hat Enterprise Linux (RHEL) 6. This procedure was developed from material contained in the [OpenDJ Installation Guide](http://opendj.forgerock.org/doc/install-guide/index.html).
+
+Standard practice for most organizations is to run directory servers on port 389. This practice will be followed below with a twist: the server itself will run as a non-root user on ports above 1000, but the local server firewall (in Linux, iptables) will be used to redirect traffic coming in on standard ports 389 {for LDAP) and 636 (for LDAPS, or LDAP over SSL). Read about how to set that up [here](http://onemoretech.wordpress.com/2013/02/27/using-iptables-to-redirect-ldap-ports/).
+
+File system layouts are also specified below. These should be followed to avoid the necessity of customizing maintenance scripts (and documented procedures) to accommodate serendipitous installations. Use of the volume name "/opt/" is for illustrative purposes only. For example, you could substitute "/u01/" if your shop is married to that convention.
+
+Note that because OpenDJ is a Java application it cannot be started as a non-privileged user if it is to listen on the standard LDAP/LDAPS ports 389/636. To run on ports lower than 1000, it must be owned by, and run as, root. The trick of using port redirection referred to above is used to get around this limitation. The steps described here must be performed on all nodes unless otherwise noted. 
 
 ### Preparation
 
