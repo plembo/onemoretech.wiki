@@ -60,3 +60,4 @@ Copyright (C) 2016 Microsoft Corporation. All rights reserved.
 PS /home/me>
 ```
 
+Copyright 2004-2016 Philip Lembo
