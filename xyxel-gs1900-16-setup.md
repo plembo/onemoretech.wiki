@@ -1,4 +1,4 @@
-#Setting up the Xytel GS1900-16
+#Setting up the Xyxel GS1900-16
 
 October 27, 2016
 
@@ -139,3 +139,5 @@ Repeat for cert.
 Then mv .new files over originals.
 
 Could not interactively disable https, so I rebooted switch.
+
+Copyright 2004-2016 Philip Lembo
