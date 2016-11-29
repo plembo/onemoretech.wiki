@@ -20,3 +20,9 @@ filter add chain=forward action=drop connection-state=new connection-nat-state=!
 ```
 
 Pretty much how my unit shipped back when I got it around a year ago.
+
+See [Manual:Default Configurations](http://wiki.mikrotik.com/wiki/Manual:Default_Configurations#Firewall.2C_NAT_and_MAC_server) for more RouterBoard defaults.
+
+I like the simplicity and straightforward nature of this rule set. I've added a few of my own rules to allow for VPN connections and to wall off my main network from my wifi guests.
+
+There's a good discussion in the Mikrotik forum about these default rules [here](http://forum.mikrotik.com/viewtopic.php?t=87489). I'll note in passing that the guy from New Zealand reminds me of the people on the OpenLDAP lists who really ruined the whole helpful community thing for me.
