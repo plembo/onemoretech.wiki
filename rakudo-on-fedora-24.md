@@ -58,3 +58,5 @@ Installed:
 Complete!
 [me@mine ~]$ 
 ```
+
+Copyright 2004-2016 Philip Lembo
