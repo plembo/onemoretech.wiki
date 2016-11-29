@@ -34,7 +34,7 @@ Finally, inspired by the famous [XKCD](http://xkcd.com) comic strip [on strong p
 
 [XKPassword - Secure Memorable Passwords](https://xkpasswd.net/s/)
 
-Personally, I never worried about NSA agents reading my mail or even them having access to my financial accounts. What I worry about is my data walking out of one of their secure facilities and being put on the open market, or being exposed to attack by 3rd parties via one of the many vulnerabilities they've created to gain access to everyone's data. So using strong passwords, correction, pass phrases, is now an essential part of life for me.
+Personally, I never worried about NSA agents reading my mail or even them having access to my financial accounts. What I worry about is my data walking out of one of their secure facilities and being put on the open market, or being exposed to attack by 3rd parties via one of the many vulnerabilities the NSA has created to gain access to everyone's data. So using strong passwords, correction, pass phrases, is now an essential part of life for me.
 
 Using a password manager like the free and open source [Password Safe](http://passwordsafe.sourceforge.net/) can make this easier to do, but the advice given in the cited article is actually some of the best I've seen. I encourage everyone who reads this to sit down and make a study of it (even to the point of watching the Khan Academy video it links). The dangers that mass surveillance presents to law abiding citizens is real, but they can be addressed with some minimal effort.
 
