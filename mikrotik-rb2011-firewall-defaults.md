@@ -26,3 +26,5 @@ See [Manual:Default Configurations](http://wiki.mikrotik.com/wiki/Manual:Default
 I like the simplicity and straightforward nature of this rule set. I've added a few of my own rules to allow for VPN connections and to wall off my main network from my wifi guests.
 
 There's a good discussion in the Mikrotik forum about the default rules [here](http://forum.mikrotik.com/viewtopic.php?t=87489). I'll note in passing that the guy from New Zealand reminds me of those on the OpenLDAP lists who really ruined the whole helpful community thing for me.
+
+Copyright 2004-2016 Philip Lembo
