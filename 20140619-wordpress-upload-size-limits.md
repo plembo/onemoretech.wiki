@@ -18,7 +18,7 @@ That 2M is actually turns out to be less something less than a full 2M due to th
 
 To increase that limit you have to of course go into the WordPress admin dashboard (for multisite instances this would be the Network Admin dash) and increase the value under General (or for multisite, Network) Settings across from "Max upload file size". For example, for roughly 32M you'd enter 32000 KB.
 
-Once that's done you'll probably also need to modify two settings in the server's /etc/php.ini and a reload (using the command "service reload httpd", rather than a complete restart) the web server. The two parameters to modify in php.ini are max_post_size and upload_max_filesize, usually expressed in megabytes.
+Once that's done you'll probably also need to modify two settings in the server's /etc/php.ini and do a reload of (using the command "service reload httpd", rather than a complete restart) the web server configuration. The two parameters to modify in php.ini are max_post_size and upload_max_filesize, usually expressed in megabytes.
 
 So:
 
