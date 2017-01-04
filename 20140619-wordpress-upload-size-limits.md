@@ -14,7 +14,7 @@ post_type: post
 
 Out of the box, WordPress limits uploads (like media files) to no more than 2M. This limit can also be affected by a couple of parameters in /etc/php.ini as well. Details follow.
 
-That 2M is actually turns out to be less something less than a full 2M due to the math around file size calculations. The following discussion presupposes an enterprise environment where the infrastructure team (quite rightly) has not turned complete control over the web server to the WordPress admins.
+That 2M is actually turns out to be less something less than a full 2M due to the math around file size calculations (there are just 8 bits to a byte, not 10). The following discussion presupposes an enterprise environment where the infrastructure team (quite rightly) has not turned complete control over the web server to the WordPress admins.
 
 To increase that limit you have to of course go into the WordPress admin dashboard (for multisite instances this would be the Network Admin dash) and increase the value under General (or for multisite, Network) Settings across from "Max upload file size". For example, for roughly 32M you'd enter 32000 KB.
 
