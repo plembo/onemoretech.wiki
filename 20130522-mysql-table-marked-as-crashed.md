@@ -38,6 +38,14 @@ If it is, then you can run repair against that table alone:
     repair table wp_options;
     
 
-Then run "check table" again to confirm it is fixed. Google returned a ton of hits on the query "wp_options is marked as crashed and should be repaired", but I immediately set aside all the ones that sent you to [phpMyAdmin](http://www.phpmyadmin.net) because... life is just too short. Here are some posts that provided the right stuff: [Unexpected WordPress Database Table Error](http://www.hongkiat.com/blog/wordpress-database-table-error-fix/) [Mysqlcheck: Quick guide for Sys admins](http://www.serveridol.com/2012/02/03/mysqldump-error-1194-table-jos_joomlawatch_uri-is-marked-as-crashed-and-should-be-repaired-when-dumping-table-db_table-at-row/) [How To Repair Corrupted MySQL Tables Using myisamcheck](http://www.thegeekstuff.com/2008/09/how-to-repair-corrupted-mysql-tables-using-myisamchk/) All the above articles do a good job of providing a way to verify the problem and a means of fixing it.
+Then run "check table" again to confirm it is fixed. Google returned a ton of hits on the query "wp_options is marked as crashed and should be repaired", but I immediately set aside all the ones that sent you to [phpMyAdmin](http://www.phpmyadmin.net) because... life is just too short. Here are some posts that provided the right stuff:
+
+[Unexpected WordPress Database Table Error](http://www.hongkiat.com/blog/wordpress-database-table-error-fix/)
+
+[Mysqlcheck: Quick guide for Sys admins](http://www.serveridol.com/2012/02/03/mysqldump-error-1194-table-jos_joomlawatch_uri-is-marked-as-crashed-and-should-be-repaired-when-dumping-table-db_table-at-row/)
+
+[How To Repair Corrupted MySQL Tables Using myisamcheck](http://www.thegeekstuff.com/2008/09/how-to-repair-corrupted-mysql-tables-using-myisamchk/)
+
+All the above articles do a good job of providing a way to verify the problem and a means of fixing it.
 
 Copyright 2004-2016 Philip Lembo
