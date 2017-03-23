@@ -20,7 +20,7 @@ Given the amount of time it can take to get DNS records added, modified or remov
 
 ### Basic Concept
 
-All Unix and Windows hosts resolve friendly host names to IP addresses by first reading their hosts file and if no answer is found there, then performing a DNS lookup. As a result a new host name that is not yet in DNS can be made resolvable by modifying that hosts file to add the new value there. Finding the name requested, the system will never be the wiser that the name is not in DNS.
+All Unix and Windows hosts resolve friendly host names to IP addresses by first reading their hosts file, and if no answer is found there, then performing a DNS lookup. As a result a new host name that is not yet in DNS can be made resolvable by modifying that hosts file to add the new value there. Finding the name requested, the system will never be the wiser that the name is not in DNS.
 
 In many cases getting this to work correctly requires that the change be made both on the target server and the client, so that both are "talking the same language" when it comes to what name resolves to which IP. For example, if you need to resolve a web site named ourtestweb.example.com to the IP address for server host111.example.com before a CNAME for this is created in DNS, you can modify the server and client hosts files to add it, thus:
 
