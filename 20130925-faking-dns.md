@@ -43,7 +43,7 @@ Because DNS is being bypassed as the result of using a modified hosts file all a
 
 ### On the Server
 
-Modifying the hosts file on Unix server requires root access. The file to be modified is:
+Modifying the hosts file on a Unix server requires root (or sudo root) access. The file to be modified is:
 
 ```
 /etc/hosts
