@@ -74,7 +74,7 @@ The hosts file is located in the same place on Windows 7 as on Windows XP, but i
 
 This can be handled by
 
-(a) right-clicking on the icon for Notepad under the "All Programs... Accessories" menu and selecting "Run As Administrator";
+(a) right-clicking on the icon for Notepad under the "All Programs... Accessories" menu, selecting "Run As Administrator"; and
 
 (b) then selecting "File... Open" and typing in the full path to the host file, 
 ```
