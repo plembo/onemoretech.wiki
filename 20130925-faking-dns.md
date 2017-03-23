@@ -53,7 +53,7 @@ Modifying the hosts file on a Unix server requires root (or sudo root) access. T
 
 #### Windows XP
 
-On Windows XP you need to be in the local Administrators group to modify the hosts file, which is found here:
+On Windows you need to be in the local Administrators group to modify the hosts file, which on Windows XP can be edited directly with any text editor. That file is found here:
 
 ```
 c:\windows\system32\drivers\etc\hosts
