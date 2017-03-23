@@ -80,6 +80,6 @@ This can be handled by
 ```
 C:\windows\system32\drivers\etc\hosts
 ```
-in the "File Name" window (do not try to navigate to it using the graphical file browser).
+in the "File Name" window (do not try to navigate to it using the graphical file browser, which can't see it).
 
 Copyright 2004-2016 Philip Lembo
