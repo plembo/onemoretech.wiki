@@ -78,7 +78,7 @@ This can be handled by
 
 (b) then selecting "File... Open" and typing in the full path to the host file, 
 ```
-"C:\windows\system32\drivers\etc\hosts"
+C:\windows\system32\drivers\etc\hosts
 ```
 in the "File Name" window (do not try to navigate to it using the graphical file browser).
 
