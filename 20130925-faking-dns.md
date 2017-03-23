@@ -31,7 +31,8 @@ In many cases getting this to work correctly requires that the change be made bo
 In cases where a new A record is to be added you would simply list the new IP with the new name, thus:
 
 ```
-192.168.11.200 host111.example.com host111 192.168.11.222 ourtestweb.example.com
+192.168.11.200 host111.example.com host111
+192.168.11.222 ourtestweb.example.com
 ```
 
 Because DNS is being bypassed as the result of using a modified hosts file all aliases (CNAMEs) for the host should be included, not just the one you're immediately interested in. In the example given above the host also has ourtestweb.example.com as an additional alias. To accommodate that the hosts entry would need to look like this:
