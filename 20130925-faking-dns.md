@@ -42,7 +42,11 @@ Because DNS is being bypassed as the result of using a modified hosts file all a
 
 ### On the Server
 
-Modifying the hosts file on Unix server requires root access. The file to be modified is: [code language="bash" gutter="false"] /etc/hosts [/code] 
+Modifying the hosts file on Unix server requires root access. The file to be modified is:
+
+```
+/etc/hosts
+```
 
 ### On the Client
 
@@ -68,6 +72,14 @@ The hosts file is located in the same place on Windows 7 as on Windows XP, but i
 
 (2) It can only be modifed if the text editor being used has been Run As Administrator.
 
-This can be handled by right-clicking on the icon for Notepad under the "All Programs... Accessories" menu and selecting "Run As Administrator", and then selecting "File... Open" and typing in the full path to the host file, "C:\windows\system32\drivers\etc\hosts", in the "File Name" window (do not try to navigate to it using the graphical file browser).
+This can be handled by
+
+(a) right-clicking on the icon for Notepad under the "All Programs... Accessories" menu and selecting "Run As Administrator";
+
+(b) then selecting "File... Open" and typing in the full path to the host file, 
+```
+"C:\windows\system32\drivers\etc\hosts"
+```
+in the "File Name" window (do not try to navigate to it using the graphical file browser).
 
 Copyright 2004-2016 Philip Lembo
