@@ -15,9 +15,8 @@ post_type: post
 
 This is my public key:
     
-    
+``    
 -----BEGIN PGP PUBLIC KEY BLOCK-----
-
 mQENBFkd45EBCADEL7qh/BTL3IjjBuZX1orf5J8QnCYbqFN63/z8YSUxPN1vfao0
 +ZU9xKEbkfdbNZl7GfMz5wyOr8tXU13orbaaoL9ZbPTCG/B9fy1BFgo3d/5JExd2
 x7gveSCVpAEBPFpTaDjPjSZEdXAUCqYLEBLLDipGNZKxkbWZYLeDzOoBbL8P9Mob
@@ -44,8 +43,7 @@ GcfwPCru+wc+VdMur+SSMrm2o7Lo2bgmq2YHki6F51qHSb9/Zp3qkJK1wyb0EvNW
 QIczIoSkOWaZmq4vfi7rD0IvNTerjM8CXxr6z9n8tHX9QoBopv1NUZ3jBM3Yl/xM
 sLBxNFqzEt+lmYLdPVM5JfvWMz2t4oWQwSrkQYA8rvyGXI04+Pu81a7psw==
 =/yHz
-
 -----END PGP PUBLIC KEY BLOCK-----
-
+``
 
 Copyright 2004-2017 Philip Lembo
