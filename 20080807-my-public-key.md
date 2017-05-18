@@ -16,8 +16,7 @@ post_type: post
 This is my public key:
     
     
-    -----BEGIN PGP PUBLIC KEY BLOCK-----
-
+-----BEGIN PGP PUBLIC KEY BLOCK-----
 mQENBFkd45EBCADEL7qh/BTL3IjjBuZX1orf5J8QnCYbqFN63/z8YSUxPN1vfao0
 +ZU9xKEbkfdbNZl7GfMz5wyOr8tXU13orbaaoL9ZbPTCG/B9fy1BFgo3d/5JExd2
 x7gveSCVpAEBPFpTaDjPjSZEdXAUCqYLEBLLDipGNZKxkbWZYLeDzOoBbL8P9Mob
