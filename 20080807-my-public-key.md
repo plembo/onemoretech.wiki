@@ -15,7 +15,7 @@ post_type: post
 
 This is my public key:
     
-  
+```  
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
 mQENBFkd45EBCADEL7qh/BTL3IjjBuZX1orf5J8QnCYbqFN63/z8YSUxPN1vfao0
@@ -46,6 +46,6 @@ sLBxNFqzEt+lmYLdPVM5JfvWMz2t4oWQwSrkQYA8rvyGXI04+Pu81a7psw==
 =/yHz
 
 -----END PGP PUBLIC KEY BLOCK-----
-
+```
 
 Copyright 2004-2017 Philip Lembo
