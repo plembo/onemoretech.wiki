@@ -4,7 +4,4 @@ Content substantially (i.e. imperfectly) converted to markdown from the now defu
 
 I now "blog" over on [Google+](https://plus.google.com). Take a look at my [onemoretech](https://plus.google.com/collection/01kx0) collection.
 
-My other project repositories can be found over on
-[GitLab](https://gitlab.com/plembo).
-
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2017 Philip Lembo
