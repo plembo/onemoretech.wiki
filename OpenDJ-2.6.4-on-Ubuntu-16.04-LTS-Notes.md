@@ -4,7 +4,10 @@ My current practice is to create an opendj user and group with a home directory 
 
 ```
 groupadd -g 1017 opendj
-useradd -g opendj -u 1017 -c "OpenDJ Server" -d /opt/opendj opendj
+useradd -g opendj -u 1017 -c "OpenDJ Server" -d /opt/opendj -m opendj
+unzip OpenDJ-2.6.4.zip
+cd opendj
+mv * /opt/opendj/
 ```
 I _never_ run OpenDJ as root. Anyone who has ever had to fight off a remote exploit knows why.
 
