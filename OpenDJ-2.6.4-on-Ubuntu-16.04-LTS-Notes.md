@@ -39,7 +39,7 @@ To integrate this script properly on Ubuntu, you need to insert the following ju
 
 Before going further, shut down OpenDJ using the "stop-ds" command.
 
-Once that's done you should issue to "update-rc.d opendj" and "systemctl enable opendj", and then use systemctl to start the server back up.
+Once that's done you should issue to "update-rc.d opendj defaults" and "systemctl enable opendj", and then use systemctl to start the server back up.
 
 One final step is to modify the ufw "before" rules to redirect ports 389 and 636 to OpenDJ's ports 1389 and 1636. Java software daemons running as a non-root user on Linux normally can't use ports below 1000. That's an artifact of the bad old days on Unix. That's why OpenDJ sets up on ports 1389 and 1636 by default on Linux when you install as a non-root user.
 
