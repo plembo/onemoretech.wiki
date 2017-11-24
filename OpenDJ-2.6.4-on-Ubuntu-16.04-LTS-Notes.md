@@ -1,4 +1,4 @@
-OpenDJ 2.6.4 "Community Edition" sets up on Ubuntu 16.04 LTS about the same as the zip distribution does on RHEL/CentOS/Fedora (the Community Edition binaries currently only come in zip format). There are a couple of tweaks I had to make to the init script and ufw (Uncomplicated FireWall) rules.
+OpenDJ 2.6.4 [Community Edition](https://forgerock.github.io/opendj-community-edition/) sets up on Ubuntu 16.04 LTS about the same as the zip distribution does on RHEL/CentOS/Fedora (the Community Edition binaries currently only come in zip format). There are a couple of tweaks I had to make to the init script and ufw (Uncomplicated FireWall) rules.
 
 My current practice is to create an opendj user and group with a home directory of /opt/opendj, and then to unzip the OpenDJ distribution into that home directory:
 
