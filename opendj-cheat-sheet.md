@@ -20,7 +20,7 @@ The examples below are all done at the command line. Many of the configuration c
 
 When setting up a new OpenDJ server I usually create a system opendj user and group to own the instance. Unfortunately, as a pure Java app OpenDJ has to be run as root in order to listen on standard LDAP ports 389 and 636 (LDAPS). I get around this by using the server's own firewall to redirect traffic coming in over ports 389 and 636 to ports above 1000 on my server (usually ports 1389 and 1636).
 
-See my [Using iptables to redirect LDAP ports](http://onemoretech.wordpress.com/2013/02/27/using-iptables-to-redirect-ldap-ports/) for a way to avoid running OpenDJ as root while still serving up access over port 389 and 636.
+See my [Using iptables to redirect LDAP ports](https://github.com/plembo/onemoretech/wiki/20130227-using-iptables-to-redirect-ldap-ports) for a way to avoid running OpenDJ as root while still serving up access over port 389 and 636.
 
 ```
 [root@test1 opendj]# pwd
