@@ -53,10 +53,12 @@ The workaround to allow clients access to the server over the standard LDAP port
 # PREROUTING for OpenDJ Directory
 *nat
 :PREROUTING ACCEPT [0:0]
--A PREROUTING -p tcp --dport 636 -j REDIRECT --to-port 1636
--A PREROUTING -p tcp --dport 389 -j REDIRECT --to-port 1389
+-A PREROUTING -p tcp -d 10.2.0.12 --dport 636 -j REDIRECT --to-port 1636
+-A PREROUTING -p tcp -d 10.2.0.12 -dport 389 -j REDIRECT --to-port 1389
 COMMIT
 
 # Don't delete these required lines, otherwise there will be errors
 ```
+Note that the LDAP server (destination) IP is being specified to confine prerouting to that specific host (in case you're running bridged virtual machines or containers on the same machine).
+
 Restart ufw after saving your changes to these files.
