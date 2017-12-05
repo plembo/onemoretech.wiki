@@ -1,16 +1,4 @@
-title: DSEE 7 Cheat Sheet
-link: https://onemoretech.wordpress.com/2010/05/22/dsee-7-cheat-sheet/
-author: lembobro
-description: 
-post_id: 157
 created: 2010/05/22 20:35:47
-created_gmt: 2010/05/22 20:35:47
-comment_status: open
-post_name: dsee-7-cheat-sheet
-status: publish
-post_type: post
-
-# DSEE 7 Cheat Sheet
 
 This is a short (recently updated) list of commands commonly used in administering DSEE 7 (Oracle Directory Server Enterprise Edition version 7). Note: The links to Sun (now Oracle) documentation cited below are subject to change at the whim of the vendor, so please don't be upset with me if they wind up dead-ending at some point. Right now you should find it [here](http://download.oracle.com/docs/cd/E19656-01/index.html). Here are the commands to get help on the two major utilities described below: 
     
