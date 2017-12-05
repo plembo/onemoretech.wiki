@@ -30,7 +30,7 @@ The wallet path is a path to the directory that the wallet files are stored in. 
 
 **Exporting certificates from a wallet**
     
-    orapki wallet export -wallet [wallet path] 
+    orapki wallet export -wallet [wallet path] \
     -dn [dn of cert] -cert [filename for cert]
 
 This is to export a particular certificate from the database, usually used for migrating things to another place. The cert dn can be found by running the display command given above, the filename is really up to the user. The dn for the cert will be something like: 
@@ -39,31 +39,31 @@ This is to export a particular certificate from the database, usually used for m
 
 Make sure to surround it in single quotes and to escape any commas in the data. 
       
-    orapki wallet export -wallet $OH/conf/ssl_wallet 
-    -dn 'CN=dev.example.com,O=Snakeoil Sales, Inc,L=Melville,ST=New York,C=US' 
+    orapki wallet export -wallet $OH/conf/ssl_wallet \
+    -dn 'CN=dev.example.com,O=Snakeoil Sales, Inc,L=Melville,ST=New York,C=US' \
     -cert $OH/conf/dev.example.com.crt
 
 **Creating a cert request**
 (Be sure you import the root CA and any intermediate CA certs for the Certificate Authority that will be signing your cert request _before_ creating a request.) This is really a two-step process. First you "add" the certificate request to the wallet: 
     
-    orapki wallet add -wallet [wallet path] 
+    orapki wallet add -wallet [wallet path] \
     -dn [dn for cert] -keySize [either 512, 1024 or 2048]
 
 The dn and key size will depend on your CA (Certificate Authority) requirements. Once you've done this, you export the request so it can be signed: 
     
-    orapki wallet export -wallet [wallet path] 
+    orapki wallet export -wallet [wallet path] \
     -dn [dn for cert] -request [filename for req]
 
 **Importing a CA cert**
     
-    orapki wallet add -wallet [wallet path] 
+    orapki wallet add -wallet [wallet path] \
     -trusted_cert -cert [full path for cert file]
 
 These are called "trusted certs" in Oracle-speak. In other words, genuine, CA root and intermediate certificates. Be sure to include all certs required for the certificate chain to be complete (e.g. both root and intermediate certs for CAs like Verisign that require both) _in order of precedence. That means: import the root cert first, and then any intermediates.
 
 **Importing a server cert**
     
-    orapki wallet add -wallet [wallet path] 
+    orapki wallet add -wallet [wallet path] \
     -user_cert -cert [full path for cert file]
 
 Server certs (the ones named for the web site or server you are trying to serve up SSL for) are considered "user certs" by Oracle. These need to be signed by a trusted CA. Be sure to import the associated trusted certs for the certificate chain (see above) before importing your server cert to avoid certificate chain errors.
@@ -71,7 +71,7 @@ Server certs (the ones named for the web site or server you are trying to serve 
 **Create a new wallet with auto login**
     
     
-    orapki wallet create -wallet [wallet path] 
+    orapki wallet create -wallet [wallet path] \
     -auto_login
 
 This creates a wallet with auto login enabled, or auto login enables an existing wallet. Leaving off the "-auto_login" will create a wallet that requires a password each time it is opened. Newer versions of orapki offer an "auto_login_only" switch. If yours has this, use it. Happiness is only being prompted for passwords when absolutely necessary. 
@@ -79,7 +79,7 @@ This creates a wallet with auto login enabled, or auto login enables an existing
 **Change wallet password**
     
     
-    orapki wallet change_pwd -wallet [wallet path]
+    orapki wallet change_pwd -wallet [wallet path] \
     -oldpwd [old pass] -newpwd [new pass]
     
 
