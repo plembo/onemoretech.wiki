@@ -1,16 +1,4 @@
-title: OpenAM Cheat Sheet
-link: https://onemoretech.wordpress.com/2012/07/30/openam-cheat-sheet/
-author: lembobro
-description: 
-post_id: 2522
 created: 2012/07/30 14:16:01
-created_gmt: 2012/07/30 18:16:01
-comment_status: closed
-post_name: openam-cheat-sheet
-status: publish
-post_type: post
-
-# OpenAM Cheat Sheet
 
 Just a modest list of ssoadm (the command line tool for [OpenAM](http://openam.forgerock.org) administration). Note: As with other cheat sheets, this one remains a perpetual work in progress.  The ssoadm command is extremely useful. It should be installed with every OpenAM depoyment. 
 
