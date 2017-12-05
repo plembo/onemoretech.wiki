@@ -1,18 +1,10 @@
-title: SysVinit to systemctl cheat sheet
-link: https://onemoretech.wordpress.com/2013/03/10/sysvinit-to-systemctl-cheat-sheet/
-author: phil2nc
-description: 
-post_id: 4469
 created: 2013/03/10 15:34:17
-created_gmt: 2013/03/10 19:34:17
-comment_status: closed
-post_name: sysvinit-to-systemctl-cheat-sheet
-status: publish
-post_type: post
 
-# SysVinit to systemctl cheat sheet
+The [SysVinit to Systemd Cheat sheet](http://fedoraproject.org/wiki/SysVinit_to_Systemd_Cheatsheet) actually comes from our friends over at the [Fedora Project](http://fedoraproject.org) as a way to ease transition from what was to what is in the world of controlling system services on Linux.
 
-The [SysVinit to Systemd Cheat sheet](http://fedoraproject.org/wiki/SysVinit_to_Systemd_Cheatsheet) actually comes from our friends over at the [Fedora Project](http://fedoraproject.org) as a way to ease transition from what was to what is in the world of controlling system services on Linux.  One thing that people need to keep in mind is that System V init scripts aren't going away any time soon. For most 3rd party software they'll remain de rigour until vendors have squeezed the very last ounce of profit from their existing offerings. In the case of open source projects the wait for systemctl versions of init scripts will probably be longer, just because. That's not a real problem as long as administrators keep in mind that they actually should still run "chkconfig --list" to determine what legacy scripts may still need to be factored in. Here's the meat of the Fedora cheat sheet, with the httpd service substituted for the mythical "frobozz": 
+One thing that people need to keep in mind is that System V init scripts aren't going away any time soon. For most 3rd party software they'll remain de rigour until vendors have squeezed the very last ounce of profit from their existing offerings. In the case of open source projects the wait for systemctl versions of init scripts will probably be longer, just because.
+
+That's not a real problem as long as administrators keep in mind that they actually should still run "chkconfig --list" to determine what legacy scripts may still need to be factored in. Here's the meat of the Fedora cheat sheet, with the httpd service substituted for the mythical "frobozz": 
 
 Sysvinit Command Systemd Command Notes 
 
