@@ -44,6 +44,7 @@ Make sure to surround it in single quotes and to escape any commas in the data.
     -cert $OH/conf/dev.example.com.crt
 
 **Creating a cert request**
+
 (Be sure you import the root CA and any intermediate CA certs for the Certificate Authority that will be signing your cert request _before_ creating a request.) This is really a two-step process. First you "add" the certificate request to the wallet: 
     
     orapki wallet add -wallet [wallet path] \
