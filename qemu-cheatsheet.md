@@ -1,16 +1,4 @@
-title: qemu cheatsheet
-link: https://onemoretech.wordpress.com/2011/08/30/qemu-cheatsheet/
-author: lembobro
-description: 
-post_id: 936
 created: 2011/08/30 15:28:59
-created_gmt: 2011/08/30 19:28:59
-comment_status: closed
-post_name: qemu-cheatsheet
-status: publish
-post_type: post
-
-# qemu cheatsheet
 
 This is based on the [howto](http://fedoraproject.org/wiki/How_to_use_qemu) appearing in the [Fedora Project wiki](http://fedoraproject.org/wiki).  Create a new [qemu](http://wiki.qemu.org/Main_Page) image: `
     
