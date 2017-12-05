@@ -1,16 +1,4 @@
-title: cvs cheatsheet
-link: https://onemoretech.wordpress.com/2011/10/30/cvs-cheatsheet/
-author: lembobro
-description: 
-post_id: 1454
 created: 2011/10/30 13:15:41
-created_gmt: 2011/10/30 17:15:41
-comment_status: closed
-post_name: cvs-cheatsheet
-status: publish
-post_type: post
-
-# cvs cheatsheet
 
 This is mostly lifted from [A Quick and Dirty Guide to CVS](http://www.cs.umb.edu/~srevilak/cvs.html) found up on the University of Massachusetts at Boston Computer Sciences site.  Seeing changes: 
     
@@ -105,7 +93,9 @@ In this command string "project1" is the name of the project repository, "Projec
     
     cvs checkout project1
 
-to pull in the new project. The other way to do this is to create things in a remote directory (say your $HONE) and import that into the master repository. Even though the project directory will then exist in both places it's probably a good idea to run a "cvs checkout" from your remote directory. Once you've got the new project started you can go about adding subdirectories and files using the "cvs add" and "cvs commit" commands as with any existing project. To create a project from existing files go to the directory containing the files (this can be anywhere) and run: 
+to pull in the new project. The other way to do this is to create things in a remote directory (say your $HONE) and import that into the master repository. Even though the project directory will then exist in both places it's probably a good idea to run a "cvs checkout" from your remote directory.
+
+Once you've got the new project started you can go about adding subdirectories and files using the "cvs add" and "cvs commit" commands as with any existing project. To create a project from existing files go to the directory containing the files (this can be anywhere) and run: 
     
     
     cvs import projects/project1 ProjectOne imported
