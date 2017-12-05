@@ -1,12 +1,14 @@
-[opendj cheat sheet](opendj-cheat-sheet)
+[OpenDJ Cheat Sheet](OpenDJ-Cheat-Sheet)
 
-[20100522 dsee 7 cheat sheet](20100522-dsee-7-cheat-sheet)
+[OpenAM Cheat Sheet](OpenAM-Cheat-Sheet)
 
-[20130310 sysvinit to systemctl cheat sheet](20130310-sysvinit-to-systemctl-cheat-sheet)
+[dsee 7 cheat sheet](dsee-7-cheat-sheet)
 
-[20130421 virsh cheat sheet](20130421-virsh-cheat-sheet)
+[sysvinit to systemctl cheat sheet](sysvinit-to-systemctl-cheat-sheet)
 
-[20130517 mercurial cheat sheet](20130517-mercurial-cheat-sheet)
+[virsh cheat sheet](virsh-cheat-sheet)
+
+[mercurial cheat sheet](mercurial-cheat-sheet)
 
 
 
