@@ -4,7 +4,7 @@ Procedure to partition and format a new 4 TB disk, without LVM.
 
 Power down and install the physical disk, connect its data and power cables, button up and power on.
 
-Confirm the new disk hardware is recognized by the machine (check BIOS on start up). You can also run lsblk utility once the system has rebooted. 
+Confirm the new disk hardware is recognized by the machine (check BIOS on start up). You can also run the lsblk utility once the system has rebooted. 
 
 Use parted to set up as a GPT type disk and create up one big partition:
 
