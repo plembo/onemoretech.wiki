@@ -2,6 +2,8 @@
 
 Procedure to partition and format a new 4 TB disk, without LVM.
 
+Power down and install the physical disk, then connect its data and power cables and power on.
+
 Use parted to set up as a GPT type disk and create up one big partition:
 
 ```
