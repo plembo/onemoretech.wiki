@@ -2,6 +2,8 @@ created: 2012/07/30 14:16:01
 
 Just a modest list of ssoadm (the command line tool for [OpenAM](http://openam.forgerock.org) administration). Note: As with other cheat sheets, this one remains a perpetual work in progress.  The ssoadm command is extremely useful. It should be installed with every OpenAM depoyment. 
 
+# OpenAM Cheat Sheet
+
 #### Getting Help
 
 The utility has its own help function: 
