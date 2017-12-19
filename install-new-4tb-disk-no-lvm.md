@@ -40,7 +40,7 @@ $ sudo mkdir /data2
 Add entry for new disk to /etc/fstab:
 
 ```
-# /data2 was with /dev/sdc1
+# /data2 was created for /dev/sdc1
 UUID=xxxxxxxx-xxxx-xxxx-xxxxxxxxxx /data2 ext4 defaults 0 0
 ```
 
