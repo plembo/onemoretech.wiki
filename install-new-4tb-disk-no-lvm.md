@@ -2,7 +2,7 @@
 
 Procedure to partition and format a new 4 TB disk, without LVM.
 
-Use parted to set up as a GPT type disk and set up one big partition:
+Use parted to set up as a GPT type disk and create up one big partition:
 
 ```
 $ sudo parted /dev/sdc
