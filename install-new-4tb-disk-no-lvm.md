@@ -23,7 +23,7 @@ Now format partition ext4:
 $ sudo mkfs.ext4 /dev/sdc1
 ```
 
-Get UUID for disk for use in fstab
+Get UUID for disk for use in fstab:
 
 ```
 $ uuidgen
