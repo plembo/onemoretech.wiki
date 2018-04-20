@@ -36,8 +36,8 @@ Next edit /etc/httpd/conf/httpd.conf to add a virtual host like this:
   RewriteEngine On RewriteCond %{HTTPS} off
   RewriteRule .*  https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
-  # Reverse Proxy for HTTP
-  # (if the above rewrite works this # should never be reached -- it is included as a fallback).
+  # Reverse Proxy for HTTP (if the above rewrite works this
+  # should never be reached -- it is included as a fallback).
   ProxyRequests Off
   ProxyPreserveHost On
   ProxyPass /openam http://localhost:8080/openam
