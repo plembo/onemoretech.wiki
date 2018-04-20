@@ -20,7 +20,8 @@ With the original OpenLDAP ldbm backend, database tuning was all done inside the
 
 Right now I’m still experimenting with DB_CONFIG, so my configuration is fairly simple. I got the basic framework from the [OpenLDAP FAQ](http://www.openldap.org/faq/data/cache/1072.html) on the subject. Of course to make it effective I’m going to have to rebuild my 10,000 entry test database, but hey, who needs to break for lunch anyway? I’m setting the cache initially at 64 Mb, to see if this gets me around a bulk loading problem I had during a recent db creation session (I wound up using slapadd to complete the process). Here’s the config I’m going to use:
 
-`# Set the database in memory cache size.  
+```
+# Set the database in memory cache size.  
 #  
 set_cachesize 0 64000000 0  
 #  
@@ -34,7 +35,7 @@ set_cachesize 0 64000000 0
 # set_lg_max 10485760  
 # set_lg_bsize 2097152  
 # set_lg_dir /usr/local/var/openldap-logs`
-
+```
 _Late Note: I used this config with my test db as planned, and it did in fact get me past the bulk loading issue I’d been experiencing with OpenLDAP 2.2, working directly with the db config has been a real eye-openner and would make a great chapter in a book someday._
 
 Copyright 2004-2016 Philip Lembo
