@@ -1,4 +1,4 @@
-#Renaming files in bulk
+# Renaming files in bulk
 
 These bash one-liners were used to lowercase and rename the profile and thumbnail images for a corporate directory application when a code change required: (a) they all be in lowercase; and (b) thumbnails get a _t.jpg extension.
 
