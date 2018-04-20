@@ -12,7 +12,7 @@ post_type: post
 
 # Apache reverse proxy for OpenAM
 
-It is fairly typical in most enterprises to front-end an OpwnAM deployment with a reverse proxy. This article gives an example using Apache's HTTP server on a Red Hat host.
+It is fairly typical in most enterprises to front-end an [OpenAM](https://forgerock.org/) deployment with a reverse proxy. This article gives an example using Apache's HTTP server on a Red Hat host.
 
 In setting up a proxy it's customary to hide the specific endpoint port the application is running on. For an identity app like OpenAM forcing all operations over HTTPS is also important. In this example OpenAM is running on an Apache Tomcat server named appserver1.example.com using port 8080. The endpoint uri is http://appserver1.example.com:8080/openam. The uri that we want to present to users is https://sso.example.com/openam.
 
