@@ -11,10 +11,11 @@ status: publish
 post_type: post
 
 # Tweaking Apache for new realities
+(updated 2018/04/20)
 
 Just some notes on things to change in the default Apache config beyond what I've discussed before on this blog.
 
-1. First, if you're serving up HTTPS from your Apache server, you'll want to exclude SSLv3 support. The default SSLProtocol directive usually looks like this:
+1. First, if you're serving up HTTPS from your Apache server, you'll want to exclude both SSLv3 and TLS 1.0 support. The default SSLProtocol directive usually looks like this:
 
 ```
 SSLProtocol all -SSLv2
@@ -22,7 +23,7 @@ SSLProtocol all -SSLv2
 To be safe from the POODLE exploit of SSLv3, you'll want to modify it to look like this:
 
 ```
-SSLProtocol all -SSLv2 -SSLv3
+SSLProtocol all -SSLv2 -SSLv3 -TLSv1
 ```
 See "SSLProtocol Directive" under Apache Module mod_ssl in the Apache 2.2 doc.
 
@@ -33,7 +34,7 @@ SSLProtocol TLSv1
 ```
 but I'm more comfortable with the old way of doing things (since it implicitly includes additional support for TLSv1.1 and TLSv1.2 without having to list them explicitly).
 
-The old objection that not all browsers support the newer (TLS) protocols is now considerably outdated, as all current browsers support at least TLSv1.
+The old objection that not all browsers support the newer (TLS) protocols is now considerably outdated, as all current browsers support at least TLSv1.1 and later.
 
 2. For [Apache 2.4.x and beyond](http://httpd.apache.org/docs/current/mod/core.html#namevirtualhost), you'll also want to remove any NameVirtualHost statements, because that directive has been dropped and its presence will only result in ugly and embarrassing error messages. The thinking apparently is that name based virtual hosts have become the standard and there's no real point to making admins go through explicitly turning on support for them.
 
