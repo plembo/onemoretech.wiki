@@ -43,6 +43,10 @@ The old objection that not all browsers support the newer (TLS) protocols is now
 NameVirtualHost *:443
 SSLStrictSNIVHostCheck off
 ```
-The NameVirtualHost directive should be omitted from configurations for Apache 2.4.x and later (see section 1 above). The SSLStrictSNIVHostCheck directive tells the server to relax the rules for using SNI (Server Name Indication), the magic behind name based virtual hosting, so that it can be used for HTTPS hosting. If it is omitted Apache may throw an error and only serve up the first listed host. Eventually I'd expect this requirement to go away since all modern browsers now support SNI. For now the effect of turning off strict checking will be that the server will route any ancient browser that doesn't support SNI to the first name based virtual host as the default. There is a technical discussion covering this in Apache's wiki entitled [SSL with Virtual Hosts Using SNI](http://wiki.apache.org/httpd/NameBasedSSLVHostsWithSNI).
+The NameVirtualHost directive should be omitted from configurations for Apache 2.4.x and later (see section 2 above). 
+
+The SSLStrictSNIVHostCheck directive tells the server to relax the rules for using SNI (Server Name Indication), the magic behind name based virtual hosting, so that it can be used for HTTPS hosting. If it is omitted Apache may throw an error and only serve up the first listed host.
+
+Eventually I'd expect this requirement to go away since all modern browsers currently support SNI. For now the effect of turning off strict checking will be that the server will route any ancient browser that doesn't support SNI to the first name based virtual host as the default. There is a technical discussion covering this in Apache's wiki entitled [SSL with Virtual Hosts Using SNI](http://wiki.apache.org/httpd/NameBasedSSLVHostsWithSNI).
 
 Copyright 2004-2016 Philip Lembo
