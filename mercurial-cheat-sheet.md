@@ -1,6 +1,6 @@
 created: 2013/05/17 16:02:59
 
-Another page that would rather be hosted on a wiki. These are my notes on how to do various things in [Mercurial](http://mercurial.selenic.com/).  A [Mercurial](http://mercurial.selenic.com/) cheat sheet. Written for a non-expert for non-experts. This is a work in progress. Check back later to see what's new! 
+Another page that would better be hosted on a wiki. These are my notes on how to do various things in [Mercurial](http://mercurial.selenic.com/).  A [Mercurial](http://mercurial.selenic.com/) cheat sheet. Written for a non-expert for non-experts. This is a work in progress. Check back later to see what's new! 
 
 ### Dealing with Mistakes
 
