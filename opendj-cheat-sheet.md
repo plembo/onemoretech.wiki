@@ -27,9 +27,9 @@ drwxrwx--- 18 opendj opendj     4096 Feb 20 18:20 ds-user1
 
 ```
 
-Full documentation can be found in the [OpenDJ Administration Guide](http://opendj.forgerock.org/doc/admin-guide/index.html). The documentation is actually quite good, although like most technical doc it could use more "real life" examples. You can never have too many examples.
+Full documentation can be found in the [OpenDJ Administration Guide](https://backstage.forgerock.com/docs/opendj/2.6/admin-guide/). The documentation is actually quite good, although like most technical doc it could use more "real life" examples. You can never have too many examples.
 
-When using command line utilities you will be making constant reference to the companion [Configuration Reference](http://opendj.forgerock.org/opendj-server/configref/index.html)
+When using command line utilities you will be making constant reference to the companion [Configuration Reference](https://backstage.forgerock.com/docs/opendj/2.6/configref/)
 
 The examples given below assume that the $DSHOME environment variable is set to the directory server's installation path.
 
