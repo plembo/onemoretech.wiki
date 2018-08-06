@@ -412,33 +412,33 @@ Following is an example of adding an attribute to the schema (and it's "home" ob
 
 3. Find the last attributeType in the file (in vi drop a "/", then type "objectClass" -- the list of objectClasses comes after attributeTypes).
 
-<pre>
+```
 attributeTypes: ( 1.3.6.1.4.1.7890.1.3.92 NAME 'myassistantname' DESC 'My Assistant Full Name' SYNTAX 1.3.6.1.4.1.1466.115.121.1.15 SINGLE-VALUE X-ORIGIN 'user defined' )
-</pre>
+```
 
 4. Add the new attributeType right after the current last attributeType:
 
-<pre>
+```
 attributeTypes: ( 1.3.6.1.4.1.7890.1.3.180 NAME 'myconnectiontype' DESC 'Internet connection type' SYNTAX 1.3.6.1.4.1.1466.115.121.1.15 SINGLE-VALUE X-ORIGIN 'user defined' )
-</pre>
+```
 
 5. Add the new attribute to it's home objectClass:
 
-<pre>
+```
 objectClasses: ( 1.3.6.1.4.1.7890.1.4.1 NAME 'myorgperson' SUP inetOrgPerson STRUCTURAL MUST aclRights MAY ( 
 
 ...  myregion $ myconnectiontype ) X-ORIGIN 'user defined' )
-</pre>
+```
 
 6. Save the file.
 
-7. Stop the directory server ("stop-ds").
+7. Stop the directory server ("stop-ds"). If you don't do this first your changes will not be effected, and will be overwritten on the next server shutdown.
 
 8. Replace the old schema file with the new:
 
-<pre>
+```
 cp /tmp/99-user.ldif $DHOME/config/schema
-</pre>
+```
 
 9. Start the directory server ("start-ds").
 
