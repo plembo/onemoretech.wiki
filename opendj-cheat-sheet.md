@@ -398,9 +398,49 @@ $DSHOME/bin/dbtest list-index-status \
 ```
 
 #### Extending the schema
-Extending the schema can be done in one of 2 ways: (1) using the gui control-panel to add new attributetypes and objectclasses one by one; or (2) shutting down the directory and replacing the existing 99-user.ldif under $DSHOME/ds-user1/config/schema with one that has the attributetypes and objectclasses you want to add.
+Extending the schema can be done in one of 2 ways: (1) using the gui control-panel to add new attributetypes and objectclasses one by one; or (2) shutting down the directory and replacing the existing 99-user.ldif under $DSHOME/config/schema with one that has the attributetypes and objectclasses you want to add.
 
 The advantage of (1), especially for beginners, is that the gui app checks your syntax and makes it harder to mess things up. Method (2) is best for updates involving many attributetypes and objectclasses, or in setting up a new directory instance with a custom schema already in place on another instance.
+
+If you use option (2), be sure to remember to add any new attributeTypes created to the objectClass it is part of!
+
+Following is an example of adding an attribute to the schema (and it's "home" objectClass). Do these operations as the directory owner.
+
+1. Copy $DSHOME/config/schema/99-user.ldif to /tmp. Make another copy to the same location with a .bak extension (just in case).
+
+2. Open this copy in an editor.
+
+3. Find the last attributeType in the file (in vi drop a "/", then type "objectClass" -- the list of objectClasses comes after attributeTypes).
+
+<pre>
+attributeTypes: ( 1.3.6.1.4.1.7890.1.3.92 NAME 'myassistantname' DESC 'My Assistant Full Name' SYNTAX 1.3.6.1.4.1.1466.115.121.1.15 SINGLE-VALUE X-ORIGIN 'user defined' )
+</pre>
+
+4. Add the new attributeType right after the current last attributeType:
+
+<pre>
+attributeTypes: ( 1.3.6.1.4.1.7890.1.3.180 NAME 'myconnectiontype' DESC 'Internet connection type' SYNTAX 1.3.6.1.4.1.1466.115.121.1.15 SINGLE-VALUE X-ORIGIN 'user defined' )
+</pre>
+
+5. Add the new attribute to it's home objectClass:
+
+<pre>
+objectClasses: ( 1.3.6.1.4.1.7890.1.4.1 NAME 'myorgperson' SUP inetOrgPerson STRUCTURAL MUST aclRights MAY ( 
+
+...  myregion $ myconnectiontype ) X-ORIGIN 'user defined' )
+</pre>
+
+6. Save the file.
+
+7. Stop the directory server ("stop-ds").
+
+8. Replace the old schema file with the new:
+
+<pre>
+cp /tmp/99-user.ldif $DHOME/config/schema
+</pre>
+
+9. Start the directory server ("start-ds").
 
 ### Directory Security
 #### Setting up access control instructions
