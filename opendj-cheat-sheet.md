@@ -81,9 +81,9 @@ Follow the prompts:
 [opendj@test1 ~]$ $DSHOME/bin/status
 >>>>Specify OpenDS LDAP connection parameters
 
-Administrator user bind DN [cn=Directory Manager]: 
+Administrator user bind DN [cn=Directory Manager]:
 
-Password for user "cn=Directory Manager": 
+Password for user "cn=Directory Manager":
 
           --- Server Status ---
 Server Run Status:        Started
@@ -112,7 +112,7 @@ Backend ID:  userRoot
 Entries:     1
 Replication: Disabled
 
-[opendj@test1 ~]$ 
+[opendj@test1 ~]$
 
 ```
 
@@ -126,13 +126,13 @@ dsconfig set-global-configuration-prop \
 -p 5444 \
 -w ********** \
 -X \
--n 
+-n
 ```
 
 To confirm the change was made use
 
 ```
-dsconfig get-global-configuration-prop -h localhost 
+dsconfig get-global-configuration-prop -h localhost
 -p 5444 -j $HOME/etc/pwd.txt -X -n
 ```
 
@@ -147,7 +147,7 @@ dsconfig set-global-configuration-prop \
 -p 5444 \
 -w ********** \
 -X \
--n 
+-n
 ```
 
 #### Changing the search time limit
@@ -158,7 +158,7 @@ dsconfig set-global-configuration-prop \
 -p 5444 \
 -j $HOME/etc/pwd.txt \
 -X \
--n 
+-n
 ```
 
 Note the value for the time limit is expressed in minutes. To express it in seconds you would use the value "300 s". On getting the property value you'll see that the utility shows it in minutes.
@@ -171,10 +171,10 @@ You may need to turn off schema checking to get legacy data loaded into the dire
 ```
 dsconfig set-global-configuration-prop \
 --set check-schema:false \
--p 5444 \ 
+-p 5444 \
 -j $HOME/etc/pwd.txt \
 -X \
--n 
+-n
 ```
 
 To turn it back on just change the value of "check-schema" to "true".
@@ -198,19 +198,19 @@ To turn off syntax checking:
 ```
 dsconfig set-global-configuration-prop \
 --set invalid-attribute-syntax-behavior:warn \
--p 5444 \ 
+-p 5444 \
 -j $HOME/etc/pwd.txt \
 -X \
--n 
+-n
 ```
 
 ```
 dsconfig set-global-configuration-prop \
 --set single-structural-objectclass-behavior:warn \
--p 5444 \ 
+-p 5444 \
 -j $HOME/etc/pwd.txt \
 -X \
--n 
+-n
 ```
 
 Note that the first command will allow attributes to be populated with "illegal" values (at least from a strict schema compliance perspective). The second command does the same for situations where multiple structural object classes are added to or exist in an entry.
@@ -425,22 +425,24 @@ attributeTypes: ( 1.3.6.1.4.1.7890.1.3.180 NAME 'myconnectiontype' DESC 'Interne
 5. Add the new attribute to it's home objectClass:
 
 ```
-objectClasses: ( 1.3.6.1.4.1.7890.1.4.1 NAME 'myorgperson' SUP inetOrgPerson STRUCTURAL MUST aclRights MAY ( 
+objectClasses: ( 1.3.6.1.4.1.7890.1.4.1 NAME 'myorgperson' SUP inetOrgPerson STRUCTURAL MUST aclRights MAY (
 
 ...  myregion $ myconnectiontype ) X-ORIGIN 'user defined' )
 ```
 
-6. Save the file.
+6. Remove every line _after_ the last "objectClasses" entry (these lines will include "modifiersName" and "modifyTimeStamp").
 
-7. Stop the directory server ("stop-ds"). If you don't do this first your changes will not be effected, and will be overwritten on the next server shutdown.
+7. Save the file.
 
-8. Replace the old schema file with the new:
+8. Stop the directory server ("stop-ds"). If you don't do this first your changes will not be effected, and will be overwritten on the next server shutdown.
+
+9. Replace the old schema file with the new:
 
 ```
 cp /tmp/99-user.ldif $DHOME/config/schema
 ```
 
-9. Start the directory server ("start-ds").
+10. Start the directory server ("start-ds").
 
 ### Directory Security
 #### Setting up access control instructions
@@ -497,7 +499,7 @@ $DSHOME/bin/import-ldif \
 -t 20120518230000 \
 -p 5444 \
 -j $HOME/etc/pwd.txt \
--X 
+-X
 ```
 
 The -b option tells import-ldif what branch to import. The -n identifies the relevant database backend. The import file is indicated by "-l".
@@ -554,12 +556,12 @@ Data can be exported while the system is on line either by invoking the ldapsear
 $DSHOME/bin/export-ldif \
 -b dc=example,dc=com \
 -n userRoot \
--l /tmp/bigbackup.ldif 
+-l /tmp/bigbackup.ldif
 -t0 \
 --errorNotify ldapadmin@example.com \
 -p 5444 \
 -j $HOME/etc/pwd.txt \
--X 
+-X
 ```
 
 The -b option tells export-ldif what branch to import. The -n identifies the relevant database backend. The export file is indicated by "-l".
@@ -601,7 +603,7 @@ This is how you turn on the Attribute Uniqueness Postoperation Plugin, or "UID U
 dsconfig set-plugin-prop \
 --plugin-name "UID Unique Attribute" \
 --set enabled:true \
--p 5444 \ 
+-p 5444 \
 -j $HOME/etc/pwd.txt \
 -X \
 -n
@@ -616,10 +618,10 @@ I originally hesitated to bring this up here, but in the environments where I wo
 dsconfig set-plugin-prop \
 --plugin-name "Referential Integrity" \
 --set enabled:true \
--p 5444 \ 
+-p 5444 \
 -j $HOME/etc/pwd.txt \
 -X \
--n 
+-n
 ```
 
 Note that having this plugin enabled could impact your entry delete times significantly, so you'll need to gauge the acceptability of the effect for your own environment (this is the main reason it isn't turned on by default, and why Oracle makes it so difficult to enable on Oracle Internet Directory).
@@ -687,7 +689,7 @@ dsreplication status \
 --adminPassword xxxxxxx \
 --hostname test1.example.com \
 --port 5444 \
---trustAll 
+--trustAll
 ```
 
 The following branch off "cn=monitor" can also be queried to learn the current state of replication:
