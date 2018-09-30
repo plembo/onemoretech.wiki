@@ -1,4 +1,4 @@
-#Setting up the Xyxel GS1900-16
+# Setting up the Xyxel GS1900-16
 
 October 27, 2016
 
