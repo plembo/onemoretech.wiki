@@ -14,4 +14,4 @@ post_type: post
 
 That's one way to look at things. Here's a bit of something to get you through the weekend -- particularly if you're on call like me.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

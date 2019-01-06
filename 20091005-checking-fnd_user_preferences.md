@@ -26,4 +26,4 @@ from fnd_user_preferences
 where USER_NAME = '#INTERNAL';  
 `
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

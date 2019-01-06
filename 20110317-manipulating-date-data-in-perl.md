@@ -51,4 +51,4 @@ To ensure that you’re not passing date elements with leading zeros to `Date::C
 **`$month = int $month;  
 $day = int $day;`**
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

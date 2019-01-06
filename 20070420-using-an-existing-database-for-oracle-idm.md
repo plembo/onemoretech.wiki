@@ -16,4 +16,4 @@ Oracle Identity Management can use an existing Oracle 10g database for it’s Me
 
 The instructions are in the [Oracle Application Server Metadata Repository Creation Assistant User’s Guide](http://download-east.oracle.com/docs/cd/B28196_01/repca.1014/b28214/toc.htm).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

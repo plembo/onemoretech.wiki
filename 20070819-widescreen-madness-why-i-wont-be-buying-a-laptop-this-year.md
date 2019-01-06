@@ -24,4 +24,4 @@ That’s around $600 - $800 of revenue Dell, HP, Toshiba, et. al. won’t be get
 
 P.S. For those of you out there who run Linux, one of the quick fixes for issues with getting widescreens to work on our favorite O/S is to configure X-Windows to do 1280×800 resolution, which for some of us is something of a step down from the 1280×1024 we usually run at. Nothing like “widescreen performance”!
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

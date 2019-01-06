@@ -22,4 +22,4 @@ Of course we run the CA solution in my work environment — which at the time se
 
 The upshot of all of this is that now that we’ve forked with the Sun product, there’s really no easy was to turn back. For all intents and purposes my company won’t be exploring deployment of Red Hat Directory going forward. Barring the collapse of Sun, or its abandonment of its own directory, we’re now stuck with them. There is the possibility that Sun will participate in the Fedora Directory project and contribute their own changes to it. I don’t see that happening in the near term, although I think it would be a huge benefit to the entire OSS community.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -27,4 +27,4 @@ While peasants in Central Asia and other places where that kind of discrepancy h
 
 Ah, another day at the office.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

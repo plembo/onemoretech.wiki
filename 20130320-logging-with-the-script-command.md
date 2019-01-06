@@ -41,4 +41,4 @@ The utility will then start a transcript of everything that happens next.
 
 Those "^M" characters are old-style Windows carriage returns. How user friendly! To end transcription do a "CNTRL-D" in the console.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

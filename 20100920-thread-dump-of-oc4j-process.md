@@ -37,4 +37,4 @@ This will trigger a thread dump that will be recorded in the opmn log for that O
 
 (e.g. /u01/app/oracle/product/oas2/opmn/logs/APP_app~OC4J_app~1.log)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

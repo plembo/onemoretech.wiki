@@ -82,4 +82,4 @@ The role and user (username=password) definitions for the Web Console are locate
 
 After making all these changes it’s a good idea to stop and then start jboss, making sure to leave a “decent interval” between for it to completely shut down.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

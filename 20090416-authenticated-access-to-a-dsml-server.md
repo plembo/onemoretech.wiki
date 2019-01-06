@@ -117,4 +117,4 @@ for($usrID) { s/uid=//gi; s/cn=//gi; }`
 
 These lines take a user dn ($myUsr), assign it to a new variable ($usrID) and then strip the dn elements from it so that you’re left with a userID-like value suitable for submitting to the DSML server.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -26,4 +26,4 @@ Then again, the idea of “hip” tech icons like Steve Jobs or Jonathan Schwart
 
 Maybe they should consider inviting [Linus Torvalds](http://torvalds-family.blogspot.com/) and [Chris Blizzard](http://www.0xdeadbeef.com/weblog/) over for a chat. At least then they’d be hearing from a couple of guys who actually know what they’re talking about.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

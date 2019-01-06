@@ -29,4 +29,4 @@ What this snippet does is set up an “-env” switch (defined by the “-s” o
 
 [Here’s](http://www.perlmonks.org/?node_id=291862) a different approach that requires some heavier lifting.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

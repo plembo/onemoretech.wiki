@@ -56,4 +56,4 @@ Also, when you combine two or more databases in the same slapd.conf, operations 
 
 In the above line I’ve set a different syslog facility for my log (and defined it in syslog.conf to write to a different log file than my main slapd, which is running on LOCAL4), I’m also starting it up on a different port (10389).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

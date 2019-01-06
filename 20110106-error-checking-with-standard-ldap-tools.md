@@ -27,4 +27,4 @@ This command string will cause the utility to perform the op in verbose mode (�
 
 (in the above “-x” tells the utility to not use SASL auth, “-h” sets the server host name, “-D” is the user dn, “-W” causes a prompt for the user’s password, “-c” has the script continue on error and “-f” is the name of the input file)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

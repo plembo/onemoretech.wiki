@@ -18,4 +18,4 @@ This made it onto [APOD](http://apod.nasa.gov) [awhile back](http://apod.nasa.go
 
 The artist is Australian photographer [Mark Gee](http://www.linkedin.com/in/markgcomau). Background music is [Tenderness](http://www.premiumbeat.com/royalty_free_music/songs/tenderness) by British musician [Dan Phillipson](http://www.linkedin.com/pub/dan-phillipson/50/69b/42b) (available royalty free up on [PremiumBeat](http://www.premiumbeat.com)). Note: Link above is from YouTube, using the old-style embed format because wordpres.com doesn't allow iframes. Corresponding link on Vimeo is [here](http://vimeo.com/58385453).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

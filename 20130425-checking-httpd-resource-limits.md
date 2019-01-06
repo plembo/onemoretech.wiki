@@ -222,4 +222,4 @@ Copyright 2012 - Jean-Sebastien Morisset - http://surniaulula.com/
             for my $el ( keys %{$cf_defaults{$ver}{$mpm}} ) {
                 $cf_read{$ver}{$mpm}{$el} = $cf_defaults{$ver}{$mpm}{$el};
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

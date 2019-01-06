@@ -32,4 +32,4 @@ Over 15 years ago a bad experience with then state-of-the-art laptop network har
 
 Guess I've gotten over it.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -34,4 +34,4 @@ As another commenter put it (although not in these words), this is what you get 
 
 Here we go again. Another billion or so dollars down a rathole.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

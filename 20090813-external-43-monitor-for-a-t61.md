@@ -52,4 +52,4 @@ Voila!
 
 ![nvidia2-2](/wp-content/images/nvidia2-2-300x283.png)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

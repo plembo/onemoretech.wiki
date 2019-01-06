@@ -33,4 +33,4 @@ Wasn’t able to find much on integrating Hypermail. It’s not as popular as MH
 
 Being able to search archives is an issue for another post.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

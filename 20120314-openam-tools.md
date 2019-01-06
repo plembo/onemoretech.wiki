@@ -59,4 +59,4 @@ Here "-t" is for the type of agent, and "-e" is the name of the realm. The outpu
 
 Here the "-s" stands for "server", the value being the base url where your OpenAM node can be accessed.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -50,4 +50,4 @@ Of course just because a messy workaround is available, doesn’t mean that some
 
 And that’s not good. Not good at all.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

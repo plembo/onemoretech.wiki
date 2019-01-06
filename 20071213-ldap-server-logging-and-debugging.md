@@ -32,4 +32,4 @@ I’ve left Oracle’s Internet Directory for last, because it’s the one I hav
 
 The biggest problem I have with Oracle is that they don’t divide access and error reporting into separate logs. OpenLDAP has this same shortcoming, but the effect is not as bad as in Oracle because the information conveyed in the OpenLDAP log is almost exclusively LDAP protocol related. By setting the log levels carefully, you can eliminate reporting of library related errors (which are best investigated in debugging mode anyway). That kind of granularity, for the dizzying array of numeric levels afforded, just doesn’t exist for Oracle Directory.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

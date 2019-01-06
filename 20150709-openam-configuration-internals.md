@@ -126,4 +126,4 @@ Both the question and answer are stored in iplanet-am-user-password-reset-questi
 
 It is possible to use OpenAM as an LDAP user profile editor, enabling administrators and users to modify provisioned attribute values. Extending user profile attributes is described in the [OpenAM Developer's Guide](http://docs.forgerock.org/en/openam/12.0.0/dev-guide/) under [Customizing Profile Attributes](http://docs.forgerock.org/en/openam/12.0.0/dev-guide/index/chap-custom-attr.html#add-attr-to-service-description). Among my own enhancements was to change the mail attribute from type "single" to "list", allowing me to store more than one value in what is a multi-valued attribute in the standard LDAP schema.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

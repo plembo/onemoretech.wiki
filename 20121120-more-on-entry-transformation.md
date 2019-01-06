@@ -86,4 +86,4 @@ When beginning a new LDAP directory you don't have to remain enslaved to the pas
     }
     __END__;
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

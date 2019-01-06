@@ -107,4 +107,4 @@ post_type: post
         RFC3161 time stamp support.
         New generalised public key API supporting ENGINE based algorithms.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -22,4 +22,4 @@ And here a comment, and a response (by yours truly):
 
 > Well put. As an early adopter of e-book technology I never took the "threat" to the printed page seriously. "Who would prefer a real book to an e-book?" Digitizing was originally used to preserve titles that were out-of-print and would otherwise be lost forever. That's still a very valuable service. But now we see publishers committing themselves to a course that gets them out of print altogether and solely into what amounts to the "leasing" of access to digital media. it means higher profits for them, but in the long run makes our common literary heritage even more vulnerable to permanent loss. As the last "non-volatile storage medium" (hat tip to "Blank Reg"), the printed book is the only thing between us and that "total electronic dystopia" (with the concomitant reduction in "shelf life" -- I have seen 200 year-old books, but electronic media are pretty much unusable after a decade or two without application of herculean restoration efforts) -- but I fear as you do that we're probably living on borrowed time at this point.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

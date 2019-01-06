@@ -44,4 +44,4 @@ There’s a neat service that lets you try hotlinking to sites for testing purpo
 
 [This](http://altlab.com/htaccess_tutorial.html) is another good, clear tutorial on creating the kind of .htaccess file I describe above. Unfortunately the hotlinking checker there doesn’t appear to be working.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

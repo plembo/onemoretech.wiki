@@ -24,4 +24,4 @@ Of course, if the testers had no experience with the Netscape directory way of d
 
 UPDATE: Since coming back from Oracle U., I’ve gone through the LDAP replication exercises again and then tried installing replication from scratch as part of a fresh install using by selecting the “High Availability” option during setup. While the process wasn’t quick, it _was_ was much cleaner and reliable than the convoluted procedure required to manually set up LDAP replication. The bottom line is, if you’re thinking about building a multi-master or master-slave OID environment the best way to go is by first installing a standalone instance as your primary master and then selecting the H.A. option when building your secondary.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

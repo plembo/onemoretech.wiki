@@ -26,4 +26,4 @@ On Windows this would be the corresponding directive:
 
 Also, don't expect Windows to handle utf-8... at all.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

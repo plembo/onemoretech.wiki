@@ -20,4 +20,4 @@ The humble #, also called the "hash" or "pound" character (at least here in the 
 
 (\x23 is perl's representation of the hex code for # in all standard character tables) That's all there really is to it. Here's how I'm using this method in context: [code language="perl" gutter="false"] if($street) { for($street) { s/^\x23/No. /; } } $entry->replace('street') =>$street; [/code]
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

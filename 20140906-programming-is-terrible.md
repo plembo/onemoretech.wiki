@@ -14,4 +14,4 @@ post_type: post
 
 A talk by [Thomas Figg](http://programmingisterrible.com/), subtitled "Lessons learned from a life wasted". Very funny, and frighteningly accurate.  Watch the whole thing. That's an order. [youtube https://www.youtube.com/watch?v=csyL9EC0S0c&w=560&h=315] Direct link [here](http://www.youtube.com/watch?v=csyL9EC0S0c). "Brain teaser questions in interviews. Do you know what to do when someone asks you, 'Why are manhole covers round?' Leave." [Download the slides](https://github.com/tef/emfcamp2012/raw/master/programming_is_terrible.pdf), makes the presentation easier to follow -- and more entertaining!
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

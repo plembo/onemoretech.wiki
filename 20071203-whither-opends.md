@@ -20,4 +20,4 @@ While I was never much interested in OpenDS itself, being convinced that real me
 
 Meanwhile, the [latest news](https://www.opends.org/wiki/page/News) up on the OpenDS Project site is that you can now buy t-shirts and mugs at their Gift Shop. _There’s_ a real great leap forward for open source!
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

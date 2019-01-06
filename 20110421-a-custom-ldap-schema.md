@@ -84,4 +84,4 @@ b. Don’t forget to define something as a mandatory attribute (”MUST”) in e
 
 c. Be sure to modify any user creation templates you use to include any custom object class containing commonly used custom attributes. For example, that “mycorpperson” object class that has “mycorpmanagername” and other custom attributes like it.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

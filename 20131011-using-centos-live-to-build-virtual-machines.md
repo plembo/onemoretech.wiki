@@ -26,4 +26,4 @@ In some cases the list may be different, depending upon what features will be ne
 
 During machine setup I'll choose that image and make sure the device type is virtio (the current default for VMM). Cloning of machines is done with [virt-clone](http://linux.die.net/man/1/virt-clone). Occasionally I'll use virt-viewer installed on a client (like my Windows laptop from work) to manage running machines, but I usually stick to ssh consoles for that kind of work.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

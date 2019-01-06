@@ -31,4 +31,4 @@ Putting aside for the moment the fact that any company with “cyber” in its n
 
 My professional opinion is that the 800 pound gorilla in the room is that the predominant desktop platform out there is a malware magnet that’s made to order for exploits. An AV solution is a band-aide. It can’t address the more basic problem of an inherently insecure operating system.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -28,4 +28,4 @@ Of course none of this means that I’ve changed my basic position that, at leas
 
 The good news is that for $600 (maybe excluding the 4 Gb RAM you’ll want) you can go out and get a pretty kick-butt dual core desktop computer nowadays, as long as you stay away from the greedy name brands.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -14,4 +14,4 @@ post_type: post
 
 I was told some time ago by my friend and colleague, Oracle consultant extraordinaire Martin Malmstr
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

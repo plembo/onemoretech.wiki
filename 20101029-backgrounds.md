@@ -24,4 +24,4 @@ I used to scoff at desktop backgrounds, theme-packs and the like. Didn’t reall
 
 I was an oaf. Now that I’ve lived in cubicle-land for over a decade I’m beginning to appreciate what a little personalization of my workspace can do for morale.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

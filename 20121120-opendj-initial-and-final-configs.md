@@ -75,4 +75,4 @@ Here's the opendj-final-config.ldif file:
     replace: ds-cfg-enabled
     ds-cfg-enabled: true
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

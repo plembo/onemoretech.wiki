@@ -43,4 +43,4 @@ One thing I hope is that the RHEL development makes sure that the final release 
 ![codeinhell-300.jpg](http://eldapo.lembobrothers.com/wp-content/images/codeinhell-300.jpg)  
 (Fedora 11 is code-named _Leonides_)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -24,4 +24,4 @@ As they are wont to do, commercial vendors often equate the Internet standard LD
 
 A close look at their code will usually reveal a custom interface for each directory. The MS interface using (or, inexcusably not using) Simple Paged Results Control to page results from deep searches that would otherwise get truncated or fail because of AD’s aggressive limits on search results (default 200 entries, **hard** of 2,000). The Sun interface might instead use Sun’s proprietary Virtual List View (again, or not) to achieve the same result. Sometimes you see really stupid, embarressingly stupid, parameters hardcoded in like requiring a single dn for person entries and only providing a level 1 search (one level down from the base given, so searches won’t recurse down into subcontainers) — making the product useless where your DIT (Directory Information Tree) either nests user entries several levels down, or spreads them out several branches across.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

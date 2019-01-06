@@ -22,4 +22,4 @@ Finally, open up Origin Servers in the Manager console and select DISABLED in th
 
 See the WebCache doc [here](http://download-west.oracle.com/docs/cd/B14099_19/caching.1012/b14046/basics.htm) for more.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

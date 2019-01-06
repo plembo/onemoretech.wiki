@@ -24,4 +24,4 @@ Not much left for the imagination here. But then no one should expect engineers 
 
 There’s a lot that Sun could do to blunt, or even eliminate, these criticisms. The first would be to get serious about refactoring their product instead of running off trying to “make history” with the first commercial pure Java LDAP server. The Netscape line of directory servers, despite my frequent criticisms of them on this blog, _are_ worth saving. Although I think [Red Hat](http://www.redhat.com/directory_server/) has done an admirable job of refactoring the Netscape product they purchased (through their open source [Fedora Directory Project](http://directory.fedoraproject.org)), this is a huge market that Sun appears poised to neglect even further. The second would be to remove those ridiculous EULA restrictions on publishing benchmark results. If they don’t then it’s probable that [someone else](http://www.oracle.com/technology/products/oid/index.html) is going to eat their lunch.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

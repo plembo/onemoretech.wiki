@@ -19,4 +19,4 @@ Here's another one from my colleague, engineer [Gary Utz](http://garyutz.com). W
 
 So much for Perl not being a text editor.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

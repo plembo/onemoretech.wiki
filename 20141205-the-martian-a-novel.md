@@ -30,4 +30,4 @@ And then there's the "lone wolf" astrodynamicist who begins pursuing a long-shot
 
 If you're even a little bit of an engineer, you need to read this book. If you know an engineer, buy a copy and give it to them as a gift. They'll be really glad you did.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

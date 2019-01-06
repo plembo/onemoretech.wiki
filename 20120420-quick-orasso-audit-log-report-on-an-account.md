@@ -39,4 +39,4 @@ Copyright (c) 1982, 2011, Oracle.  All rights reserved.
 
 This makes for a simple 4 column report giving the user's ID, the action taken (usually "LOGIN"), the message returned (like "Login Failed" or "Login Unsuccessful") and the date and time, down to the second, of the event. If your network topography allows you to see the real IP address of incoming clients you could also add "IP_ADDRESS" for that data element.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

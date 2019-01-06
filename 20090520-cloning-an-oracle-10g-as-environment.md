@@ -41,4 +41,4 @@ If you’re faced with an aggressively cloned EBS environment don’t try anythi
 
 Once you’ve done all this, go ahead and do the reintegration. Once the integration has tested good, you can go sync the target OID with the source OID using a script or a combination of LDIF dumps (make sure to exclude operational attributes like authpassword) from each that can be diffed for the target (I use [ldifdiff.pl](http://eldapo.lembobrothers.com/2007/10/12/the-magic-of-ldiffdiffpl-make-one-directory-like-another/) for this).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -26,4 +26,4 @@ There is a lot of content here that could be converted into static pages without
 
 And so the adventure continues.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

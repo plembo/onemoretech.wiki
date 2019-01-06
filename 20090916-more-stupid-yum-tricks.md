@@ -103,4 +103,4 @@ Because updates are key to avoiding bugs that allow security exploits or make th
 
 ![Yellow Dog Updater \(Modified\)](/wp-content/images/yum.png)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -40,4 +40,4 @@ Using a password manager like the free and open source [Password Safe](http://pa
 
 Note: There's an extensive discussion of the assumptions behind the calculations in the XKCD comic [here](http://www.explainxkcd.com/wiki/index.php/936:_Password_Strength).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

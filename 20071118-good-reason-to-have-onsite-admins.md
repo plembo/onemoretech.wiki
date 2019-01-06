@@ -57,4 +57,4 @@ which is a verbatim a reprint of a story in [The Bangalore Blog](http://bangalor
 
 > Rarely do seven days pass, without a head honcho of an international technology company or two, passing through Bangalore
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

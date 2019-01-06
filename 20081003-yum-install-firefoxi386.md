@@ -22,4 +22,4 @@ Then I installed only the 32-bit version by executing `yum install firefox.i386`
 
 The nice part of this is that I won’t have to go to the trouble of downloading the latest tarball from Mozilla Corp. the next time a security update comes out for my browser.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

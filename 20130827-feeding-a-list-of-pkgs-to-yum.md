@@ -28,4 +28,4 @@ You get the idea. Then copy the list to the other server and run yum with this s
 
 Pretty neat, eh? (sorry, just practicing my Canadian English)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -19,4 +19,4 @@ Just in case you need to know, here's how to switch over to the worker mpm for A
 
 in /etc/sysconfig/httpd. And do service httpd restart. CAUTION: shipping php packages are not compiled thread safe and will abend with worker mpm. If you do mpm on Red Hat you need to disable php support: rename /etc/httpd/conf.d/php.conf to php.conf.off. You have been warned.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

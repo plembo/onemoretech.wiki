@@ -14,4 +14,4 @@ post_type: post
 
 [Real security stories](http://blog.tsa.gov/2013/09/tsa-week-in-review-blasting-cap.html).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

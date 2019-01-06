@@ -70,4 +70,4 @@ $LD_LIBRARY_PATH`
 
 Now you’re ready to compile apache, openldap or the dozens of other open source applications that can use openssl.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -117,4 +117,4 @@ DO NOT use the update option with authconfig until you've restarted the service,
 
 That "TLS_REQUIRE never" is for the benefit of application stacks like php that leverage the system's LDAP but have difficulty with LDAPS and TLS, even when dealing with certs signed by an external authority. 6\. Make sure that sssd is up and running, as well as enabled to restart when the system reboots next. Use "systemctl status sssd" to check this. If it isn't use "systemctl enable sssd" and "systemctl start sssd". Sometimes it is best to restart the service in order to ensure that the cache is cleared out and all changes applied. Use "systemctl restart sssd" for this.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

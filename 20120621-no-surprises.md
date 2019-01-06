@@ -18,4 +18,4 @@ In the case of Oracle "USA" vs. Google: Google (and at least this time, the rest
 
 And here's the game: a simple "compare these two things and think about the differences between them" exercise. [Here](http://www.groklaw.net/pdf3/OraGoogle-1212-1.pdf) is Oracle's proposed order for final judgment submitted earlier to the court. [Here](http://www.groklaw.net/pdf3/OraGoogle-1211.pdf) is the actual final judgment signed by Judge Alsup.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

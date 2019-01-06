@@ -28,4 +28,4 @@ If you need to do this for an ext2 or ext3 formatted stick, use the `e2label` ut
 
 `e2label /dev/sdb1 KINGS4G1`
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

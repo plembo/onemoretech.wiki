@@ -22,4 +22,4 @@ The other good part is that these products will soon be open sourced, and made a
 
 I’ll take a careful look at Red Hat’s next release of the Netscape Directory, especially because the schemae and access controls in the Sun and Netscape products are almost identical and as a result the transition in our enterprise would be fairly painless. Interesting contrast here. Some companies, like Oracle, AOL and Novell (remmember WordPerfect? Or UNIXWare? DRDOS?), gobble up others and run them into the ground (beware, PeopleSoft and SuSE customers), others, like Red Hat, give them new life (think [ Cygwin](http://www.cygwin.com) here).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

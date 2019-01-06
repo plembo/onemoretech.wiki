@@ -34,4 +34,4 @@ After that, in no particular order:
 
 [Think Python](http://www.greenteapress.com/thinkpython/thinkpython.pdf)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

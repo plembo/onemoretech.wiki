@@ -23,4 +23,4 @@ It's all pretty much listed there for you. Very helpful for deciding what to clu
     
     /usr/libexec/mysqld --verbose --help >mysql-manual.txt
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

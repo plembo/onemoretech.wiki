@@ -26,4 +26,4 @@ Note that using a value over 1980M (for example 1984M) resulted in a kernel pani
 
 Power off and insert a bootable USB stick into one of the USB ports (I usually use the one on the same side as the power connector, as this is USB3). Then start by pressing the power button and then hitting CNTRL + l (that's a lowercase "L") to enter SeaBIOS. Once the BIOS loads the system should read and boot from the USB stick. SeaBIOS can be set as the default on the C720 by removing the "write-protect screw" and then invoking the command "set-gbb-flags.sh 0x489". Write-protect screw? That's a hardware thing. The [Acer C720 Chromebook](http://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices/acer-c720-chromebook) page on the [Chromium Project](http://www.chromium.org) site has detailed information on the C720 hardware including high resolution images of the motherboard that indicate exactly where the write-protect screw is located. I'm not quite ready to pull the trigger on that, although it's possible I might this weekend. Stay tuned for more.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -22,4 +22,4 @@ In the game of musical versions, one place you can go to get “just the right v
 
 As someone pointed out to me (more than once) the problem with vendors tying you to so many different specific versions is that “a bytecode binary will work - it is when you recompile that you break things.” To which my latest reply was, “which is the whole point of using a JDK - Java _Development_ Kit.”
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

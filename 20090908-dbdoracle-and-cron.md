@@ -33,4 +33,4 @@ Finally, for a truly sledge hammer approach, you can simply define the variable 
 
 If anyone has a better idea, let me know.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

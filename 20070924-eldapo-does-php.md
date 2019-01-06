@@ -22,4 +22,4 @@ Here’s my code “sandbox”, a little script I’ll be adding and removing fr
 
 My first impression is that Perl’s Net::LDAP module, which has been the mainstay of my daily activities for almost 7 years, is easier to work with. Of course, I’ve been writing scripts in Perl so long that its syntax has become second nature. PHP generally reminds me of Javascript or VBScript more than anything else. One thing I’m going to be interested in finding out is how you’d do a Simple Paged Results search using php-ldap (if it can be done at all), which is critical to working with Active Directory over the LDAP protocol.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

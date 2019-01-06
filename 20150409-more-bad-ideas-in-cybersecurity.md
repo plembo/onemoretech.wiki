@@ -26,4 +26,4 @@ In response, an Anonymous Coward in the comments made what I thought was an exce
 
 Unfortunately, every time that strategy is suggested (and it has, repeatedly, over at least the last decade-and-a-half), no one in a position of responsibility has had the courage to follow it.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

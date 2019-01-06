@@ -85,4 +85,4 @@ Once you’re done with the above, the next step is to run the config program pr
 
 ![389console](/wp-content/images/389console-300x211.png)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

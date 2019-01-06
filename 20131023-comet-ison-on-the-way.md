@@ -16,4 +16,4 @@ Adam Block of the [UA Science SkyCenter](http://skycenter.arizona.edu) uploaded 
 
 > Or, considering it's going to be late November/ early December, it will be magnificent, but we Brits will have 14 days of complete cloud cover and miss it all
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

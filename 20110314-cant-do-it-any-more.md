@@ -23,4 +23,4 @@ Starting tomorrow, my kids get a crash course in Linux desktop system administra
 
 Transfer a bunch of mp3 and ogg vorbis files in bulk from a PC onto their Sansa Fuze players using the command line _in under 3 minutes_ (the Fuze takes a minute or two to connect over USB).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

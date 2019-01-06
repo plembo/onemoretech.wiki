@@ -24,4 +24,4 @@ Armed with my new high capacity stick, I was able to use the [Fedora Live USB Cr
 
 Very nice.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

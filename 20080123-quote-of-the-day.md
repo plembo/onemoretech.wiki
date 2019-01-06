@@ -18,4 +18,4 @@ From a chat with one of my young padawans a few minutes ago regarding his impres
 
 Corrected for spelling and typos. You had to be there.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

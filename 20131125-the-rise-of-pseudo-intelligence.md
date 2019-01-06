@@ -18,4 +18,4 @@ post_type: post
 
 I'll spare everyone reading this any further histrionics. It should be abundantly clear to everyone now that the billions spent by the U.S. on "cyber defense" have been almost entirely wasted. What the world needs is a well-funded, independent, non-governmental, agency tasked with developing serious means of securing the privacy of personal and business transactions on the Internet. The problem with the current state of affairs isn't just that you can't trust governments to do the right thing, it is that even if they had the will to do so they are institutionally incapable of it. Why suddenly the long, sad history of the Merovingian dynasty comes to mind, I have no idea.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

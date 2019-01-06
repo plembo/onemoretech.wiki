@@ -69,4 +69,4 @@ I’m thinking the best (and most efficient) strategy would be to make up a seri
 
 P.S. In the end I went with the full linefeed-delimited list, and to my surprise things worked out really well. There were a couple of packages that had apparently been installed when my yum priorities were set up differently, so the names of the available corresponding packages were cased slightly differently (perl-DBD-MySQL rather than perl-dbd-mysql, for example) but for the most part everything came over without a hitch. I’m also experimenting with doing an rsync from /usr/lib/perl5/site_perl and vendor_perl (and /usr/lib64/perl5/site_perl and vendor_perl) for some of the handbuilt modules. We’ll see how that works out.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -25,4 +25,4 @@ post_type: post
 > 
 > For example, a Gmail password might be “gmailTPwwtWSi2011” and a New York Times password might be “nytTPwwtWSi2011”.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

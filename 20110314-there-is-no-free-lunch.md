@@ -51,4 +51,4 @@ Actually compare products in a running environment? Unheard of!
 
 You pay either way. The difference is only _who_ you pay: the vendor, or your own people. “Investing” in the vendor is risky because when the time comes they may not be motivated enough to retain the knowledge you paid them to develop. Of course there’s no guarantee that you’ll be smart enough to make a better decision when it comes to retaining your own resources. But at least that will be your choice.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

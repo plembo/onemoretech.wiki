@@ -40,4 +40,4 @@ and here’s how to do it globally (as root):
 
 Log out of the desktop and back in again to see the change.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

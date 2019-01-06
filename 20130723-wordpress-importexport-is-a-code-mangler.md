@@ -14,4 +14,4 @@ post_type: post
 
 Particularly unfriendly to xml and php, but I'm sure there's code in other languages that can fall victim to it, leading me to ask the question, "WHAT EXACTLY DID YOU THINK THOSE <PRE> TAGS WERE FOR????".
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

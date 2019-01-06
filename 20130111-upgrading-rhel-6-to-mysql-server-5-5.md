@@ -119,4 +119,4 @@ Did it really erase MySQL-python and those other packages? No, not really.
     --> Processing Dependency: perl-DBD-MySQL for package: mysql55-server-5.5.28-1.ius.el6.x86_64
     ---> Package perl-DBD-MySQL.x86_64 0:4.013-3.el6 will be erased
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -37,4 +37,4 @@ There are a lot of variations possible here.
 
 See the [man page](http://manpages.ubuntu.com/manpages/intrepid/en/man1/bash.1.html) for more.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

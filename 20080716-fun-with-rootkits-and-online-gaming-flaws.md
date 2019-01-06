@@ -28,4 +28,4 @@ They’re missing everything. We’ve wasted billions of dollars. On snakeoil.
 
 Sure sounds familiar to this former government lawyer. More things change …
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

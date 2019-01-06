@@ -18,4 +18,4 @@ Although I never had the privilege to meet Don, like many others I benefited fro
 
 _Requiescat in pace_ Don, you’ve earned it.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

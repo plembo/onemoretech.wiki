@@ -30,4 +30,4 @@ Well, although my present setup is quite nice, I’m painfully aware that most p
 
 Stay tuned here for my progress on this project as I dive in, as usual, for the full immersion experience.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

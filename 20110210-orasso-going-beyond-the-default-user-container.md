@@ -59,4 +59,4 @@ SQL > @ssoreoid
 
 (b) Restart OSSO. I just did an **`opmnctl stopall`** and then **`opmnctl startall`** as the system user (with the SSO environment already sourced).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -24,4 +24,4 @@ Searched around the Internets and found â€¦ nothing. Well, not nothing exactly â
 
 Xterm is _such_ an awesome tool, proving that just because something more than 30 years old can still get it done. Kind of like me.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -20,4 +20,4 @@ Just unpack, (resulting directory will be “chrome”) move over under /opt, se
 
 ![chromium](/wp-content/images/chromium-300x268.png)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

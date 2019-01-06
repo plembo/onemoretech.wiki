@@ -23,4 +23,4 @@ The article is a good read, raising lots of issues that everyone who uses the we
 
 > Some people may think that closed worlds are just fine. The worlds are easy to use and may seem to give those people what they want. But as we saw in the 1990s with the America Online dial-up information system that gave you a restricted subset of the Web, these closed, “walled gardens,” no matter how pleasing, can never compete in diversity, richness and innovation with the mad, throbbing Web market outside their gates. If a walled garden has too tight a hold on a market, however, it can delay that outside growth.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

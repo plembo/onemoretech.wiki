@@ -79,4 +79,4 @@ Here’s the output of **iperf -h**:
     TCP_WINDOW_SIZE. Most other options can be set by an environment variable
     IPERF_<long option name>, such as IPERF_BANDWIDTH.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

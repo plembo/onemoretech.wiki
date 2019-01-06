@@ -38,4 +38,4 @@ set_cachesize 0 64000000 0
 ```
 _Late Note: I used this config with my test db as planned, and it did in fact get me past the bulk loading issue I’d been experiencing with OpenLDAP 2.2, working directly with the db config has been a real eye-openner and would make a great chapter in a book someday._
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -22,4 +22,4 @@ In the matter of Comcast and Time-Warner's merger:
 
 Thanks to [John Oliver](http://www.iamjohnoliver.com/) for making this inspiration pitch that caused me to go over and post those comments: [youtube https://www.youtube.com/watch?v=fpbOEoRrHyU&w;=560&h;=315]
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

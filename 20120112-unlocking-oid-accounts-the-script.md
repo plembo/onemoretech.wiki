@@ -239,4 +239,4 @@ Just a simple script to list locked accounts on an Oracle Internet Directory (OI
     }
     __END__;
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

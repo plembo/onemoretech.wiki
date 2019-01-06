@@ -29,4 +29,4 @@ This will let you launch [jconsole](http://docs.oracle.com/javase/7/docs/technot
 
 Of course the above lines would be set out on the same line, separated only by a single whitespace between each term. The port shown is just for demonstration purposes, any free port above 1000 will do. The last line is actually very important on Linux systems, as Java sometimes gets confused about its home address (people often have trouble when things try to connect via the lo interface, rather than one with an actual, routable, IP address).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

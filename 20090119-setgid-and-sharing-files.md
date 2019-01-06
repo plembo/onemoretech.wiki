@@ -20,4 +20,4 @@ So for example userA uploads his file, userAfeed.txt, to his home directory on t
 
 The key to making this work is for userAfeed.txt to be writable by importUser. I do this by giving importUser’s group ownership over /home/userA. Let’s give it the name importGroup. This involves a simple `chown userA:importGroup /home/userA`. Then I need to set the permissions so that the group has read, write, execute with the sticky bit enabled. That takes a `chmod g+rwxs /home/userA`. To setgid on a directory where the group already has read, write and execute all you need to do is `chmod g+s [directory]`.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

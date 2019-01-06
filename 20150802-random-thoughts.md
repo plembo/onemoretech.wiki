@@ -17,4 +17,4 @@ When creating gpg keys the process can be accelerated somewhat by supplying some
     
     rngd -r /dev/urandom
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

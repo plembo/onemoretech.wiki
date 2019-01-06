@@ -47,4 +47,4 @@ For OpenLDAP these are `slapcat` for dumping data from the db, and `slapadd` to 
 
 Sun/RedHat have a set of command line scripts, `db2ldif` and `ldif2db` that you to dump and reload data from the db, but still require you to in essence reload everything if you want to clean it up. For practical purposes you’d want to do this on a Netscape family directory anyway, to make sure all indexes are regenerated correctly (not always a given with their architecture).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

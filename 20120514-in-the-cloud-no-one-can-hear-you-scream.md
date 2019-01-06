@@ -18,4 +18,4 @@ The metaphor is so powerful it can bring grown men to tears. At least that's wha
 
 My own "In enterprise IT, no one can hear you scream" (found in [[Redacted], Windows and SP3](http://eldapo.lembobrothers.com/2009/04/22/redacted-windows-and-sp3-1/)) pales by comparison to Mark's rant. Wish I could write like that.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

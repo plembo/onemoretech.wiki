@@ -37,4 +37,4 @@ The complete solution is to edit the acroread script by:
   
 You’ve got to wonder why both Adobe and RedHat have failed to publish so much as a notification since then — let alone a patch. It’s not like we won’t notice eventually. I pity the poor admin that does a mass upgrade of his orgs Red Hat workstations and discovers this problem the hard way, first thing the Monday morning after.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

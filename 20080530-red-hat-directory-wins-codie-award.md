@@ -20,4 +20,4 @@ From the [Fedora Directory Project](http://directory.fedoraproject.org/) front p
 
 Nice job guys.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

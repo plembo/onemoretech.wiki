@@ -22,4 +22,4 @@ So where’s the knowledge management? Or rather, where’s the knowledge that t
 
 P.S. Did I mention what an awesome win searchable mail list archives could be?
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

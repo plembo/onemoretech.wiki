@@ -20,4 +20,4 @@ My two top candidates aren't much to look at, and (at least to date) don't inclu
 
 [Plugins Garbage Collector](https://wordpress.org/plugins/plugins-garbage-collector/) finds orphaned tables and lets you nuke them. [WP Optimize](https://wordpress.org/plugins/wp-optimize/) doesn't address orphaned options or tables, but does display database statistics and includes routines to remove stale data, metadata, transient options, spam comments and other stuff that takes up unnecessary space and cycles.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

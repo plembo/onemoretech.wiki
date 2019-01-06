@@ -26,4 +26,4 @@ Then figure out how big you want your thumbnails to be. In my case, nominally 80
 
 The lone "80" refers to 80px in width, allowing the util to adjust height dynamically. In my real situation many of the images were somewhat longer in height than wide (for example, 350x466px), making for a slightly longer thumbnail (in the case of a 350x466px original resulting in a 80x107px thumbnail). The convert utility has lots of other options for manipulating images, and the ImageMagick collection it is part of has many more utilities along the same lines. For those who want to go beyond the shell, there are ImageMagick APIs for perl (via the Image::Magick module), python, php and other scripting languages.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

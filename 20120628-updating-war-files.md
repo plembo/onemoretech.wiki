@@ -22,4 +22,4 @@ Suppose you want to replace or add an image file to a deployable .war for custom
     [webapp@test staging]$ cp /data/projects/images/MyLogo.gif images/
     [webapp@test staging]$ jar uf openam.war images/MyLogo.gif
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

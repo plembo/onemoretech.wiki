@@ -31,4 +31,4 @@ Needed to remind myself how to do this, and it occurred to me I should post on i
 
 (be sure to answer "Y" when prompted to accept Google's GPG key)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

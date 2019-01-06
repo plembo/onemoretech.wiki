@@ -20,4 +20,4 @@ I'm sure this is the fault of browser caching, but after experimenting with Word
 
 to 'true', log in (it let me that time), and then log out again, and then finally re-editing wp-config to set the item back to 'false'. Voila!
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

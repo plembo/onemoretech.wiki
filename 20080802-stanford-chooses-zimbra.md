@@ -26,4 +26,4 @@ While Zimbra’s recent wins, especially in the .edu space, are just cause for c
 
 It will remain to be seen if private corporations are able to pull their heads out of the proprietary software quicksand long enough to see that there is in fact a better way. So far few have, although HP’s aggressive adoption of OpenLDAP two years ago showed it is happening. The leaders seem to be in the financial sector, where Red Hat has made impressive gains throughout Wall Street data centers. Given their penchant for needlessly wasting money through sheer blissful (and, apparently, shareholder approved) ignorance, I’m not hopeful.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

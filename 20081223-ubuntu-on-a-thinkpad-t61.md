@@ -24,4 +24,4 @@ Always learning, as an old friend used to say.
 
 UPDATE: After running with 8.04 on the laptop for a few days I reinstalled with 8.10 to keep it consistent with my desktop at home, and in the hopes of solving the usb device detection issue (that finally manifested itself when I tried connecting my Palm through to my Win XP vm). So far the only big issue I had was being unable to log out as one user and in as another without crashing the X server. The temporary workaround for [this bug](https://bugs.launchpad.net/ubuntu/+source/nvidia-graphics-drivers-177/+bug/258357) is to roll back the proprietary nVidia driver from the latest version, 177, to 173.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

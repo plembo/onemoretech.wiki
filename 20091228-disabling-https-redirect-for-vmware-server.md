@@ -32,4 +32,4 @@ In my case the second solution proposed in the aforementioned thread worked just
 
 At that point you should be able to connect remotely using http (e.g. http://myserver.example.com:8222/ui).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

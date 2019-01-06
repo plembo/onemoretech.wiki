@@ -64,4 +64,4 @@ and here's a more ancient version you'll want to replace it with:
 
 Both of these are provided in the event: (a) you need to "fix" the display on a server you want to use; and (b) if someone forgets to back up the default configuration and it needs to be restored. While you're at it you might want to take my advice from [twm on Red Hat Enterprise](http://onemoretech.wordpress.com/2008/02/11/twm-on-red-hat-enterprise-and-elsewhere/) and add the "RandomPlacement" directive to a .twmrc for the user so you don't have to set each new open window. Or don't, and find out what I'm talking about.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

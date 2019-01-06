@@ -59,4 +59,4 @@ and rebooted.
 
 Look for other IPv6 stuff under /etc, like one of the configs under `/etc/bind9`, and be sure to comment them out. Did I mention that IPv6 support sucks? (Right now my little brother the PhD. is laughing because he gets Internet2 access through the university he works for).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

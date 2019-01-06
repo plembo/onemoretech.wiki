@@ -26,4 +26,4 @@ One of the main reasons I switched from Fedora to CentOS as my primary O/S on bo
 
 With this extension of support, even the CentOS 4 virtual machines I’m running for software testing will continue to have updates available for as long as I’ll need them. One factor in Red Hat’s decision may unfortunately be the inexplicable failure of many commercial hardware and software vendors to certify their products on RHEL 5, forcing most enterprises to continue running RHEL 4 longer than we (enterprise sysadmins) would have liked. Of course they (these plodding commercial vendors) may think that since their market is going to be dominated by open source in a few years anyway, there’s no point to reinvesting profits in their products more than absolutely necessary to keep companies from buying support from them. Which, equally unfortunately, may be a really long time. I know shops that are still running big deployments Solaris 7 or Windows 2000 (a few even on NT 4!) across their data centers. So tolerance for outworn operating systems is apparently very high.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -16,4 +16,4 @@ Upgraded the relevant machines to Fedora 22 tonight, in preparation for the rele
 
 > uBlock Origin is completely unrelated to the web site ublock.org: the donations sought by ublock.org are not benefiting any of those who contributed most to create uBlock...
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

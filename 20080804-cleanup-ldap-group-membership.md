@@ -155,4 +155,4 @@ Now there _is_ at least one thing that makes this script something less than opt
 
 Another thing to consider is that once your groups become numerous and/or populous enough this is going to run v-e-r-y slowly. I hit a wall, performance-wise when I got up over 1,000 groups with 4,000 to 5,000 members each using Sun Directory. Your mileage will vary, depending upon the server product you’re using. But this is not just a limitation of any given LDAP server product, it has been demonstrated that groups over 5,000 members each aren’t processed very well under the LDAP protocol they all use in common. All that coding and decoding according to ASN.1 rules . As far as I can see the only real solution there is to do such maintenance operations at the database level, something that will hopefully be a lot easier to do with directories that have an RDBMS backend like OID (Oracle Internet Directory).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

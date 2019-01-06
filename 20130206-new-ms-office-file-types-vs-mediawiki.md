@@ -20,4 +20,4 @@ With the proliferation of MS Office 2007+ we've been having problems with upload
 
 This will cause the software to skip verifying the MIME type. It technically opens up a security hole and so isn't a final solution, but at least it will get you working while researching the issue.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

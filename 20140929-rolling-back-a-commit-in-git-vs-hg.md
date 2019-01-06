@@ -38,4 +38,4 @@ Resets the pointer to the previous commit.
 
 Reverts files changed in the now rolled back commit to what they were before. If you haven't yet done a commit, but have done an add, hitting "git reset" will roll back the add. This is different from situations in which you want to roll back a change to a file, like an edit or a wholesale delete. In such cases you'll use the [git checkout](http://git-scm.com/docs/git-commit) command. Always use "git log" and "git status" to show previous commits (including commit IDs) and current repo state, especially when sharing a repository among multiple developers or where you have multiple copies of the same repo.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

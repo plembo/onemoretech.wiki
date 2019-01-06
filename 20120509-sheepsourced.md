@@ -18,4 +18,4 @@ Really good comment over on [The Register](http://forums.theregister.co.uk) by s
 
 (emphasis added) Undeniably brilliant, frighteningly wise.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

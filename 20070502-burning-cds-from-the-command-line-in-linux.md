@@ -70,4 +70,4 @@ To have the drive burn your iso image (here we’ll call it “cdrom.iso”):
 
 The “:ATA” flag lets the program know this is an ATA, not a SCSI, drive. I usually add “-eject” so I’ll know when the burn is done. The “-speed” switch is optional, I use it more out of habit than anything else (slower burns are sometimes less error-prone).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -29,4 +29,4 @@ To change from DS6-migration to DS6-mode:
 
 And to change back to DS5 mode: Don't even go there. "Never retreat, [never surrender!](http://www.youtube.com/watch?v=bI5hi4c4y9k)" References: [Password Policy Compatibility](http://docs.oracle.com/cd/E20295_01/html/821-1220/password-compatibility.html#scrolltoc), DSEE 11g Administration Guide.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

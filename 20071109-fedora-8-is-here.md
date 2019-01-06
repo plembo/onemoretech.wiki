@@ -20,4 +20,4 @@ One of the things I’ll be thinking about until then is whether to go back to [
 
 When I’m ready, it will probably be a fresh install for the main workstation at home even if I stick with Fedora. I’ve got tons of 3rd part repository stuff on there and I wouldn’t want to waste time resolving the inevitable collisions between all those nonstandard libraries with whatever the Fedora guys have come up with.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

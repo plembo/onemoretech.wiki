@@ -32,4 +32,4 @@ That and the sad fact that most normal people don’t keep track of how many tim
 
 Like those millions of British citizens who woke up this morning to find out they couldn’t access any of their government’s web sites because someone at Microsoft decided those web sites are unsafe.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

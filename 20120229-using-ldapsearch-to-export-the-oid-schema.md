@@ -28,4 +28,4 @@ The search filter needs to be either for cn or objectclass, and the scope must b
 
 2\. You could write a script that would iterate through the LDIF file and only named objectclasses and attributetypes you're interested in adding to the other directory, kind of an LDIF rewrite kind of thing like [this](http://onemoretech.wordpress.com/2008/12/05/point-restore-of-ldap-entries/).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

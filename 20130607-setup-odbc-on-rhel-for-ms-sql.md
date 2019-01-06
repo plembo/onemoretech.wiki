@@ -73,4 +73,4 @@ Note: Use this command to list all available DSNs:
     
     odbcinst -q -s
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

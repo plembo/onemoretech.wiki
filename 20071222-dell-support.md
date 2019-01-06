@@ -34,4 +34,4 @@ Of course, given the fact that I used to to be a professional hardware tech, I p
 
 As for the corrupted O/S. Well, that’s one advantage to being an RHCT.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -22,4 +22,4 @@ We’ve reached, or are about to reach, a turning point, I think. There are many
 
 For every cause there is an effect.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

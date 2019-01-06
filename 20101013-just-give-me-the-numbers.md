@@ -39,4 +39,4 @@ A daily report could be generated with something like this (found in [this artic
     4 group by TO_CHAR(log_date, 'YYYY-MM-DD'
     5 ORDER BY 1;
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

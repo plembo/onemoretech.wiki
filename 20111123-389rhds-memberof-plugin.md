@@ -64,4 +64,4 @@ The script works by setting up a background [memberOf task](http://docs.redhat.c
 
 (use ldapadd, or ldapmodify with the "-a" switch)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

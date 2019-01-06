@@ -22,4 +22,4 @@ While alot of the commentary has focused on the bad actors involved and their pr
 
 So in addition to being a readily accessible source of valuable educational information on all sorts of topics, [Wikipedia](http://www.wikipedia.com/) can now also serve as a sort of moral barometer for the staff at various government and private organizations. A double public service that deserves the [support](http://wikimediafoundation.org/wiki/Fundraising#Donation_methods) of all those who value the truth.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

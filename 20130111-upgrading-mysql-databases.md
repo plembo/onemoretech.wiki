@@ -24,4 +24,4 @@ Here's the man page on what this does in the background:
 
 Check the output carefully for any recommended actions (you might want to invoke the "script" command before starting to pipe the console session to a file for later review). In my case the tool advised me to dump and then reload two databases in particular in order to properly fix them.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

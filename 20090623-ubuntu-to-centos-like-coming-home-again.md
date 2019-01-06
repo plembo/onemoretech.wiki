@@ -28,4 +28,4 @@ Oh, and THANK GOD FOR [DAG WIEERS](http://dag.wieers.com/blog/) AND [RPMFORGE](h
 
 Without their hard work I’d still be compiling all the stuff I need that that upstream doesn’t ship!
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

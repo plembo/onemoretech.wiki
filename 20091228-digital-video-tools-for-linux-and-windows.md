@@ -20,4 +20,4 @@ On Windows, after playing around with the Windows Movie Maker, I discovered [Win
 
 Happily, video editing can be done on both Linux and Windows with the same application: [avidemux](http://fixounet.free.fr/avidemux/). This little program is pretty intuitive and lets you do basic editing of most kinds of video files. It can also be used to convert video from one format to another (e.g. avi to mp4 video with aac audio). There’s a [documentation wiki](http://www.avidemux.org/admWiki/index.php?title=Main_Page) that provides lots of good information on how to use it.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

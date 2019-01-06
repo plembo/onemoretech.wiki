@@ -36,4 +36,4 @@ Of course setting the “o” switch for tar when logged in as anything other th
 
 By simply removing the offending “o”, I was able to install the patch successfully. Again, the problem for me was that it would fail to restart the directory server if it were configured for a port under 1024. In my case I changed the listening port to something higher before applying the patch and then changed it back to 389 when done.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

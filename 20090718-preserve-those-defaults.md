@@ -22,4 +22,4 @@ Two lessons here:
 
 2\. The Apache config that ships with Red Hat Enterprise Linux/CentOS comes with lots of really cool stuff turned on by default, and while in some ways elegant can also be … inscrutable. That’s not entirely Red Hat’s fault. Over the years Apache has grown more complex, while its documentation has become ever less comprehensible. As a result my advice is to change as little as possible. Only turn off features when you absolutely have to, and add nothing unless you really need it.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

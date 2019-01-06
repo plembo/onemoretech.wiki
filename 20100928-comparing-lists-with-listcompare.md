@@ -57,4 +57,4 @@ Here’s the code I came up with do do the job, using List::Compare’s `get_uni
     	
     __END__;
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

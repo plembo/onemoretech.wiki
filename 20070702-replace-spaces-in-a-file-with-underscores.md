@@ -24,4 +24,4 @@ Helpful for making those Windoze to UNIX transitions:
         rename( $old, $files);
     }
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

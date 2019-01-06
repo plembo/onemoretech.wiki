@@ -14,4 +14,4 @@ post_type: post
 
 Looking around for RHEL 6 rpms for mozldap, the [LDAP SDK for C](https://wiki.mozilla.org/LDAP_C_SDK) from Mozilla (nee Netscape).  John Dennis is one of the [FreeIPA](http://freeipa.org) developers who has kindly made rpms for its component parts, including mozldap, available up in his [home directory](jdennis.fedorapeople.org) on fedorapeople.org. Here's a link to the [64-bit rpms for RHEL 6](http://jdennis.fedorapeople.org/ipa-devel/rhel/6/x86_64/os/).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

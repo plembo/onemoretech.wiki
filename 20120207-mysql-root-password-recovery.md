@@ -62,4 +62,4 @@ and log in as root to test.
     Type 'help;' or 'h' for help. Type 'c' to clear the buffer.
     mysql>
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

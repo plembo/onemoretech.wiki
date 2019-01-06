@@ -40,4 +40,4 @@ This should scroll 200 entries at a time, stopping after earch "page" of 200 to 
 
 As far as I know the exact syntax of that last one doesn't show up in examples outside of this site (but I hope it will!). You're welcome.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

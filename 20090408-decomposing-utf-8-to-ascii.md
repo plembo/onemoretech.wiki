@@ -14,4 +14,4 @@ post_type: post
 
 Handling international characters can be a chore, no doubt about it. Translating between character sets can be done in a lot of different ways. In my environment one essential task I need to perform is the decomposing of user first and last names that include international characters into their approximate ASCII equivalents. Say “S
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -138,4 +138,4 @@ cn=Size Limit Rotation Policy,cn=Log Rotation Policies,cn=config
 
 If you want to customize the values provided in a policy do not modify the existing policy. Instead, create your own custom entry rooted in the appropriate policy container by using the built in entry as an example. Always remember to give your custom policy a unique cn in both its dn and the body of the entry.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

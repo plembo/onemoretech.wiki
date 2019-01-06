@@ -44,4 +44,4 @@ That last number looks pretty bad, but this _is_ a test db, and we _are_ in a me
 
 There’s more info on how all this works on [OTN](http://www.oracle.com/technology). One very good article is [Automatic Shared Memory Management](http://www.oracle.com/technology/pub/articles/10gdba/week17_10gdba.html). Of course the author of that article had the advantage of something like 8 Gb or more of system memory to work with (his pools add up to 5 Gb, which means the total RAM would need to be somewhat more to cover application and operating system overhead).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

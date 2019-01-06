@@ -14,4 +14,4 @@ post_type: post
 
 I’ve got a [Listmania ](http://www.amazon.com/gp/help/customer/display.html/104-7417779-7567143?ie=UTF8&nodeId=14279651) list on [Amazon](http://www.amazon.com) called “[Managing LDAP”](http://www.amazon.com/Managing-LDAP/lm/SZLRC4NCPTMZ/ref=cm_lm_byauthor_title_full/104-7417779-7567143), my picks for books that every directory admin should have on their bookshelf.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

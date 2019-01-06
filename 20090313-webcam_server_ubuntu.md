@@ -14,4 +14,4 @@ post_type: post
 
 webcam_server, a streaming video server for Linux
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -32,4 +32,4 @@ Output would look something like:
 
 Number of uniquemembers will be in the leftmost column.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

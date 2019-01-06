@@ -55,4 +55,4 @@ Here's a one-liner to archive a group of log files created within the last 10 da
     
     find . -type f -name "*log*" -mtime -10 -exec tar rvf example-logs.tar {} \;
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

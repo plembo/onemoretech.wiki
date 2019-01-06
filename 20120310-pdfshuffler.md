@@ -18,4 +18,4 @@ post_type: post
 
 Because the pdfshuffler package showed up on an EPEL search from a Scientific Linux 6 machine, you'd think all the dependencies would be covered. No such luck. Turns out that pypoppler for RHEL 6 is a dependency, but unlike pdfshuffler, isn't in the stable EPEL repo. It's only in testing. To get around this I temporarily enabled epel-testing.repo to install that package and then was able to get pdfshuffler up and running.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

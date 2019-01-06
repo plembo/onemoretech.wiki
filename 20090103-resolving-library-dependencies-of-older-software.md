@@ -42,4 +42,4 @@ and then copied the files under libstdctmp/usr/lib into /usr/lib32 (/usr/lib bei
 
 ![](/wp-content/images/sundsconsole_ubuntu1.png)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

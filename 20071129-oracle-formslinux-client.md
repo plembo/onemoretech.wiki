@@ -69,4 +69,4 @@ Here are the changes in context (highlighted in green):
 
 That’s all there is to it.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

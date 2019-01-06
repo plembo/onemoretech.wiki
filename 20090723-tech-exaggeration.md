@@ -36,4 +36,4 @@ It’s actually quite amusing to watch them stumble along, discover how badly th
 
 Too bad that in the meantime real money is being flushed that could go to things that actually count.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

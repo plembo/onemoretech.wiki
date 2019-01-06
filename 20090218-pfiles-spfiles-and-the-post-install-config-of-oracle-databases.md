@@ -81,4 +81,4 @@ So what does a pfile look like? I’m glad you asked. Here’s the one I used to
 
 Those last five lines are the ones that I needed to have set. The others were nls_length_semantics, qurery_rewrite_enabled and query_rewrite_integrity.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -86,4 +86,4 @@ Output should look like this:
     modifying entry "cn=myuser1,cn=users,dc=example,dc=com"
     modifying entry "cn=myuser5,cn=users,dc=example,dc=com"
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

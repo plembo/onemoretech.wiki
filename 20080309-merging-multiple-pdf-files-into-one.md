@@ -20,4 +20,4 @@ Just the kind of thing you really need to know how to do on the Sunday afternoon
 
 Where “olpc.pdf” is your final merged (in this case, 2 page) .pdf, and “2007_OLPC-1.pdf” and “2007_OLPC-2.pdf” were the single page originals. Don’t you just love open source? See Francis Wright's [PDF FAQ](http://centaur.maths.qmw.ac.uk/Info/pdf-faq.html) for more. Note: Keep in mind that if you’re confined to the Windows plaform in your daily work, you can still use ghostcript to do things like this. All you have to do is install [Cygwin](http://cygwin.com) from [Red Hat](http://www.redhat.com) and be sure to check the ghostcript package for installation.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

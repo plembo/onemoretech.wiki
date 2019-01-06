@@ -35,4 +35,4 @@ Red Hat’s policy on multimedia formats can be found [here](http://fedoraprojec
 
 A description of the formats supportable by gstreamer can be found [here](http://wiki.songbirdnest.com/Developer/Articles/Media_Cores/GStreamer_Setup/GStreamer_Plugins_Guide), broken down by plugin.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

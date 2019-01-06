@@ -21,4 +21,4 @@ Although I've got a [minidlna](https://github.com/azatoth/minidlna) server runni
 
 That first preference has been in Firefox's config for awhile. Not sure about the second. When I finally got in there I found that both were set to true. Setting "media.gstreamer.enable-blacklist" to "false" restored mp3 playback for me. Note that this preference may/will be changed on your next browser upgrade, so be vigilent! Being a licensee of the mp3 codec implemented for gstreamer (by purchasing Fluendo's [OnePlay Codec Pack](http://www.oneplaydirect.com/oneplay/oneplay-codec-pack/)), I think I have a right to use my web browser of choice to access mp3 content.[1] I know that isn't the case for every Linux user, many of whom use the unlicensed implementation in gstreamer-plugins-ugly. Cue the inspirational promotional video, legally shared on [YouTube](https://www.youtube.com): [youtube https://www.youtube.com/watch?v=BTDUDRIEifQ&w=560&h=315] [1] That's not a legal opinion, of course. The Rules of Professional Conduct explicitly state that retired attorney's aren't allowed to give legal opinions.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

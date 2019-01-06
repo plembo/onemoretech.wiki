@@ -40,4 +40,4 @@ Yesterday, [Jonathan Schwartz](http://en.wikipedia.org/wiki/Jonathan_I._Schwartz
 > 
 > Posted by A Sun Employee on August 24, 2007 at 01:55 AM PDT #
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -28,4 +28,4 @@ When I first started working with OpenLDAP I quickly learned that hacking the sc
 
 The aggravating thing is that I’ve loaded similar data, in fact data that had not had a fraction of the scrubbing, into both Netscape family (Sun, Fedora/RedHat) and Oracle directories without this much trouble — once again demonstrating that open source is _not_ for amateurs.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

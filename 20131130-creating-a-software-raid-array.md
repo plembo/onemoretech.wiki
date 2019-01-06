@@ -85,4 +85,4 @@ Enter the following commands (in this order): **n** (to create a new, empty, par
     /dev/mapper/fedora-home  7.6G   61M  7.1G   1% /home
     /dev/mapper/vg1-data     1.8T  125G  1.6T   8% /data
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

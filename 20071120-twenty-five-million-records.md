@@ -38,4 +38,4 @@ If it was me in change I’d have Chancellor Darling escorted from the building 
 
 P.S. The really serious part of this is that most of the supposedly “unbreakable” password protection schemes on the market rely on a Windows executable to block access to the data. These are easily bypassed by simply mounting the disk on another OS platform, like Linux, and yanking the data off from there. In the past I’ve easily defeated these kinds of systems, along with relatively primative forms of data encryption by doing just that and then running `strings` against the files on disk.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

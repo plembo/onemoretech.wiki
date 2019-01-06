@@ -70,4 +70,4 @@ This is an adaptation of something I've had running on my Linux boxes at home fo
 
 Most Korn and Bourne derived shells recognize braces, "{ }", as delineating shell variables. It's a good idea to use them whenever combining variable text with symbols or other characters (like "_") to avoid confusing the shell into thinking you're declaring a new variable. Not sure why but like many sysadmins (or former sysadmins in my case) I actually like doing shell programming -- even though even something as simple as this script could probably be written just as easily (or more easily?) in perl. I guess there's a certain amount of satisfaction to be derived from being "bi-lingual".
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

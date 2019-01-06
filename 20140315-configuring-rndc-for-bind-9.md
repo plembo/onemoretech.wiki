@@ -80,4 +80,4 @@ Because named.conf should be world-readable (but only writable by root), I use t
 
 Run rndc status to confirm the utility can talk to the server.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

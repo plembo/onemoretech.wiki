@@ -74,4 +74,4 @@ The CentOS Directory Console (identical to the “389console”) is invoked with
 
 ![CentOS Directory Console](/wp-content/images/centosdsconsole-300x222.png)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -65,4 +65,4 @@ Decided to try installing [ownCloud](http://www.owncloud.org) this evening (well
 
 And for heaven's sake, don't forget php-imap! :-)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

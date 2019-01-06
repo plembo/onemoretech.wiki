@@ -68,4 +68,4 @@ Then run the command to delete by chain (either PREROUTING, POSTROUTING or OUTPU
 
 Keep in mind that if you were to start by deleting rule #1, the rule just below it becomes rule #1. A good practice is to relist things after each delete to avoid confusion (and deleting something you want to keep!).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

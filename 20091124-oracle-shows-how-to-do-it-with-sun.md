@@ -20,4 +20,4 @@ You don’t see many articles dealing with integrating Sun DSEE (Directory Serve
 
 A guy can hope though.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

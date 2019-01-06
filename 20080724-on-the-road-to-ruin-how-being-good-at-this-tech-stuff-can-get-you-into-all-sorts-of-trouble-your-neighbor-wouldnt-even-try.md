@@ -36,4 +36,4 @@ All this just to run Linux on my work machine.
 
 If SP3 had just loaded without blowing the thing up I could have spent the evening finishing another chapter in The Peloponnesian War.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

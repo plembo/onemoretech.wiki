@@ -26,4 +26,4 @@ And here's the opening to an overview by ZDNet's Robin Harris, [Death by PowerPo
 
 The answer of Microsoft and others to all this has been along the lines of "guns don't kill people, people kill people", which although technically correct skirts the issue. A more constructive approach might be something like, "Who in their right mind would use PowerPoint to present the facts needed for a life-or-death decision? I mean, it isn't like all that was at stake there was shareholder's money!"
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

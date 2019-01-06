@@ -14,4 +14,4 @@ post_type: post
 
 Just musing today about whether most of the material here would be better presented on a wiki than a blog. Anyone with suggestions please feel free to e-mail me.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

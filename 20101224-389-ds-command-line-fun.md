@@ -31,4 +31,4 @@ For these reasons I use **setup-ds.pl** as root to set up my additional instance
 
 Once the new instance is up and running, you’ll want to register it with the admin server so you can control it with the gui console. For this run **register-ds-admin.pl** as root. It will prompt you for the admin server manager (cn=directory manager) password, as well as the password for the instance to be registered.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

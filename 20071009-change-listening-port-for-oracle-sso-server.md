@@ -32,4 +32,4 @@ Here’s the procedure:
 
 So there it is.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

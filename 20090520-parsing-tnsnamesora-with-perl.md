@@ -42,4 +42,4 @@ Note that this script is ultra sensitive to any deviation from the â€œstandardâ€
 
 Fixing up the lines to meet the latter format got the script working again as required.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

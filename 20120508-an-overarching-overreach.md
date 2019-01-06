@@ -18,4 +18,4 @@ If you were to listen to the mainstream press (and their "experts") yesterday's 
 
 The comment that "some journalists are surprised or confused, because they have been listening to a steady flow of Oracle FUD from the wrong people" resonates with my own experience of press cluelessness over specialized cases when I was lawyering in the federal courts over 30 years ago.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

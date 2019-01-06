@@ -24,4 +24,4 @@ The [Department of Defense](http://www.defense.gov/) has a page on using open so
 
 More news about U.S. government adoption of open source can be found over at [Open Source for America](http://opensourceforamerica.org/) (OSFA).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

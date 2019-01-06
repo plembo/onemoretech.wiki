@@ -26,4 +26,4 @@ I’ve found this little tool without peer when capturing images for documentati
 
 ![MWSnap](/wp-content/images/mwsnap.jpg)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

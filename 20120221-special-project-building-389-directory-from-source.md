@@ -19,4 +19,4 @@ Wanted to try this because I really, really would like to deploy [389 directory]
 
 and a "make" and "make install". Found the setup-ds.pl script under /opt/dirsrv/sbin. Setting up a new instance called "localhost" created it under /opt/dirsrv/var/lib/dirsrv/slapd-localhost. Have not tested thoroughly yet, so I'm not sure what limitations there might be (can I get LDAPS working?). This was just the core directory server. Will leave mucking around with the console for later. A higher priority would be flattening the file system paths a bit to get "/opt/dirsrv/etc" rather than "/opt/dirsrv/etc/dirsrv", or "/opt/dirsrv/var/lib/dirsrv/slapd-localhost" to "/opt/dirsrv/var/slapd-localhost" or even "/opt/dirsrv/slapd-localhost" like I can do with DSEE. Ultimately I'd like to come up with a zip distribution of my own that I can deploy to any server I like. One of the challenges in doing something like that is understanding, in detail, all the dependencies that need to be in place.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -22,4 +22,4 @@ Of course I won’t be taking the first step here at home anytime soon. My “us
 
 I am, however, thinking about replacing the bathroom scale with one that reports your weight in kilograms …
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

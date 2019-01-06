@@ -22,4 +22,4 @@ It’s all over now, except for what will certainly be months or even years of m
 
 Someone have a beer for me (hypertension sucks).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

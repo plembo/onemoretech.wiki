@@ -29,4 +29,4 @@ While Google’s still unannounced decision to purge Windows desktops from its i
 
 The real challenge is to make our users themselves begin to “drive defensively”. That will be particularly difficult given the reluctance of most enterprises to provide meaningful security training to users, even back in days of plenty. It will be even harder in a global corporate culture where “exceptions” to a security “rule” are often blithely approved by both technology and business management with nary a second glance.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

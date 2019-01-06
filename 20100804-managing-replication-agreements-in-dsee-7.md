@@ -86,4 +86,4 @@ Status can be checked with the "dsconf show-repl-agmt-status" command. **For mul
 
 Check the status using the "show-repl-agmt" option and you're done. There are a number of optional steps I've skipped here for brevity, like configuration of a changelog. The [DSEE Administration Guide](http://docs.sun.com/app/docs/doc/821-1504) was (and continues to be) quite good on this topic (among others), and should always be at your side.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

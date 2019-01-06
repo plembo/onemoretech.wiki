@@ -114,4 +114,4 @@ Here is the complete script (outside of regexes, a “” indicates line continu
 
 `
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

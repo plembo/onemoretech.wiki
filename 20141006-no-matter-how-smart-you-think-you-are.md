@@ -18,4 +18,4 @@ Tech people are supposed to be smart. And they are. But no one is ever smart eno
 
 Probably the most important part of this presentation comes at the beginning when Prof. Duane tries to describe the inconceivable complexity of the tens of thousands of legal provisions operative here in the United States. The second most important are the vivid descriptions of how seemingly innocuous statements can result in even innocent people being convicted of crimes they did not commit. The third is that, at least when it comes to the law, anyone who isn't a lawyer really needs to throttle back their ego and ask for help. So, watch this video. All of it. Maybe more than once. And always remember, if you are a U.S. citizen on U.S. territory, invoking your right not to incriminate yourself under the Fifth Amendment to the U.S. Constitution is not an act of civil disobedience. It is an act consistent with true respect for law and order.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -38,4 +38,4 @@ Omnibus documentation for 11g Identity Management, including OAM, is [here](http
 
 Weblogic 11g documentation is [here](http://www.oracle.com/us/products/middleware/index.html).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

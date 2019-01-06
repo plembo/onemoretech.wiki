@@ -30,4 +30,4 @@ There’s no guarantee that extensibleobject will be supported by all LDAP serve
 
 As part of a project to put my personal address book in LDAP I recently added the evolutionperson objectclass and its constituent attributes, including the very useful birthDate and anniversary, to my home directory server. Rather than use this new objectclass or create a custom class, I’ve decided to simply add the extensibleobject objectclass to each of my entries so that I can add the attributes I need without running afoul of schema checking. It’s a practical solution to a practical problem that has the enormous benefit of keeping things as simple as possible. And that’s always a good thing.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

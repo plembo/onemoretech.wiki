@@ -16,4 +16,4 @@ A couple of days ago I switched the desktop background on my SL (Scientific Linu
 
 OK, so it doesn't take much to make me happy after 18 hours without sleep.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

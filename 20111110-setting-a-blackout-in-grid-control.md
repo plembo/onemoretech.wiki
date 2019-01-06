@@ -68,4 +68,4 @@ This syntax is not at all intuitive, and the documentation really does the subje
 
 Which blacks out Discoverer for your weekend. Good times.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

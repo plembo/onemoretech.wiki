@@ -50,4 +50,4 @@ Exporting an OpenAM configuration is performed using the ssoadm utility (see my 
 
 The ldapsearch command used is what ships with OpenDJ. In my builds I create a ds-app1.env file in the opendj system user's home that can be used to automatically put this in your path when sourced.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

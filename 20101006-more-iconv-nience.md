@@ -30,4 +30,4 @@ The //TRANSLIT switch, although not documented in RHEL’s man pages on iconv or
 
 Which is exactly what the doctor ordered in this case.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

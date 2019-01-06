@@ -90,4 +90,4 @@ Before getting into the details of how to respond to the prompts, here are some 
 
 The Fedora Directory installer is still (thank God) curses based. That means you don’t need to fire up X to use it, and the install proceeds pretty briskly along without the usual hesitation (and smearing) that those of us who have to install the latest Sun and Oracle directories have to deal with (there is actually a way to do both of the latter from the command line, but the interfaces are … clumsy).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -26,4 +26,4 @@ Be sure to recompile the configuration after making your changes, using the comm
 
 Note that the position of the parameter really doesn't much matter but it's probably best to nest it rather than simply append it, I chose a position in between the command that defines the default console font and the rd.lvm.lv command. Restart the system to effect this change. To confirm the change is enabled in the running kernel, use cat /prod/cmdline after restarting. Test by opening a shell window and issuing a "reboot" at root.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

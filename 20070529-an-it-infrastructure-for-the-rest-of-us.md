@@ -28,4 +28,4 @@ Don’t even get me started on the galaxy of Perl and PHP modules that are avail
 
 Although I continue to believe that the price points for Red Hat subscriptions need adjustment in a downward direction, I recognize that this is an easy opinion for someone to have who isn’t trying to keep up with the exponential increase in the demand for their services that Red Hat faces. Hopefully they will be able to properly balance profits with reinvestment so that the ultimate cost of a subscription will continue to reflect the real value provided to their customers.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

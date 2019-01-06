@@ -30,4 +30,4 @@ Right about here (starting at line 67 in an unmodified header.jsp file, new stuf
 </DIV>  
 <!– end header –>`
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

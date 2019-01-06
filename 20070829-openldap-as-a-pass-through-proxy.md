@@ -68,4 +68,4 @@ The slapd executable is the one we built from source and installed to “/opt”
 
 P.S. If you’re having trouble getting slapd to come up, use the “-d” option with some value (I usually just use “1”) to get debugging info echoed to the console — keep in mind that this will cause slapd _not_ to fork and it will only stay up only so long as the console you invoked it in is up. In addition, you can actually log via syslog by specifying “-l LOCAL6” or another logging facility on the command line, and defining the log path in /etc/syslog.conf (be sure to reload syslog with the new config info).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -24,4 +24,4 @@ I had tried installing [CentOS](http://www.centos.org) 4 x86_64 some time ago wi
 
 Of course I wasn’t so lucky. Basic problem turned out to be that I needed to Enable the [Execute Disable](http://www.intel.com/business/bss/infrastructure/security/xdbit.htm) feature (also known at the “NX” bit in AMD processors) in the BIOS. Apparently gdm issues a call when you try logging out of the desktop that triggers a kernel panic. Who woulda thunk. Also still have to remove “/rhgb quiet” from the grub.conf line that loads the kernel to avoid crashing the X server. Going to investigate that further to see if I can avoid that. Maybe do some more experimentation tommorrow.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

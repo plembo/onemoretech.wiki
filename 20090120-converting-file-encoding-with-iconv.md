@@ -52,4 +52,4 @@ UCS-4, UCS-4BE, UCS-4LE, UCS2, UCS4, UHC, UJIS, UK, UNICODE, UNICODEBIG, UNICODE
 
 Well, you get the idea. All the usual suspects are covered. Which just about makes my day.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

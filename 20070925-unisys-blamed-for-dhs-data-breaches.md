@@ -26,4 +26,4 @@ Ironically, as an employee of a Unisys customer in the past I’ve been less tha
 
 There’s lots of bullsh*t on both sides, by contractors and by government agencies, in every corner of government IT. The truth is they’re all ineptly led and because of that also extraordinarily poorly resourced. So poorly resourced that if it were judged by the standards of my old profession, it would be considered actionable malpractice. Unfortunately the ultimate remedy available there, disbarring the managing partners of the firm, isn’t available either in the private consulting or government world.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -24,4 +24,4 @@ Basically it says, recursively (-r) go out to the url specified and go only 1 le
 
 A good article that helped me with this was Jeffrey Veen’s [MP3 Blogs and wget](http://veen.com/jeff/archives/000573.html), which I highly recommend.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

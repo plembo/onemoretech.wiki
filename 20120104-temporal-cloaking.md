@@ -16,4 +16,4 @@ That's right. Temporal cloaking. DARPA has demonstrated it. The details appeared
 
 > Remarkable progress has been made in developing materials that can manipulate electromagnetic waves in a way that is impossible with natural structures, culminating in the design of spatial cloaks with the potential to hide an object within a 'hole in space'.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

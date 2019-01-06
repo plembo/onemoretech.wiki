@@ -92,4 +92,4 @@ Here’s a snapshot of my actual first disk:
 
 Swap on my system is 4G (mostly to accommodate the requirements of any memory hungry Java apps that I might be testing).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

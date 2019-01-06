@@ -18,4 +18,4 @@ Of course good software development, particularly for web applications, should a
 
 While I think that some web standards could use a little loosening up (take a look at a typical web page in the [w3c’s](http://www.w3.org/) [Amaya](http://www.w3.org/Amaya/) “standards only” web browser to see what I mean) and vendors to show some discretion in their zeal to adhere (the annoying refusal of the [Firefox 3](http://developer.mozilla.org/en/docs/Firefox_3_for_developers) team to make changes in the latest issue to allow connections to sites protected by nonconforming SSL certificates), a line has to be drawn somewhere. Proprietary features that force adoption of nonstandard methods would be where I’d put it.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

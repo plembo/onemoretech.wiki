@@ -18,4 +18,4 @@ NM State University's Malynda Chizek has been working on the problem of methane 
 
 ![](http://onemoretech.files.wordpress.com/2012/10/mars_methane_map.jpg?w=300&h=168) (Map from article by Michael Schirber, [Methane Debate Splits Mars Community](http://www.astrobio.net/exclusive/4211/methane-debate-splits-mars-community), [Astrobiology Magazine](http://www.astrobio.net), 12 Sept 2011). Doesn't look like a very dead planet to me*. ![](http://onemoretech.files.wordpress.com/2012/10/cowsonmars.jpg?w=300&h=153) (Credit image to [Cows on Mars](http://cowonmars.blogspot.com/2012/09/cows-on-mars-are-intelligent-as.html)). *Chizek, like most of the scientific community, is still neutral on the issue of whether the methane detected is of biological origin. Observations made by the Curiosity rover may decide it, but thus far no data related to methane has yet been released by NASA.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

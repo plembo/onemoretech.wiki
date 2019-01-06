@@ -38,4 +38,4 @@ For those who’ve never tried it, remotely administering Unix hosts, particular
     
     __END__;
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

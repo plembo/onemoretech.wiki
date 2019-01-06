@@ -32,4 +32,4 @@ Finally, you'll also want to change the display_name (published as "Nick Name") 
 
 So there, you've done it. Renamed your application super administrator so that it appears to be a mere manager.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

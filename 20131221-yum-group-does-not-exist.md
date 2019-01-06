@@ -38,4 +38,4 @@ In my case this downgraded me to yum-3.4.3-99.fc19. If you do this be sure to ad
 
 That will prevent an open-ended "yum upgrade" from updating yum back to the broken version. In my case re-configuring to disable "groups as objects" treatment resulted in everything returning to normal, and so I was able to update back to the latest version of yum (after removing the exclude line from yum.conf).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

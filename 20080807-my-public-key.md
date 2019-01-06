@@ -48,4 +48,4 @@ sLBxNFqzEt+lmYLdPVM5JfvWMz2t4oWQwSrkQYA8rvyGXI04+Pu81a7psw==
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
-Copyright 2004-2017 Philip Lembo
+Copyright 2004-2019 Philip Lembo

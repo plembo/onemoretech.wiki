@@ -40,4 +40,4 @@ The rewrite worked without the RewriteCond statement, but I think it's safer to 
 
 Note: I really wanted to use superscript for these notes, but the font applied by this wordpress.com supplied theme was just too damn small. So I fell back to using bracketed numbers like we did back in the bad old days when [TeX](http://tug.org/) was the weapon of choice for computer-saavy grad students. I printed all the papers I wrote for my Masters degree on a daisy wheel printer (whose CP/M driver was the one and only piece of software I ever wrote in assembler -- in between trial calendar calls!) formatted with [TeX](http://tug.org/) for [CP/M](http://www.cpm.z80.de/) \-- after composing them using Eric Meyer's [VDE](https://sites.google.com/site/vdeeditor/Home).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

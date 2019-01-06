@@ -64,4 +64,4 @@ Further down the line “LDADM LDSRV = DSROOT,DSINIT,SYSUTIL,KILL” means that 
 
 There are almost unlimited variations on the above. For example, you could include /bin/bash in a command alias (e.g. Cmnd_Alias ROOTSH=/usr/bin/bash), allowing anyone associated with it to shell to root (not that I recommend this).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

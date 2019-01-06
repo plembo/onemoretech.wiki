@@ -42,4 +42,4 @@ Quoting almost entirely from the above-cited thread:
 
 If all goes well the system should boot sans the “unable to access resume device” error. If not, you should be able to boot using your original initrd by choosing the second boot entry displayed by grub.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

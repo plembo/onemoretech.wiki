@@ -31,4 +31,4 @@ Note that the semicolons are required, if you leave them out the system will not
 
 Note: I did have one rather nasty bit of fallout from making these changes: VMware Server wouldn’t restart. I was able to get it functioning again by removing the domain component from the hostname (e.g. changing from “myhost.example.com” to “myhost”).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -21,4 +21,4 @@ As much as I hate to admit it, the late Steve Jobs was right about something: Ad
 
 Adobe claims that their 64-bit installers contain both the 64-bit and 32-bit versions of the plugin. That may be technically accurate, but my recent experience has been that running the 64-bit installer for "Other Browsers" seems to confuse either 64-bit Windows 7 or 32-bit Firefox (if someone is willing to shell out a few hundred dollars for me to do the bug trace, I'd be up for trying to determine which). So Adobe Flash remains evil, no matter what platform or browser you run it on. The obvious solution is the one that Apple has already advanced: web developers should stop using Flash and start working in HTML 5. Given all the valuable time I've lost dealing with Flash-induced browser crashes my own feeling is that if the web development community doesn't act soon, I may just abandon Flash anyway and "do without". If enough users do the same maybe that will convince the development community to change.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

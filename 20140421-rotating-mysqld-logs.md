@@ -35,4 +35,4 @@ Had this logrotate script in place for awhile, before Red Hat started pushing on
 
 The above was lifted out of /etc/logroate.d/mysqld in Fedora 19. It was nice to see it now included in the latest updates because that leaves one less set of logs to maintain outside the logrotate system.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

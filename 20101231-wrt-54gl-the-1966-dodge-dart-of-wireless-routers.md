@@ -20,4 +20,4 @@ Of course, time moves on — as do network requirements. In my house it’s most
 
 Guess that calls for more research.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -55,4 +55,4 @@ Once that's done you should restart NetworkManager to make the change effective.
 
 Knowing how to do this really comes in handy is when running Linux on a laptop, where dynamically configured interfaces for both wired and wireless connections (especially those using WPA security) make doing things the old network.service impractical.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

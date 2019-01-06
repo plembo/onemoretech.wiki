@@ -18,4 +18,4 @@ The latest news from the [ISEE-3 Reboot Project](http://spacecollege.org/isee-3/
 
 June 13, 2014, [ISEE-3 Reboot Project Scheuled for DSN Doppler and Ranging Activity](http://spacecollege.org/isee3/isee-3-reboot-project-scheduled-for-dsn-ranging-activity.html). Yesterday the project [posted a report](http://spacecollege.org/isee3/isee-3-science-instrument-update-12-june-2014.html) confirming that ISEE-3 science package is fully powered up and able to return data. They also stated that a growing number of former mission investigators and their successors have been gathering to aid in the task of interpreting what the spacecraft is sending back. Exciting times. ![isee-3-reboot](http://onemoretech.files.wordpress.com/2014/06/isee-3-reboot.jpg?w=300)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

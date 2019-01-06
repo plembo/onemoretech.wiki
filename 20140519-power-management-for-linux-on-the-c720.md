@@ -95,4 +95,4 @@ Apparently this does not work for everyone. In that case you can manually create
 
 Invoke this same command when logging into the Gnome Shell by opening gnome-session-properties, clicking on the Startup Applications tab, hitting the Add button and creating a startup item. I named mine "Set backlight" and put "xbacklight -set 40" in the Command field. NOTE: Recent updates to the Gnome shell and supporting software, as well as the bump to the 3.17 kernel, have made C720 power management more... manageable. I'm still using powertop with tuned to fine... tune things, but overall the experience has improved greatly.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

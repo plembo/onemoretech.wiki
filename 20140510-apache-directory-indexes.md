@@ -33,4 +33,4 @@ If you're like me and link to quite a few directory listings, you might want to 
 
 Now create those files under /var/www/html/include (or wherever your DocumentRoot points to). HEADER.html: [code language="html" gutter="false"] <!DOCTYPE html> <html> <head> <title>Casa Lembo</title> <meta http-equiv="content-type" content="text/html; charset=utf-8"> <link rel=stylesheet href="/css/main.css"> </head> <body> <header> <h2>Casa Lembo</h2> <nav> <a href="http://onemoretech.wordpress.com">Onemoretech </a>&bull; <a href="http://www.bbc.com/news">Global News </a>&bull; <a href="http://tycho.usno.navy.mil/simpletime.html">Current Time </a></br> <a href="/media/podcasts/podcasts.html">Media Streams </a>&bull; <a href="/install/">Software Library </a>&bull; <a href="/media/">Shared Media </a>&bull; </nav> </header> <main> <article> [/code] And FOOTER.html: [code language="html" gutter="false"] </article> </main> </body> </html> [/code] Then restart Apache to make these changes effective. Test by going to one of the published directories and checking to see if the header displays.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -28,4 +28,4 @@ There are ways to make these kinds of mounts automatic, to mount on boot or remo
 
 For more on that see [How to mount remote Windows shares](http://wiki.centos.org/TipsAndTricks/WindowsShares).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

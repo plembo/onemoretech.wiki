@@ -46,4 +46,4 @@ The above config comes from [this](http://www.fedoraforum.org/forum/showthread.p
 
 Before going off and logging in again, be sure to delete ~/.gnome2/keyrings/default.keyring from every user’s home directory, including /root. You’ll be prompted to supply any WEP or other key for any secure wireless AP you want to connect to, but only once. You won’t be prompted for a keyring manager password.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

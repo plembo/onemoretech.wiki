@@ -32,4 +32,4 @@ This will do a recursive scan on everything under the "shared" directory but onl
 
 In general clamav provides a robust, reliable means of checking user files for virus infections. It is not designed to block malware or viruses operating in memory. That's the job of desktop malware and real-time antivirus services.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

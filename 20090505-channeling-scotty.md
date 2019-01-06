@@ -26,4 +26,4 @@ The app in use was Gnome’s [soundconverter](http://developer.berlios.de/projec
 
 Maybe it’s time to start looking for a reasonably priced quad-core machine that will take 8 Gb RAM.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

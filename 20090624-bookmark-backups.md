@@ -28,4 +28,4 @@ To do this dial up `about:config` and search for:
 
 By changing the value from false to **true** you’ll be instructing the browser to save existing bookmarks to bookmarks.html on every exit.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

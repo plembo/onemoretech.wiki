@@ -18,4 +18,4 @@ post_type: post
 
 Grabbed from [APOD](http://apod.nasa.gov/apod/ap110613.html), 13 June 2011. Full screen mode, with sound, is highly recommended.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

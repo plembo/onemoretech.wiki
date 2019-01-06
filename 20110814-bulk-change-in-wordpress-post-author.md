@@ -93,4 +93,4 @@ One of the really fun things about converting from one blog system to another is
 
 ` And, voila! All my posts are now authored by eldapo!
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

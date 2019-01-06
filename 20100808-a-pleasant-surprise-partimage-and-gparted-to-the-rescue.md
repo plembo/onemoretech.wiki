@@ -34,4 +34,4 @@ While I might be able to restore the image over the hard disk that will come in 
 
 Given the usual shipping times for this sort of thing, I expect that job will pretty much take all of next weekend to complete. All the more reason to try to relax and enjoy what’s left of this one.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -118,4 +118,4 @@ and then pick your background from the menus available. The simplest way to chan
 
 The location of the active background file can be found in /usr/share/backgrounds/beefy-miracle/beefy-miracle.xml
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

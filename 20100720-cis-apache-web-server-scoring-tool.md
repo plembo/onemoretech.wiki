@@ -136,4 +136,4 @@ Copyright 2003-2005, CISecurity. All rights reserved.
      [PASSED]       Directory entry for "/" is properly configured. allowoverride None
      [FAILED
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

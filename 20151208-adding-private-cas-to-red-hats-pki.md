@@ -18,4 +18,4 @@ As long as private CAs are a necessity, some way of making them part of the stan
 
 Basically it's a matter of priority. Being a true conservative when it comes to making global system changes, my approach in this case is to make my changes under /usr/share/pki. 2\. Given the rapidity of change in the security area, we're fast approaching the point where Red Hat and other companies may fall behind in updating key components like ca-bundle.crt. As a result, admins should be prepared to update it themselves. An up to date version of the ca-bundle.crt file can be downloaded from [here](http://curl.haxx.se/docs/caextract.html) (which is the home of the open source web tool [curl](http://curl.haxx.se/)). To use the updated ca-bundle.crt on a Red Hat system, copy the downloaded file to /etc/pki/ca-trust/source/anchors and run update-ca-trust. Put it in that location to ensure it is given the highest priority by the system.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

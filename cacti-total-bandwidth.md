@@ -50,4 +50,4 @@ H. Check Graphs.
 
 *On my Mikrotik router the factory default name for the first GB ethernet port, which is connected to the cable modem, is "ether1-gateway".
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

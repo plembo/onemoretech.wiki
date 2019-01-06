@@ -28,4 +28,4 @@ Well that didn’t last long. I’m editing this post inside a Firefox 2 window 
 
 Long live open source.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -22,4 +22,4 @@ Outputting MySQL query results to csv is easy.  SQL syntax is like this:
         -> enclosed by '"'
         -> lines terminated by '\n';
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -14,4 +14,4 @@ post_type: post
 
 Good introductory article, [Using wikis for project management](http://blog.thelemur.com/processes/using-wikis-for-project-management). One of the most important things to get right in technical projects is maintaining good communications among team members, as well as between the project and "the outside world". The humble wiki can be a powerful tool in that effort.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

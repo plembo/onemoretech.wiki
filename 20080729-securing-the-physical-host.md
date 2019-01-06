@@ -34,4 +34,4 @@ From this point on if you need to get control of the boot loader, you need to fi
 
 Of course the next big step is to encrypt the whole filesystem, which is a topic for another article. Once I figure out the best way to do it…
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

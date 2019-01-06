@@ -245,4 +245,4 @@ To enable TLS (Transport Layer Security). This protocol is newer than SSL, and d
     --bindDN "cn=Directory Manager" 
     --bindPassword xxxxxxx
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

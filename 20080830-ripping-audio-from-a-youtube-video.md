@@ -33,4 +33,4 @@ Anyone who still isn’t using Linux as their primary desktop should really thin
 
 Now I just have to figure out how to run my kids latest favorite game on ‘nix. Wait! That would be [Runescape](http://www.runescape.com), which _does_ run on Linux — in any browser that can load the [Java](http://java.sun.com) plugin. Thanks [Dr. Gosling](http://blogs.sun.com/jag/http://blogs.sun.com/jag/), again.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

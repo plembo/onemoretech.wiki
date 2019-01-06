@@ -14,4 +14,4 @@ post_type: post
 
 Back in 2009 [Perl Monks was hacked](http://www.theregister.co.uk/2009/08/03/perl_monks_password_hack/). I just happened across [one man's solution](http://blog.afoolishmanifesto.com/archives/1028) to the whole password list thing posted in the wake of the "scandal". That got me thinking _again_ about my own pathetic efforts at password management and tracking. Really need to spend some time on that...
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

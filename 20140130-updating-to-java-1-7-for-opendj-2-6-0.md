@@ -44,4 +44,4 @@ The first makes the directory server's JAVA_HOME point to the system's default J
     
     $DSHOME/bin/start-ds
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

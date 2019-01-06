@@ -90,4 +90,4 @@ Why not just open the file up with vi and copy and past the text into another fi
 
 Note that in this case you have to run through the entire LDIF backup for each ID listed, which can take some time (not to mention CPU and memory), especially if you’ve got more than a few entries to restore. In such cases I’d highly recommend doing the work somewhere other than your directory server. You might also consider making a fresh pot of coffee for the office while you wait for the results.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -24,4 +24,4 @@ To block only traffic on that port to a particular host, the syntax would be:
 
 **`iptables -A OUTPUT -p tcp -d 192.168.23.105 -dport 389 -j DROP`**
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

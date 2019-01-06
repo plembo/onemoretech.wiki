@@ -149,4 +149,4 @@ The Sun Directory schema (v5 +) entries in `99user.ldif` would be as follows:
 
 `
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

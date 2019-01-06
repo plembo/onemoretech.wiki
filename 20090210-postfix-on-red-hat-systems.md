@@ -14,4 +14,4 @@ post_type: post
 
 Here’s the official [Red Hat Postfix HOWTO](http://www.redhat.com/support/resources/howto/RH-postfix-HOWTO/book1.html).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

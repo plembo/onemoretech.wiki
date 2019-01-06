@@ -32,4 +32,4 @@ On that last command, be sure to select the actual copy of (or symlink to) the J
 
 Now you can go and manually symlink the Mozilla plugin so that it will be loaded when your browser starts.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

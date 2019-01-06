@@ -16,4 +16,4 @@ My friend and colleague, Carl, sent this to me today. Says it’s now his favori
 
 ![A big kettle of crazy](/wp-content/images/68620.strip.gif)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

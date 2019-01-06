@@ -18,4 +18,4 @@ We've been trying out [Avast!](http://www.avast.com/en-us/index) on the Windows 
 
 At this point I'm thinking it may be time to invest in a bunch of Malwarebytes Pro "lifetime" subscriptions to supplement the middling protection offered by MSSE, as well as updating and using the [MSRT](http://www.microsoft.com/security/pc-security/malware-removal.aspx) more often.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

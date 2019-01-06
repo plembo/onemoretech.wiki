@@ -48,4 +48,4 @@ if [%1] == [--help] goto end
 if [%1] == [-H] goto end
 ```
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

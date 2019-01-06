@@ -26,4 +26,4 @@ Must have been an Oracle project. With recommended "partner" resources. If not "
 
 Now _that's_ a sentiment I can give my unreserved support. Where chocolates don't do the trick try taking them out for Thai.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

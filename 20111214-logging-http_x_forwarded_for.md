@@ -32,4 +32,4 @@ This will result in:
 
 where the first IP address is the internal VIP of the forwarding load balancer and the last is the actual client address on the Internet.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

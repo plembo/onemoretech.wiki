@@ -19,4 +19,4 @@ Bet you can’t be which one this old veteran of the DOS wars (yes, before the b
 
 WinSCP has an internal scripting engine, is script-friendly (it can be invoked from a script) and has additional goodies like a built-in text editor for modifying files before or after transfer.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

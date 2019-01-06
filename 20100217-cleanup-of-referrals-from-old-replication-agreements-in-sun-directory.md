@@ -59,4 +59,4 @@ For this to work you should apply the change to all remaining master directories
 
 After giving the system a few minutes to chew on this task, you can go to the console and delete the offending referral.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

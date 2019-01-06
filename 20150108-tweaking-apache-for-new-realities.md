@@ -50,4 +50,4 @@ The SSLStrictSNIVHostCheck directive tells the server to relax the rules for usi
 
 Eventually I'd expect this requirement to go away since all modern browsers currently support SNI. For now the effect of turning off strict checking will be that the server will route any ancient browser that doesn't support SNI to the first name based virtual host as the default. There is a technical discussion covering this in Apache's wiki entitled [SSL with Virtual Hosts Using SNI](http://wiki.apache.org/httpd/NameBasedSSLVHostsWithSNI).
 
-Copyright 2004-2018 Philip Lembo
+Copyright 2004-2019 Philip Lembo

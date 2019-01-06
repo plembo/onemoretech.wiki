@@ -16,4 +16,4 @@ The [Free WiFi Hotspot Directory](http://www.freewifispotr.com) is a neat resour
 
 If you do much traveling outside your local area this little directory could be a big help.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

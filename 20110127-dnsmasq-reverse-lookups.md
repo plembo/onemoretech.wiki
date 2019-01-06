@@ -24,4 +24,4 @@ To add PTR support, open up dnsmasq.conf and add a record like the following som
 
 That’s all there is to it.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

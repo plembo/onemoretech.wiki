@@ -24,4 +24,4 @@ Something like:
 SQL> set USER_GUID = ''  
 SQL> where USER_GUID >= '7056F%';`
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

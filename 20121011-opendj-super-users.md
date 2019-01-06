@@ -38,4 +38,4 @@ post_type: post
 
 That's it, all the Good Stuff™. Not sure I'd actually set anyone up with all of these privileges, but I can think of a couple that might come in handy, like "unindexed-search" for my application accounts (so much for limits on index entries!).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

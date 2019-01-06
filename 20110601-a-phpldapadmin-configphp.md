@@ -183,4 +183,4 @@ This is for a home install of [phpldapadmin](http://phpldapadmin.sourceforge.net
     	
     /* Default password hashing algorithm. One of md5, ssha, sha, md5crpyt, smd5,
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

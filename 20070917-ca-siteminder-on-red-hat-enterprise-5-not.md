@@ -50,4 +50,4 @@ I remember being in one of those pre-sales technical meetings over at CA in Isla
 
 So here’s the deal. SiteMinder has always had uneven support for RHEL, and Linux in general. My guess is alot of Netegrity’s customers that were on Linux moved off SiteMinder long before CA bought them. Given that Sun also had a Linux-unfriendly attitude (and I think still does), that explains why so many companies have flocked to Oracle — just like mine has. The good news for me is that within another couple of years SiteMinder will be a thing of the past on my job.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

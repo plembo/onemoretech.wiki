@@ -26,4 +26,4 @@ But the the latest stable version of motion, 3.2.12, last updated in 2010, won't
 
 After about a week I finally found [fswebcam](http://www.firestorm.cx/fswebcam/), another little utility like motion that could be used to capture jpeg images from a webcam. There was an rpm available for Fedora 21. The really nice thing about fswebcam is that it only needed the gd, jpeg, png and freetype libraries. It could be run in daemon mode and configured to refresh as many times a second as desired. Even a simple meta refresh of a page with a link to the image would provide a passable stop-action experience for users. It wasn't by any means going to be a live streaming solution, but it would do for most purposes.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -44,4 +44,4 @@ While you’re busy hacking system.twmrc. you may also want to add the RandomPla
 
 Create a VNC server session as under RHEL by first making sure you set a password with `vncpasswd`, and then executing `vncserver`. Kill any unwanted sessions by doing a `vncserver -kill :[display number]` (e.g. “-kill :1”). As a best practice I try not to leave running vncserver sessions around longer than necessary, another reason I’m not thrilled with the “automatic startup on boot” behavior of vino (or RealVNC on Windows, for that matter).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

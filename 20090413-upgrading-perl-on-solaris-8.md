@@ -34,4 +34,4 @@ Long and the short of it is that everything that was being used under 5.6.1 now 
 
 Which is the true definition of a successful upgrade.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

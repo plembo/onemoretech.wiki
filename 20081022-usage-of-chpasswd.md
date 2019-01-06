@@ -41,4 +41,4 @@ The pipe operator is absolutely essential to making this work, as is the use of 
 
 Now all I have to do is write a script to invoke it remotely.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

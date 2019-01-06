@@ -19,4 +19,4 @@ Been using [Startpage](https://startpage.com) for most of my searches going on a
 
 When adding Startpage to the drop down list of search engines (Manage Search Engines... Get More Search Engines), be sure to select "Startpage (SSL)". Half the benefit of using Startpage is in making sure your searches are encrypted by default. Here's [the direct link](https://addons.mozilla.org/en-US/firefox/search-tools/) to the search engine add-ons list. Also, don't neglect to add [Ixquick HTTPS](https://ixquick.com) as a secondary search engine for non-Google sources. I usually delete Ebay and Twitter from my list, and move Startpage and Ixquick to the top of the list (followed close on by [Duck Duck Go](https://duckduckgo.com/)).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

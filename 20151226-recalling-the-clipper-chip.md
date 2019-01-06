@@ -16,4 +16,4 @@ The Clipper Chip was a dangerous Clinton-era technology that sought to provide "
 
 > The statement from Comey about how people in the field just aren't trying hard enough summarizes pretty much all the reasons why I'm pessimistic about the possibility that this is an issue we'll ever see a reasonable discussion on. Far too many people think that software is essentially just magic, that you can make it do anything as long as you wish hard enough. They're used to dealing with people in their work, where you can say something as vague as "do something about this" and get results. They have no concept at all of working with a system where anything that can't be represented by a specific set of rules is flatly impossible, let alone how complex and error-prone those rules would need to be in order to accomplish the things they want.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

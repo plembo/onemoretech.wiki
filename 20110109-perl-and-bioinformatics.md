@@ -16,4 +16,4 @@ Had a chance to read [How Perl Saved the Human Genome Project](http://www.bioper
 
 Now that I’ve had a day to reflect I’m thinking: yeah, this is it.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

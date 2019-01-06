@@ -16,4 +16,4 @@ post_type: post
 
 Like my favorite media player, [vlc](http://www.videolan.org/vlc/), this is also made [in France](http://membres.lycos.fr/sethnakht/).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

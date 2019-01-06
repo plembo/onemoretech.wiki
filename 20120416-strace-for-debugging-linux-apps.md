@@ -34,4 +34,4 @@ To check a running process, use the "-p" option with the process number:
 
 When using this last mode you'll need to CNTRL-c to exit tracing.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

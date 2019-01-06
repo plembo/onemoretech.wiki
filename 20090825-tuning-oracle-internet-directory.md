@@ -24,4 +24,4 @@ Even after working with OID for a couple of years, I am embarrassed to say that 
 
 > The out of box OID configuration is not optimal for most production or test deployments. It is hence imperative that some basic tuning and configuration changes are performed after OID installation to achieve optimal performance and availability.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

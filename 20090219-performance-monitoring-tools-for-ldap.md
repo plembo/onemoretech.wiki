@@ -31,4 +31,4 @@ Fri Nov 12 16:42:45 2004: new=0.009s, = bind=0.002s, search=0.015s, unbind=0.001
 
 Another interesting post by Kostas is [Using Directory Server Resource Kit to measure OpenLDAP performance](http://kkalev.wordpress.com/2009/01/31/using-directory-server-resource-kit-to-measure-openldap-performance/). That’s the [Sun Java Directory Resource Kit](http://docs.sun.com/source/816-6400-10/index.html) he’s referring to. The link provided here is to the documentation for the standalone v5.2 edition. For v6.x, “Directory Server Enterprise Edition”, the resource kit has been bundled with the server software and the doc integrated into the main product set. The advantage of this piece by Kostas is how well it points up what can be done with the included tools, particularly those that measure authentication and search rates, as well as the one that measures entry modification rates. None of these are as thorough as [slamd](http://www.slamd.com), but as Kostas says, they are a lot less daunting to set up and use.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

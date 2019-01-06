@@ -20,4 +20,4 @@ One of the tools I’ve found indispensable in troubleshooting webcam issues in 
 
 Since the number one complaint regarding Linux webcams is that by default the picture is too dark, this is probably the thing most people will want to adjust. On the xawtv Options menu, which is invoked by right-clicking on the image window, this can be adjusted using the “Exposure” slide control.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

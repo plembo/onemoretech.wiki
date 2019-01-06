@@ -18,4 +18,4 @@ The nice thing about the MSYS utilities is that, like most of the binaries avail
 
 Because I do most of my work on Unix boxes, either on the local desktop or through remote ssh/vnc sessions, I don’t need anything as full featured as Cygwin for daily use. But there are times when having a copy of GNU tar comes in handy, and for that I’ve installed MSYS on all my Windows clients.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

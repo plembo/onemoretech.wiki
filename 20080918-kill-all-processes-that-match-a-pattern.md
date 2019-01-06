@@ -35,4 +35,4 @@ Basically what this does is go out and search for all the processes that match t
     
     ps -ef | grep '/usr/sbin/httpd' | grep -v grep | awk '{print $2}' | xargs kill
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

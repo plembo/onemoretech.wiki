@@ -18,4 +18,4 @@ Windows continues to dominate in sheer numbers across the spectrum from small to
 
 Although I expected to see Ubuntu do well (it has been building a following beyond the desktop crowd among serious enterprise sysadmins for a couple of years — consistently showing up as the demo system of choice at meetings of the Red Hat hosted [Triangle Linux User’s Group](http://www.trilug.org) here in Raleigh), I was surprised to see CentOS, the Red Hat clone, with a large percentage of deployments. Another interesting bit of information was that among LDAP directory servers Oracle’s OID is now ahead of Novell NDS, with Sun trailing far behind. The prevalence of OpenLDAP in smaller shops was less phenomenal, given the high cost of the previously mentioned commercial offerings.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

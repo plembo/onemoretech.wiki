@@ -16,4 +16,4 @@ Well, at least there won’t be any new Linux or Unix versions of the once-popul
 
 > With our 2010 products scheduled for release in a few months, we
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

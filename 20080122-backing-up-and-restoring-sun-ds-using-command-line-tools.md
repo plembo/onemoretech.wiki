@@ -77,4 +77,4 @@ It is important to note that while a binary restore of the database will recover
 
 After doing an LDIF restore make sure to start the directory instance using `start-slapd`.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

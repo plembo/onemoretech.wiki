@@ -27,4 +27,4 @@ To test whether it's working create a text file named something like "test.txt" 
     
     cat test.txt | mail -s "Test message" youraddress@example.com
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

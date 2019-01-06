@@ -79,4 +79,4 @@ I added an index.html under /var/www/html/sso to force anyone accessing the base
 </html>
 ```
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

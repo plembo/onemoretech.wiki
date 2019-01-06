@@ -36,4 +36,4 @@ Once you’ve done that, there’s one final step to take. Right click on your d
 
 Because programs, including Microsoft’s, are supposed to use the official Windows environment variables in all paths everything should work. Don’t be surprised, however, if you come across something that’s got the original paths and folder names hardcoded somewhere (e.g. the Resource Kit’s command prompt link).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

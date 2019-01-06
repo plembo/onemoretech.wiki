@@ -30,4 +30,4 @@ This prevents the web server from being able to write to anything but what's und
     define('FTP_CONTENT_DIR', '/var/www/html/blogs/wp-content/');
     define('FTP_PLUGIN_DIR', '/var/www/html/blogs/wp-content/plugns/');
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

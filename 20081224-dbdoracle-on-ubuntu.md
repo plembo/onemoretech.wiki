@@ -28,4 +28,4 @@ On a later install to my Ubuntu 8.10 x64_64 work desktop, I was able to install 
 
 The architecture of the instantclient version you’re using must match the arch of the perl you’re building against. If perl is 32-bit, you need to use the 32-bit version of instantclient, if 64-bit perl then 64-bit instantclient. In fact most distros (including Solaris) ship with 32-bit, _not_ 64-bit perl, so don’t assume anything. A “perl -v” will tell you that (for 32-bit Linux you’ll see something like “build for i386-linux-thread-multi).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

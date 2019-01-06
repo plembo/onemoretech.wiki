@@ -16,4 +16,4 @@ This video was produced of a “Barrier Analysis Team” at NASA for the purpose
 
 As someone who’s been kicking around corporate IT for over a decade I found the story told in the video to be all too familiar.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

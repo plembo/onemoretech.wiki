@@ -22,4 +22,4 @@ The link above is to the web page for a pretty big security update to php and so
 
 I got this news through a nice free service from Red Hat, their [Enterprise Watch List](https://www.redhat.com/mailman/listinfo/enterprise-watch-list). Even if you don’t run a Red Hat system, this is a very good way to keep up on what’s going on in Linux security, and I highly recommend anyone who runs even a single Linux box subscribe.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

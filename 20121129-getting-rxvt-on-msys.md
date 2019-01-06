@@ -27,4 +27,4 @@ With rxvt installed all that's left to do is modify the properties of the MinGW 
 
 Double-clicking on the shortcut will launch an rxvt terminal session with the msys environment. ![](http://eldapo.lembobrothers.com/wp-content/uploads/2012/11/rxvt_session-300x181.png)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

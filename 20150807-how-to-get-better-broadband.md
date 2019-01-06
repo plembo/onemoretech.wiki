@@ -18,4 +18,4 @@ The residents of rural Sandy, Oregon have been getting better, cheaper, broadban
 
 \-- Joe Knapp, SandyNet General Manager I know this is the kind of thing those who are philosophically predisposed to rejecting solutions that involve government aren't going to like. But facts are facts. History is history. Private interests have had decades to provide broadband to rural America, and they've failed to do it -- even _with_ government incentives whose terms were clearly not enforced at all. Maybe it's time to try something different.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

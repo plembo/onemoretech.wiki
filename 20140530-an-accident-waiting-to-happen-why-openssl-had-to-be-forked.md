@@ -18,4 +18,4 @@ Video of a talk by Bob Beck at [BSDCan 2014](http://www.bsdcan.org/2014/) a few 
 
 [LibreSSL at BSDCan](http://blather.michaelwlucas.com/archives/2071) by Michael W Lucas (17 May 2014).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

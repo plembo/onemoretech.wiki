@@ -26,4 +26,4 @@ Even for an amateur programmer like me, the article provided valuable insight in
 
 (this is the only movie I ever saw that really scared the * out of me: of course I hadn’t started law school yet, and so was unfamiliar with what it was like to be truly terrified)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

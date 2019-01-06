@@ -25,4 +25,4 @@ The portfolio of over 800 software patents still needs to be sold to a consortiu
 
 Of course, none of this changes my eternal hatred of Eric Schmidt: whose rank mismanagement of the company caused Novell’s stock to tank when I still owned it.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

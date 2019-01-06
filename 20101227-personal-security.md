@@ -28,4 +28,4 @@ Everyone knows that our personal privacy is under constant attack. The masses of
 
 7\. Never say “yes” to any toolbar or web browser add-on while installing or upgrading software. Particularly look out for “upgrades” that invite you to switch to a new web browser or install a search engine toolbar (e.g. Google’s Chrome, Yahoo! or Bing). Bad enough that various sites infect computers with bots and other warez, but the proliferation of add-ons, plugins and upgrades threatens to completely take control over your computer away from you. Stand your ground, tell them to get lost.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

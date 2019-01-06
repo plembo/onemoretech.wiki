@@ -97,4 +97,4 @@ As it has in the past, [Red Hat](http://www.redhat.com) has adopted most of the 
 
 Granted that the machine is loaded with 16G RAM, but a MaxRequestWorkers (successor to MaxClients) threshold of 653 is pretty impressive to me.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

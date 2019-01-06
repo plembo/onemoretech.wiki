@@ -26,4 +26,4 @@ This is a very important case, whose decision will undeniably shape the course o
 
 Bilsky v. Kappos, ___U.S.___ (2009), Brief _Amicus Curiae_ of Red Hat, Inc., p. 6.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

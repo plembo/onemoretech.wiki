@@ -50,4 +50,4 @@ To allow that to work the Apache web server needs the proper configuration. Here
 
 And yes, I know this can be done more efficiently in octal, but I like the idea of spelling things out for the next guy who might not yet understand how that works.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

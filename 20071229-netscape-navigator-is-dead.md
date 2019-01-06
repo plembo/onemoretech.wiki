@@ -26,4 +26,4 @@ _P.S.: Some were positively unmoved when AOL bought Netscape in ‘99, having gi
 
 They aren’t laughing any more._
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

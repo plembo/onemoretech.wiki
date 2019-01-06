@@ -20,4 +20,4 @@ In addition to the expected controls for starting and stopping the server (which
 
 As a standard webmin module, LDAP Server can be installed over the web using the Webmin Modules tool in the Webmin Configuration group.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -28,4 +28,4 @@ Also nice of the programmers to leave the “secure” WEP key in the clear, vis
 
 Right.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

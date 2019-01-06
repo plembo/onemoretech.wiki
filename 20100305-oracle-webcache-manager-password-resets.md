@@ -42,4 +42,4 @@ changes the administrator password to “administrator”.
 
 4\. Start up Webcache again (preferably with opmnctl).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

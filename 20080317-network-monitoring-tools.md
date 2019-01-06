@@ -16,4 +16,4 @@ Just wanted to make note of this terrific page from the [Stanford Linear Acceler
 
 ![SLAC Logo](/wp-content/images/slac-swirl-logo.gif)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

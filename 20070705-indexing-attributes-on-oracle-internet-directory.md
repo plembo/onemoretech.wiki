@@ -28,4 +28,4 @@ You can do a bunch of attributes with the optional “file=” parameter instead
 
 Sometimes the change will be effective right after running the command (Oracle actually recommends shutting down OID before indexing — which makes sense on a heavily used production system). Other times you’ll have to restart OID to see the change take place.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

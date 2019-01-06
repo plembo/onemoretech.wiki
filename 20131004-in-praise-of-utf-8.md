@@ -18,4 +18,4 @@ Another sideways take on things system related up on [The Register](http://www.t
 
 Amen.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

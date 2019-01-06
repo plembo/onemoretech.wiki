@@ -64,4 +64,4 @@ A useful technique I picked up while writing these is how to parse the ias.prope
 
 (I considered writing a single script with “case” blocks to enable invoking with a start or stop option, but we’d already widely deployed the separate start and stop scripts in our environment and I wanted to minimize the need for redoing more of our procedural documentation than necessary)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

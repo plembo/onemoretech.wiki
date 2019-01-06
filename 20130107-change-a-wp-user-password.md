@@ -85,4 +85,4 @@ Output will look something like this:
 
 7\. Confirm things are as you want by running the query from step 5 again. Note that there are other fields you might want to change for the admin user, like "user_email", but those can also be changed via the WordPress admin dashboard if you're impatient or deathly afraid of the command line.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -14,4 +14,4 @@ post_type: post
 
 This will be a continuing list of things NOT to do while managing [Openfire](http://www.igniterealtime.org/projects/openfire/index.jsp).  Thing number: 1\. While running with a Hazelcast cluster, do not ever flush the Client Session Info Cache on one or more (or all) of your server nodes, no matter how badly the gui shows it is overflowing. The cluster will lose its mind and you'll then need to do a hard recycle of Openfire on all nodes.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

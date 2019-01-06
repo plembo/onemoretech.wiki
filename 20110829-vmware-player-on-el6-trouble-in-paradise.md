@@ -16,4 +16,4 @@ Reinstalled VMware Player on my SL (Scientific Linux) 6.1 workstation today, onl
 
 > Start as a user (not root): 1\. mkdir ~/vmsrc ; cd ~/vmsrc 2\. tar xvf /usr/lib/vmware/modules/source/vmmon.tar 3\. cd vmmon-only 4\. make [Note: this builds vmmon.ko] 5\. strip --strip-debug vmmon.ko [Note: this is optional. Note the two dashes] 6\. su - 7\. cd /lib/modules/`uname -r`/misc 8\. mv vmmon.o vmmon.o.dist [Note: save the original just in case] 9\. cp /(path to user’s home)/vmsrc/vmmon-only/vmmon.ko vmmon.o
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

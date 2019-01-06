@@ -26,4 +26,4 @@ Something to think about.
 
 ![Wake County EMS Ambulance](/wp-content/images/wakeems.jpg)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

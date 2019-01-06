@@ -18,4 +18,4 @@ It really is heartening to see that we’re not the only ones who have trouble c
 
 Yes, Larry. I _am_ mocking you.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

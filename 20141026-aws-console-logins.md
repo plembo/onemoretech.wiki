@@ -20,4 +20,4 @@ Need to post this to keep it straight.  If you want to log in to Amazon Web Serv
 
 for example, https://example.signin.aws.amazon.com/console , providing the user ID (not an e-mail address) and password assigned in IAM.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

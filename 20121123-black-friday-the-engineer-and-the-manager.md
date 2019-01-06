@@ -18,4 +18,4 @@ Celebrating Black Friday as only a former retail manager (CompUSA #407, long ago
 
 Above was sent to me by a colleague 4 years ago, but you'll find it all over the Internets, like [here](http://www.scientistsolutions.com/t4850-the+engineer+and+the+manager.html).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -28,4 +28,4 @@ Where the factor default gamma for my card was, naturally, “1.00”, I found t
 
 That’s all it took.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

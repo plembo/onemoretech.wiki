@@ -32,4 +32,4 @@ There are a number of useful plugins for jEdit installable through the editor’
 
 ![jedit_logo](/wp-content/images/jedit_logo.png)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

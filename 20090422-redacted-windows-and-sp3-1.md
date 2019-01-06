@@ -32,4 +32,4 @@ Will the 8th layer of the OSI model (corporate politics) always sideline better 
 
 In enterprise IT no one can hear you scream.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

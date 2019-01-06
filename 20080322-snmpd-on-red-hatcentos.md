@@ -73,4 +73,4 @@ A handy tool to have when working with snmp is a MIB browser of some kind. I use
 
 Basically you scroll down the object tree to find what you’re looking for, highlight it and click “Walk” to view it’s value. Pretty simple, but also very useful when you’re trying to decide what objects you want to query using a script (Perl’s Net::SNMP, for example) or a monitoring application (e.g., Nagios).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -28,4 +28,4 @@ Not since the days of the first free version of [F-PROT]() have I seen a utility
 
 All in all, not a bad ending to what could have been a really annoying story.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

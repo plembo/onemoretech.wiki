@@ -20,4 +20,4 @@ Basically all you need to do is [download](http://www.forgerock.org/opendj.html)
 
 Among the utilities you'll get are the usual ldapsearch and ldapmodify. You'll also get ldif-diff (actually "ldif-diff.bat"), which comes in handy for creating LDIF command files to make an entry or entries on a target look like that/those on a source directory. The syntax for these commands is slightly different from their OpenLDAP counterparts (except for ldif-diff, which has no OpenLDAP counterpart), but invoking a command with the "--help" option should give you the information needed to use them effectively.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

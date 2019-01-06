@@ -30,4 +30,4 @@ This kernel update includes a number of bug fixes beyond the security issues not
 
 The upgrade completed without incident. For the two machines with [NVIDIA](http://www.nvidia.com) graphics, I took the opportunity to install the latest proprietary driver package. The same machines also run [VMware](http://www.vmware.com) Server, requiring me to run vmware-config.pl once the new kernel was in place.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -55,4 +55,4 @@ Of course the usual disclaimer accompanies these new rules:
 
 Would that we could get such a “broad evaluation” of the DCMA over a decade over its original enactment. But then even getting on the legislative calendar nowadays takes an act of God, or at least a wish from Wall Street.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

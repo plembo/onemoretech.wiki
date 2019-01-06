@@ -117,4 +117,4 @@ Then go to CVSROOT and
 
 This will fix all the internal settings, history, etc for the project under which the folder lives. Finally do a "cvs checkout" for the affected project from your remote host to pull down everything under the new name. Delete the old folder from your local machine.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

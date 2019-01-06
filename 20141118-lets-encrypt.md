@@ -18,4 +18,4 @@ It looks like [a group](https://www.letsencrypt.org/sponsors/) of software publi
 
 The [open source](https://github.com/letsencrypt) (Apache 2.0 License) service, called ACME (for Automated Certificate Management Environment), will use an agent installed on each participating server to install and manage certificates. There's a [Technical Overview](https://www.letsencrypt.org/howitworks/technology/) on the site. They also provide a link to the [full protocol specification](https://github.com/letsencrypt/acme-spec) on Github. From a quick look into the linked git repositories it looks like there are versions of the client written in python, and client and server implementations in node.js and the Heroku cloud platform.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

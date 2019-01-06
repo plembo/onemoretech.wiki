@@ -14,4 +14,4 @@ post_type: post
 
 Will anyone take me seriously after this?  ![](http://eldapo.lembobrothers.com/wp-content/uploads/2011/11/oh-the-huge-manatee.jpg)
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

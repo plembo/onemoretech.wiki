@@ -64,4 +64,4 @@ Here’s a simple init script I came up with to start/stop my [DSEE 6.3 on RHEL 
 
 Note that I’ve su’d to my non-privileged user for starting and stopping the admin services pieces, but use root for the directory server instance(s). Going about things this way gets around the limitation of non-privileged users launching apps that listen on ports below 1000, while still retaining a least privilege security model. If your directory server instance was created correctly it should run as the designated non-privileged user once started.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

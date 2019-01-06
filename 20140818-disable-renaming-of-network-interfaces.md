@@ -40,4 +40,4 @@ Then edit each script to substitute the old "consistent" device name for the ori
 
 Finally, reboot.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

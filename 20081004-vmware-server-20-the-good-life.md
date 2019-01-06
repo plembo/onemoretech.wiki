@@ -32,4 +32,4 @@ The VI app allows you to launch multiple consoles for any Virtual Machine (VM) g
 
 Like VMWare’s enterprise administration tools, VI gives you control not only of all virtual devices connected and/or connectable to the guests, but also provides metrics for resources used by both the underlying host and each guest. Which is what “the good life” part is about — lame as it sounds now that I think about it.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

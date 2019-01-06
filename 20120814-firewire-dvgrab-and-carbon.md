@@ -31,4 +31,4 @@ This tells dvgrab to go into interactive mode, output files in avi format and au
     q=quit, p=play, c=capture, Esc=stop, h=reverse, j=backward scan, k=pause        
     l=forward scan, a=rewind, z=fast forward, 0-9=trickplay, =play/pause
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

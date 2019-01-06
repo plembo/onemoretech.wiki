@@ -26,4 +26,4 @@ The added text is "text/calendar;text/x-vcard". Once the change is made you need
 
 Once that's done Thunderbird will show up in the list and can be selected. Update: Added the "as root" qualifier to the instruction to invoke update-desktop-database. Only running it as my user didn't work for me with the latest release of Fedora ("Twenty Three"). As always with Gnome, YMMVFRTRWW ("Your Mileage May Vary From Release to Release Without Warning").
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

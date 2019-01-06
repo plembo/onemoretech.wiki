@@ -24,4 +24,4 @@ HP’s team are the same guys whose homegrown [LDAP sync tool](http://www.hp.com
 
 Two of my remaining reservations, internal application reliance on proprietary features of the Netscape/Sun Directory series (mainly, Server Side Sort) and write performance (OpenLDAP used to be abyssmal, while Sun was always on top), are not addressed in the Developer Day presentation. The former is really a matter for internal standards enforcement, the latter may not be the issue it once was, now that OpenLDAP 2.2 has gone stable with its new Berkeley DB backend.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

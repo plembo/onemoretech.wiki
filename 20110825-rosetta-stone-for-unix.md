@@ -20,4 +20,4 @@ post_type: post
 **vmo** ** ioo** ** schedo**
   Highly recommended.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

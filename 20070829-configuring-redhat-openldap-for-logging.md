@@ -35,4 +35,4 @@ BUILD/openldap-2.3.30/openldap-2.3.30/build-servers/servers/slapdAug 27
 
 If you’ve installed your own build of OpenLDAP, or willing to hack the shipping init script, /etc/init.d/ldap, you can use the “-l” switch to specify a different syslog logging facility (LOCAL0 through LOCAL7, or USER or DAEMON).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

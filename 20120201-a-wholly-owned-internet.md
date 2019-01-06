@@ -14,4 +14,4 @@ post_type: post
 
 I saw this article, [The Facebook IPO: billion-user ambition at a $1bn price: Mark Zuckerberg's phenomenally successful enterprise – in effect, a wholly-owned internet – now faces hard business facts](http://www.guardian.co.uk/commentisfree/cifamerica/2012/feb/01/facebook-ipo-billion-user-ambition). Facebook a "wholly owned internet"? If anyone really believes that we have bigger problems on our hands than many of us thought.  The following is being presented only for its educational value:
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -22,4 +22,4 @@ In researching the device I found out that it’s basically a headless Linux box
 
 In the end, I decided to go for a relatively cheap 2nd 250 Gb drive for my main workstation. The major need for more storage right now comes from video editing activity, which requires huge amounts of disk before the final product is completed. For that kind of work another local drive, accessed directly over the hardware bus, is the right choice.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

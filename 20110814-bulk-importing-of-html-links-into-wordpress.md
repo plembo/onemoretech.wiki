@@ -59,4 +59,4 @@ After getting most of the "easy" stuff out of the way (converting [flatpress](ht
 
 `
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

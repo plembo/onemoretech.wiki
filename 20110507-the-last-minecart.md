@@ -14,4 +14,4 @@ post_type: post
 
 If you don’t get this, I can’t explain it to you. Let’s just say there’s a MMOIVG (Massive Multiplayer Online Infectious Video Game) [tie-in](http://www.minecraft.net).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

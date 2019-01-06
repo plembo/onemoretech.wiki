@@ -62,4 +62,4 @@ This is the latest (1.2.2) version of [phpldapadmin](http://phpldapadmin.sourcef
     
     ?>
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

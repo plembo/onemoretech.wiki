@@ -56,4 +56,4 @@ Finally, to avoid getting the font load error that is the result of modern Linux
 
 The key here is to set "LANG=C", so that the UTF-8 intolerant code in twm won't throw a fit.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

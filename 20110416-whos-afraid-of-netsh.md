@@ -70,4 +70,4 @@ Note: I’ve redacted my own network and a few others that use the owner’s rea
 
 Looking through the channel allocations that I captured its pretty clear that my neighbors are mostly crowded in around the lower channels. As a result, I’ll be staking my claim to one of the upper ones. Because I’m a good neighbor I’ll refrain from going pure 802.11n and hogging 2 channels (the fact that the Kindle can’t do wireless n is also an important consideration).
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -20,4 +20,4 @@ What COBOL and LDAP have in common, as Dave astutely points out, is that they wi
 
 For the record, I always hated COBOL. Which is probably how most of my developer friends feel about LDAP.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

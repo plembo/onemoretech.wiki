@@ -31,4 +31,4 @@ olcAccess: {7}to * by group.exact="cn=Administrators,dc=example,dc=com" writ
 For anyone who thinks this stuff is easy: guess again. The above code was exported from my directory _after_ I loaded it, line-by-line because my original text was full of junk.
 
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

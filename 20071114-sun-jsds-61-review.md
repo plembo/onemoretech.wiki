@@ -16,4 +16,4 @@ There’s a short review of Sun’s Java Systems Directory Server 6.1 by another
 
 > Until 6.1 we
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

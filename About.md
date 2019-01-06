@@ -22,4 +22,4 @@ hosting in a Github wiki with a companion repository for future contributions of
 code.
 
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -20,4 +20,4 @@ User's internal company wide system ID changed and now he wants to use it to log
 
 Where user_login is the field that holds the displayed username and ID is the unique internal numeric identifier for the user's account. While you're at it you could also change the user's nickname, e-mail address, password, etc. Why this information isn't readily available in the WordPress documentation or the support forums is beyond me. Well, not really. Most people who work with WordPress don't have shell access, and even if they did would be gripped with fear at the sight of a mysql prompt. If your site is on a provider who doesn't allow shell access you're going to be forced to go back and study all those work-arounds in the forums (wordpress.com does give you the ability to change your username via their account management gui). That's too bad, because I think they'd find that being able to navigate around the underlying system would make their lives infinitely easier.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

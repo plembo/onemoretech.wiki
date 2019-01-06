@@ -18,4 +18,4 @@ I'm sorry, I just can't help myself. For those of you who weren't around in 1968
 
 Arthur C. Clark, 2001: A Space Odyssey (1968). Whatever became of prior art, anyway? Or are the world's patent examiners just a bunch of "morans"?
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -16,4 +16,4 @@ post_type: post
 
 Copyright [yyyy] [name of copyright owner] # PROVIDE: opendj # REQUIRE: LOGIN # KEYWORD: shutdown . /etc/rc.subr name="opendj" rcvar=opendj_enable start_cmd="${name}_start" stop_cmd="${name}_stop" restart_cmd="${name}_restart" load_rc_config ${name} : ${opendj_enable:=no} : ${opendj_msg="OpenDJ not started."} INSTALL_ROOT=/usr/local/opendj export INSTALL_ROOT opendj_start() { /usr/bin/su opendj -c ${INSTALL_ROOT}/bin/start-ds } opendj_stop() { /usr/bin/su opendj -c ${INSTALL_ROOT}/bin/stop-ds } opendj_restart() { /usr/bin/su opendj -c ${INSTALL_ROOT}/bin/stop-ds sleep 30 /usr/bin/su opendj -c ${INSTALL_ROOT}/bin/start-ds } run_rc_command "$1" [/code]
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

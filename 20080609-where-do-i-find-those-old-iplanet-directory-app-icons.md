@@ -32,4 +32,4 @@ Here is the path:
 
 So now you know.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

@@ -27,4 +27,4 @@ What this looks like inside .gitconfig is:
 
 Making that change caused git to connect to https://github.com wherever a parameter file said to use git://github.com, allowing everything to fetch and build as required. I don't blame anyone in the end other than myself. After my sixth attempt I should have realized the problem was something fundamentally "wrong" with the infrastructure I was using (apart from acoustic modem-slow download speeds). Ah, welcome to software development in corporate America! Thanks to Nathan S. Watson-Haigh for [this solution](http://stackoverflow.com/questions/4891527/git-protocol-blocked-by-company-how-can-i-get-around-that), posted over on Stackoverflow as response #129 back in May 2012.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

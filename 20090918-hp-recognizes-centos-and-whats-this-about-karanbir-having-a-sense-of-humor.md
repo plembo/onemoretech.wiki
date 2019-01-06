@@ -49,4 +49,4 @@ Thu Sep 17 18:57:20 UTC 2009
 > * Previous message: [CentOS] [Found] CentOS is dead, long live CentOS  
 * Next message: [CentOS] [Found] CentOS is dead, long live CentOS
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo

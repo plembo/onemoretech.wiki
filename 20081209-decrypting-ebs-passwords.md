@@ -24,4 +24,4 @@ cited in
 
 Why is this relevant? Not simply to beat up on Oracle (which everyone knows is one of my hobbies), but also that I’ve been looking for a way to force EBS passwords remotely (the standard FNDCPASS tool needs to be executed on the EBS server, or so I’ve been led to believe). This vulnerability appears to hold the promise of a solution. We shall see.
 
-Copyright 2004-2016 Philip Lembo
+Copyright 2004-2019 Philip Lembo
