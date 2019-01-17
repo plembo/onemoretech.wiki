@@ -96,4 +96,4 @@ Some other useful links I found along the way:
 <http://www.linux4beginners.info/?q=node/tripwire>  
 <http://pocake.ivanovonline.net/2009/04/tripwire-installation-and-configuration.html>
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

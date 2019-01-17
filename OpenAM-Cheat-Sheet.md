@@ -248,4 +248,4 @@ In comparing web agent configurations it is always a good idea to first sort the
     
     sort testagent-cfg-01.txt >testagent-cfg-01.txt~
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

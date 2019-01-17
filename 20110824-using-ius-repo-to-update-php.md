@@ -80,4 +80,4 @@ The "IUS" in the [IUS Community Project](http://iuscommunity.org/Home) stands fo
 
 ` (libedit is a replacement for GNU readline used by a variety of other packages, and t1lib is used for generating font bitmaps -- both come from the rpmforge repo) Oh, and what about json support? Turns out it is built in to 5.3.6 and so doesn't need to be added via pecl.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -48,4 +48,4 @@ So when all those scripts get run in cron.daily is the real question we need to 
 
 Oh. Heh. So /etc/anacrontab works differently from /etc/crontab. That "START_HOURS_RANGE", in the words of [the system doc](https://access.redhat.com/knowledge/docs/en-US/Red_Hat_Enterprise_Linux/6/html/Deployment_Guide/ch-Automating_System_Tasks.html), means "interval, when scheduled jobs can be run, in hours". A further note explains "In case the time interval is missed, for example due to a power failure, the scheduled jobs are not executed that day." So basically, at around 03:00 every day, give or take. There you have it then. Any questions?
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

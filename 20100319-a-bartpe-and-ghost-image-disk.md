@@ -30,4 +30,4 @@ where c:winxp contained a copy of the distribution disk contents (”i386”).]
 
 On my custom BartPE DVD I’ve included a ghost32 program folder and a T61 folder to hold the 3 Gb Ghost image file (actually a .gho and a .ghs extension file). Before running pebuilder I copied these under pebuilder3110a/bartpe.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

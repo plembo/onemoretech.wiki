@@ -18,4 +18,4 @@ Not much to say here. Oracle [issued a patch](https://blogs.oracle.com/security/
 
 [Metasploit's](http://www.metasploit.com/) founder, H.D. Moore, is just as blunt in his assessment that, given its track record so far, Oracle _is probably 2 years away from getting its Java security house in order_.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

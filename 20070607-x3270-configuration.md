@@ -74,4 +74,4 @@ x3270.blankFill: true
 ! emulator font (-efont)  
 x3270.emulatorFont: 3270-20`
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

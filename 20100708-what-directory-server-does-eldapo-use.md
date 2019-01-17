@@ -20,4 +20,4 @@ There have been a number of major improvements introduced in the 389 Directory t
 
 At work we’ve got a a mix of products in production: Sun DS 5.2, “Oracle” DSEE 7, Oracle Internet Directory R3 and Active Directory 2003. My personal workstation at the office is running a copy of 389 Directory that replaced an ancient install of OpenLDAP. There’s a test virtual machine with Oracle Virtual Directory out there somewhere as well. Finally, I’ve also got Apache Directory running in another virtual machine. Until recently my thinking was that enterprise directory services would inevitably move to DSEE, but given the very strong contributions of the Red Hat Directory development team I’m reconsidering. Given the high degree of integration between 389/Red Hat Directory with Red Hat Enterprise Linux (RHEL), they certainly deserve another serious look.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

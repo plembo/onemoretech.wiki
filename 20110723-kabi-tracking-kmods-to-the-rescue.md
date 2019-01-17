@@ -22,4 +22,4 @@ After uninstalling the [atrpms](http://www.atrpms.net) mod, I first installed th
 
 Once again, a big thank you to Phil Perry and the crew at elrepo!
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

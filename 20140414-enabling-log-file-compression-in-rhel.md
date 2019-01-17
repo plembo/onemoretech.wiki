@@ -35,4 +35,4 @@ Test logrotate (overriding criteria) with this command:
 
 The logrotate.txt file will contain the console messages echoed by the script in "debug" (-d) mode. Keep in mind that logrotate will not actually do any compressing of files until it runs on its normal schedule.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

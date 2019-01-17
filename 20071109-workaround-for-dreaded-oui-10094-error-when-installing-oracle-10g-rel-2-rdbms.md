@@ -52,4 +52,4 @@ The software will then install normally.
 
 For more info see MetaLink Note 363266.1, which contains links to related issues.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

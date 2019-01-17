@@ -68,4 +68,4 @@ Its a script that takes a list of IDs and does a search on each ID against Activ
 
 `
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

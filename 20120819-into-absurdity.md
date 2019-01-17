@@ -22,4 +22,4 @@ Make this a petition and sign me up! And then this:
 
 Ouch! That would really hurt, wouldn't it?
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

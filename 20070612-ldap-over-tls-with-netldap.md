@@ -57,4 +57,4 @@ Following is a simple script using LDAP over TLS (start_tls). Like LDAP over SSL
 
 `
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

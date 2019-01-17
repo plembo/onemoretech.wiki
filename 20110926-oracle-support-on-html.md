@@ -14,4 +14,4 @@ post_type: post
 
 For those of you who like me really loathe Oracle's default flash-intensive support portal: <https://supporthtml.oracle.com> Many thanks to my good friend and fellow ex-patriot New Yorker, [Rob Kimball](http://www.linkedin.com/pub/robert-kimball/b/534/397), for the link.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

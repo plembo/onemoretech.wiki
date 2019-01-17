@@ -27,4 +27,4 @@ Now that that’s out of the way, [here’s](http://pcpitstop.com/news/rob/rchen
   4. **Avoid hot situations**. Be sure not to block the vents along the sides or back of the unit. Don’t leave it in direct sunlight, in a car, or any other confined space that could heat up (like an oven) for more than a short time.
   5. **Demand a Solution**. Rob doesn’t give any examples in his blog, but this one should be obvious. Write to the manufacturer of your laptop(s), your local, state and federal legislators, OSHA (U.S. Occupational Safety and Health Administration). For addresses of legislators and agency heads, start at [congress.org](http://www.congress.org/congressorg/home/) and use the “My Elected Officials” lookup on the home page.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

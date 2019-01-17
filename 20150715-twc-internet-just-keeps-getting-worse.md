@@ -22,4 +22,4 @@ Google is in the process of building out its infrastructure to bring 1 Gb/s fibe
 
 [1] The _amount_ I pay fluctuates each month, even though I'm supposed to be on a fixed price Internet-only subscription -- how the NC state government lets them get away with that is nothing short of amazing, until you realize that all 3 branches of government are held by a single party and that party was bought and paid for by our local broadband providers (Time Warner and AT&T) long ago. More evidence, as if we needed any, that we really can't afford the levels of rank corruption our "representatives" have saddled us with.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

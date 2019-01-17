@@ -85,4 +85,4 @@ I do a lot of csv (comma separated values file) processing. A Lot. I also work i
 
 In my modification I commented out lines 75, 76, 82, 91, 107 and then inserted lines 77, 78, 83 and 92.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -22,4 +22,4 @@ After a few days of kicking the tires on this setup, I ordered a second EasyN4, 
 
 The lightweight (and low power) [Seagate FreeAgent Theater+](http://www.amazon.com/Seagate-FreeAgent-Theater-Player-STCEA201-RK/dp/B002MZZWT0/ref=sr_1_1?ie=UTF8&qid=1295108020&sr=8-1) (FAT) media player boxes we use as streaming clients do a good job with just about anything you throw at them across a 100 mb/s wired connection. They also have no problem with content from top notch streaming services like those used by Netflix or the PlayOn streaming service we subscribe to. But anything coming from less capable services like those behind the free “Video Feeds” that come with the FAT will almost invariably begin lagging after 1/2 hour or so over a wireless link. For that the answer continues to be the same: a date with a ladder and 100 feet of CAT-5e cable this Spring.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

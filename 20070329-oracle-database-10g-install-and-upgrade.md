@@ -63,4 +63,4 @@ Restarted the db and console.
 
 Set up [init script](http://eldapo.lembobrothers.com/2007/03/29/oracle-db-init-script-for-red-hat/) for db and used chkconfig to enable it.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

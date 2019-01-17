@@ -14,4 +14,4 @@ post_type: post
 
 Some more stuff that belongs in a wiki. These are some notes on [PEAR](http://pear.php.net/), the PHP Extension and Application Repository.  PEAR is most useful when a required [php](http://php.net) module, or a current enough version of a module, isn't available in your distribution's package repository. Modules in the [PECL](http://pecl.php.net/) (PHP Extension Community Library) repository can also be installed and managed using the pear utility. To find all PEAR modules installed on your system: pear list What version of pear? pear version Other commands: pear install pear uninstall pear upgrade pear info All the above require the name of a module as an argument. Find the path where modules are installed: pear config-get php_dir For more see the [PEAR Manual](http://pear.php.net/manual/en/).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

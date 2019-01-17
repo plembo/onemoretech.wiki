@@ -40,4 +40,4 @@ This will create a dump of all entries in the directory from the base dn specifi
 
 Search results are normally returned by the directory server unsorted. Because of this an “inferior” entry can sometimes appear before its “superior”. For example, “uid=someuserid,ou=people,dc=example,dc=com” might come back before “ou=example,dc=example,dc=com”. When trying to restore the directory tree using that kind of result, the directory server will error out because of the missing “superior” object. To avoid this you can use the “-S createtimestamp” option to cause ldapsearch to return its results sorted by the createtimestamp value of each entry. For the most part you can depend on a superior entry being older than an inferior one, thus avoiding problems when restoring.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

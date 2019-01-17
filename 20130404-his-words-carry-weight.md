@@ -14,4 +14,4 @@ post_type: post
 
 Something for a Thursday afternoon.  [youtube http://www.youtube.com/watch?v=l_9hrV1KIx4&w=420&h=315]
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

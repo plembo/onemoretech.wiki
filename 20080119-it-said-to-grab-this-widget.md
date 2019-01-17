@@ -16,4 +16,4 @@ Right. So I’m up on the official website for the new [Cloverfield](http://clov
 
 Well, neither of them ever visit this site, but here, as an example of an embedded flash object, it is.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

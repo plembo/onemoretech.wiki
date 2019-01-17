@@ -32,4 +32,4 @@ Like,
 
 `svcadm enable svc:/network/ntp`
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -42,4 +42,4 @@ Here are the relevant parts of the entry returned in LDIF format:
 
 The first value above is the Authentication Shared Service Key, the second is the Password Encryption Key. Note that the "server name" in these examples is the server host name, not the site. In the above the site might be addressed like "https://newsite.example.com/openam" through an Apache HTTPS proxy.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

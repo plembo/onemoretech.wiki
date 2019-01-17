@@ -18,4 +18,4 @@ As an example of this, take a look at this press release from FFII, [FFII awards
 
 ![notoooxml.png](/wp-content/images/notoooxml.png)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

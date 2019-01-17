@@ -40,4 +40,4 @@ Note that there’s no equals sign between the variable name and the path being 
 
 After you’ve made this modification to httpd, restart Apache (`/etc/init.d/httpd restart`) and the runtime environment will now have the required path.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

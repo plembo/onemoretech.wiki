@@ -48,4 +48,4 @@ The form also includes a field for the remote server and port (early versions as
 
 Although it’s not technically required, I usually restart the chaining instance before testing, to make sure everything is properly applied.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

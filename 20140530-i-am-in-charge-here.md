@@ -18,4 +18,4 @@ With those immortal, very public, words former Secretary of State Alexander Haig
 
 http://spacecollege.org/isee3/isee-3-spacecraft-status.html Keep track of what comes next via their weblog at http://spacecollege.org/isee3/. *Among this same group are the retired NASA engineers and scientists who succeeded in retrieving volumes of precious imaging data from the 1966-1967 Lunar Orbiter mission by cobbling together the equipment necessary to read 1960's era data off tapes that had been tucked away in government archives for decades (see more at the [Lunar Orbiter Image Recovery Project](http://www.moonviews.com/) web site).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

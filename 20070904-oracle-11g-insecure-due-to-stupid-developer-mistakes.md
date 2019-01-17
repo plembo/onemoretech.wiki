@@ -24,4 +24,4 @@ The more interesting part of the article comes at the end though, where the horr
 
 Hey Larry, how’s that offshoring of all your development work turning out anyway?
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

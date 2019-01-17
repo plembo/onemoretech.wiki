@@ -29,4 +29,4 @@ If you're tracking changes in your source code using [Mercurial](http://mercuria
     public/img/thumbnails/Z.+\.jpg
     public/img/temp/.+
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

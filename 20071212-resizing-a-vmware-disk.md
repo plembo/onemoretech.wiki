@@ -42,4 +42,4 @@ You may need to play around with the size (alas, in a downward direction), becau
 
 Restart the machine again and verify the volume is now larger, using `du -h`.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

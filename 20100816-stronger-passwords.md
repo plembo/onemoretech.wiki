@@ -26,4 +26,4 @@ The time has long since passed when everyone should be converting from ridiculou
 
 Now all we have to do is start pressuring recalcitrant IT managers (and security software vendors) to remove all caps on password length and invest in major user education efforts.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -41,4 +41,4 @@ ln -s /opt/skype /usr/share/skype`
 
 4\. Copy the skype.desktop file to /usr/share/applications and one of the .png icon files (I used SkypeBlue_48×48.png) as “skype.png” to /usr/share/pixmaps.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

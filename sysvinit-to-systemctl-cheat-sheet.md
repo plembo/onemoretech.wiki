@@ -77,4 +77,4 @@ systemctl daemon-reload
 ```
 Used when you create a new service file or modify any configuration
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

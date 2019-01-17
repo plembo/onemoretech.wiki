@@ -30,4 +30,4 @@ To fix this all you have to do is go into Word and click Tools… AutoCorrect Op
 
 That’s it. End of story.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

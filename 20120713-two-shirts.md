@@ -14,4 +14,4 @@ post_type: post
 
 Two shirts I'd be proud to wear.  ![Regex T](http://eldapo.lembobrothers.com/wp-content/uploads/2012/07/dad3_regular_expressions-230x300.jpg)![Science T](http://eldapo.lembobrothers.com/wp-content/uploads/2012/07/dae9_science-234x300.jpg)                     Bet you were expecting something more profound. Sorry, it's Friday and I've only had 4 hours sleep in the last 24 hours. So this will have to do.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

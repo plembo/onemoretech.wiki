@@ -35,4 +35,4 @@ This has come in very handy on my home workstation, whose Dell monitor (an “ol
 
 Thanks to the user who calls himself kraney in [this](http://www.nvnews.net/vbulletin/archive/index.php/t-61396.html) thread for providing the above procedure.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

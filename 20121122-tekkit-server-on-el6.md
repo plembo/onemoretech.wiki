@@ -45,4 +45,4 @@ Edit launch.sh to reset memory utilization to something a bit more miserly (1024
 
 Do a "Cntrl-A-D" to get out of the virtual screen. You can now cut out of any ssh session you might be in. If you want to get back to the console, reconnect and then to a "screen -r" to reattach. To shut down tekkit reconnect and issue a "stop" at the prompt. Documentation for tekkit is abysmal1. Enter help at the prompt to get information on other commands. 1I have vowed to write a serious book on Minecraft/Tekkit system administration at some point. Hopefully within the next decade.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

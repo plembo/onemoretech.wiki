@@ -31,4 +31,4 @@ For anyone who still doubts the willingness of our political and legal systems t
 
 UPDATE: A more recent (2012) version of Karen's talk can be found [here](http://www.youtube.com/watch?v=5XDTQLa3NjE).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

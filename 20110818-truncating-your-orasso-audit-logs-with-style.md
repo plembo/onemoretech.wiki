@@ -59,4 +59,4 @@ This one comes courtesy of my friend Scott Z. It is a way to more surgically tri
 
 ` executes a stored procedure that truncates the log at 60 days before SYSDATE (today). The final two commands just confirm the change that has been wrought.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -97,4 +97,4 @@ Now unless you’ve already got an existing midtier hanging off the newly associ
 
 The procedure described above deviates somewhat from both the referenced MetaLink Note and official documentation. It was arrived at after painful hours of trial and error using a pair of VMware images that had to be rolled back several times during experimentation. I’ll be using this process the next time I do this and will post any corrections here.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

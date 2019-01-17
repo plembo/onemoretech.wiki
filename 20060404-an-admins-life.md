@@ -16,4 +16,4 @@ As I write this one of my colleagues is still at work, waiting for a very import
 
 Everyone who’s ever worked as a sysadmin knows these kinds of humbling moments. The good part is that you tend to find out who your friends really are. While it doesn’t quite erase the sense of defeat and hopelessness that surround such situations, it is nice to see the team at work together on a problem. On that note I count myself privileged to be part of this team. Although alot has changed over the last 8 years, the one thing that hasn’t is the sometimes overwhelming generosity and kindness that sets my co-workers here apart from those in other places I’ve worked.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -18,4 +18,4 @@ From the [New York Times](http://www.nytimes.com):
 
 > Microsoft
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

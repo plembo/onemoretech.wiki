@@ -30,4 +30,4 @@ What you’ve done is assign port 1389 on your workstation as your local end of 
 
 This works with most ssh setups because by default sshd, the ssh service daemon, allows TCP port forwarding. That can be changed by a particularly, well, security-conscious, security admin, but rarely is.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

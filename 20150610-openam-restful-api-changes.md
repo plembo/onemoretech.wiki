@@ -24,4 +24,4 @@ So although I'm recommending to all my developers that they begin working on ada
 
 NOTES: Check out [this article ](https://marginnotes2.wordpress.com/2013/11/12/openam-new-rest-apis/) posted by the lead OpenAM developer at the time the new API was in testing.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

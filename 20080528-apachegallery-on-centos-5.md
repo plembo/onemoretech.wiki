@@ -90,4 +90,4 @@ Here’s a sample of how mine is configured (under the root VirtualHost):
 
 Alas, you’ll be hard pressed to find a shared hosting arrangement that allows running this kind of module — mostly because of potential resource issues (your image cache can get quite large, and mod_perl apps are not known for their efficiency). A shame really, because this is a lot more straightforward than most of the other album applications I’ve deployed. But nonetheless this is a terrific tool for viewing pictures stored up on the home server.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

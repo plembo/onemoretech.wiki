@@ -22,4 +22,4 @@ I finally found the answer on the VMware Workstation Forum in a post entitled �
 
 The latest “vmware-any-any-update” patch that provides the workaround discussed above is found [here](http://platan.vc.cvut.cz/ftp/pub/vmware/). Just run the enclosed `runme.pl` script instead of the shipping `vmware-config.pl` (runme.pl executes vmware-config.pl after applying the requisite patches). All Fedora users owe the patch author, Petr Vandrovec (userID “petr” on the [VMWare Server Forum](http://www.vmware.com/community/forum.jspa?forumID=219)), a debt of gratitude for providing this free service to all of us.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

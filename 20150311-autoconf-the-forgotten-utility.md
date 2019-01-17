@@ -18,4 +18,4 @@ As a sysadmin I used to take a lot about the process of building applications fo
 
 Autoconf is one part of the GNU build system. Other pieces include Automake, Gnulib, and Libtool. At the end of the day, of course, everything winds up at the business end of a [make](http://www.gnu.org/software/make/) command. The work done by autoconf is in large part responsible for a successful build using make. The [Manual](https://www.gnu.org/software/autoconf/manual/index.html) for autoconf is a big document in any of its many formats (392 pages in the PDF version). That's a lot of information. Unlike much of the documentation in the open source world, it's actually quite well written, clear and contains a good number of examples. The nice thing about it is that, probably more than many other manuals, the one for autoconf provides a very thorough understanding of the software build process -- which can be invaluable for those times when things go wrong.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

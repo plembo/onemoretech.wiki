@@ -50,4 +50,4 @@ Just a few notes following an install of 64-bit Directory Server Enterprise Edit
 
 Final Note: As I was doing this I kept thinking "if only there was a zip distribution for 389 Directory ..."
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

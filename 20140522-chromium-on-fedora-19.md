@@ -21,4 +21,4 @@ Courtesy of the [Fedora](http://fedoraproject.org) Project's [copr](http://copr.
     
     yum-config-manager --add-repo=http://copr.fedoraproject.org/coprs/churchyard/chromium-russianfedora-tested/repo/fedora-20-i386/churchyard-chromium-russianfedora-tested-fedora-20-i386.repo
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

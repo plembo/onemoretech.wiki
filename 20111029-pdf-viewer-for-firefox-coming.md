@@ -18,4 +18,4 @@ An article up on geek.com, [This is what Firefox's built-in PDF reader looks lik
 
 Here's the link for the [xpi](http://andreasgal.github.com/pdf.js/extensions/firefox/pdf.js.xpi). The [project page](http://andreasgal.github.com/pdf.js/) includes a [demo link](http://andreasgal.github.com/pdf.js/web/viewer.html). Been testing it this morning and so far it looks pretty good. Only glitch I've been able to find is that it hangs up if you try to open a .pdf on your local filesystem.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

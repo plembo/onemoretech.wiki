@@ -62,4 +62,4 @@ And finally the "Classic" CoS policy Definition Entry to effect the class:
 
 **Why do you clutter up your domain root with all that policy and CoS stuff?** The short answer is, "because that's how it has always been done." Sometimes the examples given in documentation establish a pseudo convention that becomes established. There is actually a better reason: if you follow a pattern that puts all that kind of cruft up in the root it will be easier to find by those who follow (you _are_ grooming your "heir" by now, aren't you?). This is why I always put my acis (Access Control Instructions) in the domain root..
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

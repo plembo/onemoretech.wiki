@@ -14,4 +14,4 @@ post_type: post
 
 Researching what it's going to take to convert a test [Openfire](http://www.igniterealtime.org/projects/openfire/) instance into a 2 node cluster. Yeah, scary.  Step by step instructions from Vincent Paca (a guy who knows what he's doing) for how to get this going on the Amazon cloud, [Openfire+Hazelcast on Amazon EC2](http://vincentpaca.github.io/2013/05/23/openfire-plus-hazelcast-clustering-on-amazon-ec2/#!). The active ingredients are: 1\. A common database. 2\. A pair of Openfire servers. 3\. The [Hazelcast Plugin](http://www.igniterealtime.org/projects/openfire/plugins/hazelcast/readme.html) for Openfire. This last is based on the open source [Hazelcast Community Edition](http://www.hazelcast.org/products-community.jsp) code base.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

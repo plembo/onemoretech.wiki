@@ -40,4 +40,4 @@ When are the ui designers of the world going to get it? Familiarity is more impo
 
 Don’t make me change my ways.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

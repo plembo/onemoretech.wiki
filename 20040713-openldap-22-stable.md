@@ -20,4 +20,4 @@ Still missing are Server Side Sort and Multi-Master replication, but the project
 
 LDAP Sync is another matter. While implemented in 2.2 as a way for consumer directories to “pull” updates from suppliers, it has the potential for allowing syncrhonization between directories of different vendors — something that has up to now been impossible. It also invites the possibility of client-side synchronization by mail clients and PDAs. ELDAPO is pleased.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

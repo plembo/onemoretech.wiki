@@ -20,4 +20,4 @@ I had actually been running Chromium 34 from the same repo for Fedora 19 but wan
 
 On a related note, here is an updated link to Woolyss's [Chromium for Windows Downloads](http://chromium.woolyss.com/download/) (that now include nightly 64-bit builds).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

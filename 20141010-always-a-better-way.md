@@ -29,4 +29,4 @@ or
 
 Contributed by my good friend and colleague, [gregor42](http://www.perlmonks.org/?node=gregor42).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

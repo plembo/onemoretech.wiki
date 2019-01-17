@@ -38,4 +38,4 @@ To verify this restriction is in force for fred, just issue the following:
 
 and you’ll get a nice dump of all the current setting on the account in question, along with the hours during which logon is allowed.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -21,4 +21,4 @@ for i in *; do mv $i `echo $i | tr [:upper:] [:lower:]`; done
 ```
 
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

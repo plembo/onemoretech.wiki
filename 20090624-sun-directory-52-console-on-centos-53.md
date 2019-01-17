@@ -25,4 +25,4 @@ without them, you’ll get this:
 
 > java.lang.UnsatisfiedLinkError: /u00/install/sun/ds52/linux/setup_data/base/nsjre/bin/base/jre/lib/i386/libawt.so: libXp.so.6: cannot open shared object file: No such file or directory
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

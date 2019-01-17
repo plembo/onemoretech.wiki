@@ -36,4 +36,4 @@ We have experienced a few issues with the connection getting dropped and only be
 
 The only discomfort I have now is with the fact that NetworkManager effectively virtualizes my connection configuration, so I no longer have control over it by hacking the files under network-scripts. But that’s one of those things, like mounting and unmounting removable media via fstab (on a Gnome desktop that’s now all controlled by Nautilus), that needed to give way to the better idea.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

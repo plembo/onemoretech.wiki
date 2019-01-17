@@ -18,4 +18,4 @@ My original foray into UNIX systems was on Red Hat Linux 5.1 (Manhatten), and I 
 
 One thing I learned a few months ago when I started working with Red Hat Enterprise 3 was that in many cases compiling from source yielded better results than using an rpm. This turned out to be especially true for multimedia apps on both Workstation and Fedora Core. Mplayer, an app I’ve grown fond of because of its uncanny ability to do everything that the Quicktime and Windows Media players can do, is a case in point. Another app I’ll probably be building from source is OpenLDAP, since even the latest rpm was compiled in such a way that most of the “good stuff” is not enabled. My instructor for the RHCE class suggested I try building my own rpm for OpenLDAP, something I’m now researching as a way to make possible future maintenance easier.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

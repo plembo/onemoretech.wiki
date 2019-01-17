@@ -38,4 +38,4 @@ There’s a third procedure I just discovered today, [posted](http://www.computi
 5\. Finally type reset tcplog.txt. It will then dump and rebuild TCP/IP.  
 6\. Type quit and hit Enter to exit the netsh interface ip> prompt.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

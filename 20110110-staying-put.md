@@ -18,4 +18,4 @@ Seeing how the idea to move my family to N.C. came in part from a discussion abo
 
 Of course we weren’t going anywhere, no matter what Red Hat did. But it’s nice to hear such good neighbors will still be around.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

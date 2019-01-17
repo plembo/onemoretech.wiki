@@ -36,4 +36,4 @@ Another oldie but goodie from [Gary Utz](http://garyutz.com):
 
 He _is_ amazing, isn't he?
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

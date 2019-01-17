@@ -48,4 +48,4 @@ You saw it here first.
 
 Finally, just import the file using ldapadd or ldapmodify.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

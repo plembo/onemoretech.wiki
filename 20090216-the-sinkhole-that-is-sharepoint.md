@@ -36,4 +36,4 @@ I sometimes think that most SharePoint users would be just as happy with a WebDA
 
 For those IT departments that just _must_ spend real money (as opposed to the internal allocation of salaried employee hours) on whatever solution they implement, there’s always [Alfresco](http://www.alfresco.com) or Atlassian’s [Confluence](http://www.atlassian.com/software/confluence/). Both use J2EE rather than PHP (MediaWiki), Python (MoinMoin), or Perl (Slash).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

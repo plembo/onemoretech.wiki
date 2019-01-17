@@ -21,4 +21,4 @@ Had occasion to run systemctl "list-unit-files - -type=service" and saw "vmtools
 
 Now I feel better.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

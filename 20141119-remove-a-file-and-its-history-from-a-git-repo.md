@@ -52,4 +52,4 @@ Finally, never forget your tags:
 
 Errors of various sorts can (and probably will) show up, mostly having to do with your local repo being out of sync with the remote. That's why it's so important to do a pull (or fetch and merge) before you begin. If you don't you'll spend some time clawing back steps and possibly mucking things up even worse. References: [Rewriting History](http://www.git-scm.com/book/en/v2/Git-Tools-Rewriting-History) in Scott Chacon and Ben Straub (2014), [Pro Git](http://www.git-scm.com/book/en/v2). APress. Steve Ostermiller (2014), [Removing and purging files from git history](http://blog.ostermiller.org/git-remove-from-history).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

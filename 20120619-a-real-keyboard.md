@@ -18,4 +18,4 @@ post_type: post
 
 Maybe you have to be a professional writer to appreciate this kind of thing. In a world awash with touch screen devices and virtual keyboards, those of us who crave that "tactile change" are probably just Luddites after all. ![](http://eldapo.lembobrothers.com/wp-content/uploads/2012/06/overhead-spaceSaver-b-t_2_250x111.jpg) [Unicomp Spacesaver M Black Buckling Spring USB Keyboard](http://pckeyboard.com/page/SpacesaverM/UB4ZPHA)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

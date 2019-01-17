@@ -51,4 +51,4 @@ A few steps to dismantling a Linux software RAID array.  I've obviously been pla
 
 7\. Remove relevant lines from /etc/fstab. 8\. Reboot.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

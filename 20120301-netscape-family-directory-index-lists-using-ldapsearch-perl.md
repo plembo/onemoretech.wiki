@@ -69,4 +69,4 @@ This will just list all the indexes for the "userRoot" database. You can pipe it
     close FH;
     __END__;
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

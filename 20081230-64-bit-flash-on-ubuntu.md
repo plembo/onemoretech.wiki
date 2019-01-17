@@ -20,4 +20,4 @@ As I said in the comments on Mike’s blog, his efforts have earned him consider
 
 Testing so far: Everything works. Of course. Even [SciFi](http://www.scifi.com). So far the only one of the new 64-bit plugin releases that’s actually useful for something beyond pure research.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

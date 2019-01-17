@@ -32,4 +32,4 @@ When it came to getting back the humble "Delete" key, something I'd been missing
 
 ![mapping-delete](http://onemoretech.files.wordpress.com/2014/09/mapping-delete.png) References: [Here's](http://blogs.fsfe.org/the_unconventional/2014/04/20/acer-c720-chromebook-debian-gnu-linux/) a good article on installing Debian on the C720 that includes a nice section on keyboard mapping. [This](http://www.reddit.com/r/chrubuntu/comments/1rsxkd/list_of_fixes_for_xubuntu_1310_on_the_acer_c720/ce2ej5y) Reddit post has some additional examples of using xbindkeys instead of a gui keymapping tool.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

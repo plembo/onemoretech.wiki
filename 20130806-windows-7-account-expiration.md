@@ -28,4 +28,4 @@ To find out whether an account is set to expire you can use this syntax:
 
 The reply will either be "true" or "false". Other WMI (Windows Management Instrumentation) query types can be found [here](http://blogs.technet.com/b/askperf/archive/2012/02/17/useful-wmic-queries.aspx). The [WMI Reference](http://msdn.microsoft.com/en-us/library/windows/desktop/aa394572%28v=vs.85%29.aspx) is a comprehensive source of information on WMI and the tools to use with it.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -26,4 +26,4 @@ The bottom line here is that the developer community is looking for something be
 
 All really heady stuff for a simple directory manager like me to grapple with. Fortunately, because my main focus is on practical solutions directed to improving both access _and_ security for our users, on budget, I don’t have to get hung up too much on the philosophical permutations. What is important is getting as clear a view as possible of the road ahead, to avoid steering the machine into a ditch along the way. Given the ubiquitousness of LDAP as a glue protocol for exchanging identity information, it’s not going away any time soon. Heck, it may even take me into retirement (of course, 15 more years in information technology is like a century in the “normal” world, so that’s highly unlikely).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

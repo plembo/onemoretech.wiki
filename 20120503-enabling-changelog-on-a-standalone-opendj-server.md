@@ -56,4 +56,4 @@ As Ludo points out in his post, to later join this server in replication with an
 
 Also note that when using ldapsearch to retrieve information from "cn=changelog" the resulting "changes" attribute values will be UUENCODED LDIF. These can be exported to human readable text by either running them through an LDIF reading routine (using Net::LDAP::LDIF, for example), or using a gui LDAP Browser/Editor like Apache Directory Studio to export into a format other than LDIF, like .csv (comma separated values).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

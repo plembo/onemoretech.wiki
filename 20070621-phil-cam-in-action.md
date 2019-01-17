@@ -16,4 +16,4 @@ Just snapped this today off the infamous “philcam”. This is pretty much what
 
 How I set this up is described in an earlier [article](http://eldapo.lembobrothers.com/2007/05/03/webcam_server/) on this blog. The stuff that’s whited-out (including the URL for my internal site) are obscured for security reasons. Hey, what do you expect? I **am** in system security, after all.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

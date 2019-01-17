@@ -47,4 +47,4 @@ The only thing you need to do to make this work is change the package declaratio
 
 `package Custom::Net::LDAP::LDIF`
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

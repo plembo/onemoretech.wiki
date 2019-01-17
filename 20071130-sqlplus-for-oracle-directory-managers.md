@@ -42,4 +42,4 @@ SQL> select * from ad_bugs;`
 
 You will have to play around with the formatting the output to get some of these to be usable for reporting purposes.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

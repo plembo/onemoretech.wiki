@@ -88,4 +88,4 @@ You can also test the SSL connection using the `ldapsearch` utility. Before doin
 ` ldapsearch -x -H ldaps://dc01.test.mydomain.com  
 -D "cn=administrator,cn=users,dc=test,dc=mydomain,dc=com
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

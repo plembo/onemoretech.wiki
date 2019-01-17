@@ -75,4 +75,4 @@ Some observations that may save others grief:
 
 Your security policy may call for you to restrict access to LDAPS only, or to only allow specific hosts access to the directory server. Enabling iptables will allow you to comply with those policies while still retaining control over access to the directory service -- instead of ceding control to your network security team (see my previous article on [Simple iptables syntax](https://github.com/plembo/onemoretech/wiki/20130225-simple-iptables-syntax) for hints on how to restrict access to specific hosts or subnets).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

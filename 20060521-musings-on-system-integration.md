@@ -18,4 +18,4 @@ A big difference between the two approaches is that closed-source COTS software 
 
 That’s too bad. Open source software and community support tools like wikis, forums and plain old cvs could revolutionize how IT gets the job done, and lead to huge improvements in both the quantity and quality of what the end user receives.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -30,4 +30,4 @@ Like those sportsmen who insist they have some rational basis for toting 30 roun
 
 I really need to get my personal blog up and running again to avoid wasting space on this sort of thing here.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

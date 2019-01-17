@@ -26,4 +26,4 @@ For a more persistent solution, you can add the following to your system user’
     HTTP_PROXY=webproxy.example.com:8080
     export HTTP_PROXY
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

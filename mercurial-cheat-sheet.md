@@ -21,4 +21,4 @@ The above works with wildcards, but I wouldn't.. To back out the last changeset 
     
     hg backout -m 'Back out this change' tip
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

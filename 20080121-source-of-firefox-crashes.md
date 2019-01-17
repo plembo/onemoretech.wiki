@@ -20,4 +20,4 @@ As one poster put it, “This is beginning to be a bit unnerving.”
 
 **Update:** I’ve installed Firefox 3 from the tar.bz2 file available over at [Mozilla](http://en-us.www.mozilla.com/en-US/firefox/all-beta.html), and so far no crashes in any of the “usual places”. I used the same [procedure](http://eldapo.lembobrothers.com/2008/01/15/arrgghhh-firefox-on-centos/) as when I installed Firefox 2 earlier.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

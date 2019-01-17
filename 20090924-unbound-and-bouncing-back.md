@@ -18,4 +18,4 @@ Not to be undone by something so trivial as sudden unemployment, Neil and Don bo
 
 Neil recently did [a talk](http://www.unboundid.com/products/ldapsdk/LDAPCon-2009-presentation/index.php) for developers on the aforementioned SDK at [LDAPCon 2009](http://www.symas.com/ldapcon2009/), a conference hosted by the [OpenLDAP Project](http://www.openldap.org) and [Symas](http://www.symas.com), the leading commercial vendor of OpenLDAP technology. Well worth a look-see.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

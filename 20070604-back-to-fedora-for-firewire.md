@@ -28,4 +28,4 @@ So, in the hopes that the newly re-engineered Firewire stack in Fedora 7 will do
 
 Hopefully this will be the last rebuild I’ll need to do for awhile. I’ve already done 3 in the last couple of months, from CentOS 4 to CentOS 5 x86_64 and then to CentOS 5 x86. Just need to be careful about not running an open-ended “yum update”.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

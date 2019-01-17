@@ -22,4 +22,4 @@ Four years ago. Let that sink in. It did for Dan, who opines:
 
 In fact the article url (as opposed to the title) really says it all: "ssl_still_hopelessly_broken." The SSL certificate business has been a money-making success for lots of people over the years, including one pay-as-you-go astronaut (Thawte founder Mark Shuttleworth), but efforts to improve the security of the system have run afoul of mostly "corporate politics" (or sheer momentum) over the years -- not to mention resistance from commercial vendors who didn't want to invest in something they weren't sure they could sell their customers. Maybe it's time to re-examine all that and come up with an actual... strategy?
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

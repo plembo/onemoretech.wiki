@@ -18,4 +18,4 @@ A few days ago I signed up for a freecloud storage account with [Wuala](http://w
 
 The [new pricing structure](https://www.wuala.com/en/pricing/) isn't really much different from the old. The cost for 5G of storage is now just $1.39 a month, or $12 a year. You could get storage cheaper if you used Amazon's (AWS) S3 directly, but that arrangement would not get you Wuala's excellent sync client and end-to-end encryption. After using AWS S3 for a while I came to the conclusion that despite its being a terrific deal for server backups, it wasn't going to work well for backing up the Windows machines, tablets and smartphones in this house. I really need my family along for the ride when it comes to backing up their data. A reliable, easy to use, Windows client like Wuala's is essential for that.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

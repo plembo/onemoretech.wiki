@@ -24,4 +24,4 @@ It’s that simple. Remmember to put the individual .avi files after the “-i�
 
 _Note: Tricks like using `cat` to combine multiple .avi files didn’t work for me._
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

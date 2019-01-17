@@ -49,4 +49,4 @@ Program terminated with signal 6, Aborted.
 
 In each case above the name of the core file, found in /var/tmp, is named core.4575. Note that I ran these commands as root, since the core file in question was owned by and only readable by that user.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -95,4 +95,4 @@ Clearly this difference is the result of treating every attribute as multi-value
     -?, -H, --help
         Displays this usage information
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

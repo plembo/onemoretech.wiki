@@ -20,4 +20,4 @@ For a desktop Linux user like me having the (formerly standard) CTRL ALT Backspa
 
 Go do it now.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

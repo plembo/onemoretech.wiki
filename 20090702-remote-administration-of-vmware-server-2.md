@@ -24,4 +24,4 @@ As someone recently noted there are really two purposes to an SSL session. One i
 
 Have no fear though, muchachos, you can actually install a legit certificate and key to replace VMware’s bogus pair and resolve this crisis. Got this from a piece by Arun Stephens, [VMware Server 2.0
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

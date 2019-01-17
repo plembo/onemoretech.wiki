@@ -65,4 +65,4 @@ Not sure if I’ve posted on this before, but I wanted to capture it now. Useful
     	
     $ldap->unbind;
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

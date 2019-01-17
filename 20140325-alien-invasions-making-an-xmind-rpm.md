@@ -20,4 +20,4 @@ post_type: post
 
 The "--scripts" switch was necessary to ensure that pre and post package scripts for things like desktop configuration fired. Using it is a bit of a risk when attempting to install a package designed for Ubuntu onto Fedora, but it seemed worth it. As it turned out everything worked just fine. The resulting package, called xmind-3.4.1-2.x86_64.rpm, installed flawlessly into /usr/local/xmind (I could have tried using rpm's "--relocate" for installing into /opt/xmind but decided not to press my luck). Note: Apart from differences in desktop environments, one fundamental difference between Debian and Red Hat derived distributions (including SuSE) is whereas 64-bit libraries are installed under /lib and /usr/lib in Debian, they're under /lib64 and /usr/lib64 in Red Hat. As a result some packages may refuse to install because they're looking in the wrong place for their dependencies. This wasn't an issue with Xmind because of its implementation as an Eclipse workbench application, and Red Hat's locating of its 64-bit java binaries under /usr/lib/jvm.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

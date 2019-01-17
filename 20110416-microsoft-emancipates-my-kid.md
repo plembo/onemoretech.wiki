@@ -39,4 +39,4 @@ Postscript:
 
 We laughed, we cried, we ridiculed corporate communications together — and then I upgraded one of our subscriptions to annual for a substantial savings.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

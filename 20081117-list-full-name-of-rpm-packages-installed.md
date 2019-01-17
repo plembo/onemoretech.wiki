@@ -37,4 +37,4 @@ openldap-2.3.27-8.el5_2.4.i386`
 
 The “n” after “arch” is needed because by default the output won’t include the linefeeds needed to display things neatly.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

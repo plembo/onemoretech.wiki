@@ -212,4 +212,4 @@ So, without further ado, here is the code:
       # Check for disabled account
       if ($usrObj->AccountDisabled == 1) {
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

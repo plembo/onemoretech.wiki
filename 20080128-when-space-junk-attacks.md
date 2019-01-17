@@ -24,4 +24,4 @@ Oh, what the hay. Here it is (along with humorous caption):
 ![Andromeda Strain Pic](/wp-content/images/andromida_strain_pic.jpg)  
 **Scenes like this…could soon become commonplace**
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

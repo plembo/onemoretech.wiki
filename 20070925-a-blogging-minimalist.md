@@ -24,4 +24,4 @@ Although I’ve made some adjustments by modifying sidebar.php and changing some
 
 What I’d really like to do is try the open source multi-site version of WordPress (called [Lyceum](http://lyceum.ibiblio.org/about/)), to see how it performs as on overarching CMS for a collection of sites. Right now [Bluehost](http://bluehost.com) doesn’t offer it as a Fantastico-installable application, and I’m not yet ready to roll my own. Just yet.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

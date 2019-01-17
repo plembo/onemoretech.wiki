@@ -18,4 +18,4 @@ I started out as a Windows admin, moved on to work as a desktop engineer and the
 
 This month’s newsletter has lots of good stuff in it, not the least of which is a neat little feature entitled “Your IT Resume in 2008” by Windows scripting guru [Don Jones](http://www.amazon.com/gp/blog/A1A5TU9SLQLGRO/ref=cm_blog_dp_artist_blog). There’s much good advice there, learned the hard way by many of us, and well worth taking the time to read. No matter how many years you’ve been in the field, no matter how settled (safe?) in your current job, one thing about tech that never changes is _you never know_.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

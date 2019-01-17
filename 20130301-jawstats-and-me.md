@@ -57,4 +57,4 @@ Now for the steps: 1\. Download jawstats-master.zip from [here](https://github.c
 
 7\. Finally go to http://host1.example.com/jawstats to see your stats. To cover multiple sites on the same box you could create a subdirectory for each site under /opt/jawstats with its own copy of the code and config.php.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

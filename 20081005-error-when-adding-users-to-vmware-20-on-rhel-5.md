@@ -26,4 +26,4 @@ Anyway, going into `/etc/vmware/hostd/authorization.xml` and manually incrementi
 
 This problem is discussed in an archived article (originally in German) from [VMware Communities](http://communities.vmware.com/index.jspa) that you can read by going to [this link](http://66.102.9.104/translate_c?hl=en&sl=de&u=http://communities.vmware.com/message/987026&prev=/search%3Fq%3Dvmware%2Bnextroleid%26hl%3Den%26client%3Dfirefox-a%26rls%3Dorg.mozilla:en-US:official%26hs%3DaSD&usg=ALkJrhjocOLHirIV0HQ9ZRGuQmkGohBMag#987026).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -20,4 +20,4 @@ Anyone who wants one can buy it [here](http://www.opengroup.org/bookstore/catalo
 
 Go check out [Unix System History](http://www.unix.org/what_is_unix/history_timeline.html) page while you’re at it.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

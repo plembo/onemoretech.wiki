@@ -94,4 +94,4 @@ Because this runs on my desktop at work, I wanted to run it as a daemon. To make
 
 `
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

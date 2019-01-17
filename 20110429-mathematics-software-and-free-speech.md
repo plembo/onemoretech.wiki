@@ -28,4 +28,4 @@ From the article:
 
 This is a good read. Because of my retired status I’m not really allowed to render legal opinions any more (thankfully!), so I’ll leave people to assess what’s said there for themselves.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

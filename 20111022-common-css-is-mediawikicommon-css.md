@@ -27,4 +27,4 @@ Duh! Once I understood this, the rest was easy. After copying and pasting the ex
       background-color: #eeeeee;
     }
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

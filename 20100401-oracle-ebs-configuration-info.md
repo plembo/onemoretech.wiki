@@ -40,4 +40,4 @@ The output would include something like:
 
 `http://intebs1.example.com:8000/pls/intebs_portal30/portal30.home`
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

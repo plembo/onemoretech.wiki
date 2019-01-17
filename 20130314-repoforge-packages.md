@@ -14,4 +14,4 @@ post_type: post
 
 One way to see a list of [RepoForge](http://repoforge.org) packages for Red Hat Enterprise Linux is to go to [pkg.repoforge.org](http://pkgs.repoforge.org). Of course you should be using yum instead and have the latest [repoforge-release](http://repoforge.org/use/) package. But you already knew that.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -28,4 +28,4 @@ Right now I’m waiting for my class AD domain controller to reboot after instal
 
 P.S.: Now we’re moved into covering Advanced (ASR) database-based and LDAP based replication. Release 3 has beefed up the latter to the point that it makes you wonder whay anyone would use ASR. Rumor of the day is that ASR will not be available in 11g. Ha!
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

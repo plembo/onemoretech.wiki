@@ -26,4 +26,4 @@ What will follow in a series of posts will be a description of what I did and ho
 
 Hopefully someone will find it helpful.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

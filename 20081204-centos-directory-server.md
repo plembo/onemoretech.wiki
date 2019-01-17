@@ -26,4 +26,4 @@ Apart from the software itself, the documentation and community resources availa
 
 As I’ve [mentioned before](http://eldapo.lembobrothers.com/2008/05/28/freeipa/), Directory Server is a key component of Red Hat’s next generation IDM (IDentity Management) solution, [FreeIPA](http://freeipa.org). RHEL 5 SRPMS for FreeIPA are also available [here](ftp://ftp.redhat.com/pub/redhat/linux/enterprise/5Server/en/RHEIPA/SRPMS/). I’ve read on the Fedora Directory website that the admin apps in FreeIPA will eventually replace the extra apps now shipping with FDS (these came with the original acquisition of the Netscape Directory from AOL), so it might be a good idea to become familiar with them now.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

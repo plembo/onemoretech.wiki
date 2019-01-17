@@ -24,4 +24,4 @@ Quote from the post [I Can Haz Virus](http://blog.opensourcenerd.com/i-can-haz-v
 
 I found [Boycott Novell](http://boycottnovell.com/wiki/index.php/Main_Page) while searching for some news on the apparent “close-sourcing” of multimedia content on the [NASA](http://www.nasa.gov) web site. Apparently the suits over at NASA haven’t read [The Memo](http://www.defenselink.mil/cio-nii/sites/oss/2009OSS.pdf) that has given their brethren over at the Department of Defense new marching orders when it comes to open source (basically the word is… use it).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

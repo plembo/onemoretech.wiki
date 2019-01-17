@@ -61,4 +61,4 @@ Here’s another of my (infamously) simplistic Perl scripts that I used to get t
 
 `
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

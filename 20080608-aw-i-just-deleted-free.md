@@ -36,4 +36,4 @@ Finally, I just issued the command to have `yum install` the package, as if for 
 
 Boy, that was easy.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

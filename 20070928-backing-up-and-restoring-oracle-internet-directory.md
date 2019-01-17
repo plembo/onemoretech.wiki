@@ -46,4 +46,4 @@ Finally, use bulkload to restore your data. If OID is still up, bring it down gr
 
 Now start OID up, using `opmnctl startproc ias-component=OID`. Your realm should be fully restored.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

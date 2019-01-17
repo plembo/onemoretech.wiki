@@ -26,4 +26,4 @@ Executing any shell command in vim is as easy as hitting the colon key and then 
 
 That's all there is to it!
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

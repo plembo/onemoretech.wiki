@@ -37,4 +37,4 @@ This I took and pasted into a Flatpress static page called “google_search”. 
 
 I think one of the challenges in using one of the more customized (or customizable) hosting options available is the operation of the Flatpress prettyurls plugin. Enabling that plugin gave the site more human-friendly, and most importantly, prior search engine result friendly, urls for most articles. It also broke the shipping searchbox plugin on anything more than article subject text searches. Full text searches exploded on delivery.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

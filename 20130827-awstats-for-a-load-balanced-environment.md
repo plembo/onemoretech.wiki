@@ -39,4 +39,4 @@ That's all on one line in real life. Once everything was in place (and I had som
 
 The output should have shown that the script processed the piped command against both log files. Instead, in my case a small typo in the log file path caused awstats.pl to keep throwing an error until I fixed it. With the error fixed the db updated and I now had awstats's analysis of the aggregated log data.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

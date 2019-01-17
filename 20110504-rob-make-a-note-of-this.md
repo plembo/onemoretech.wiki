@@ -14,4 +14,4 @@ post_type: post
 
 You need to post an article on your blog about how to change the port Weblogic connects to the Oracle database on.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

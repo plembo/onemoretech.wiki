@@ -68,4 +68,4 @@ The “require” line simply imports config info (bind dn and password, etc.) f
 
 `
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

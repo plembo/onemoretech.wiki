@@ -14,4 +14,4 @@ post_type: post
 
 There's a new add-on for [Firefox](http://www.mozilla.org/en-US/firefox/new/) that will be of interest to many Internet users, called [DeSopa](https://addons.mozilla.org/en-US/firefox/addon/desopa/).  The "Sopa" in DeSopa is the "Stop Online Piracy Act" that will soon clear markup and on its way for inevitable passage into law. Basically the add-on bypasses any DNS (Domain Name System) corruption that the new law may force U.S. based providers to cause by doing lookups against offshore DNS servers. The README.TXT makes for interesting reading.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

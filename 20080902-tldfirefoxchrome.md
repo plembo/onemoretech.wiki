@@ -36,4 +36,4 @@ P.S. Oh yeah. As far as I’m concerned its about time we had a new combatant in
 
 P.P.S. Google’s comic-book style explanation of its new browser technology is something you’ll want to take the time to read through. [Here](http://www.google.com/googlebooks/chrome/) is a direct link.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

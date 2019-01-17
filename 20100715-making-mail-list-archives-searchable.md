@@ -26,4 +26,4 @@ In addition to the aforementioned article, you may also want to look at [Listser
 
 (another resource on Swish is the venerable Linux Journal article, [How to Index Anything](http://www.linuxjournal.com/article/6652) by [Josh Rabinowitz](http://www.joshr.com/html/articles_by_joshr.html)).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

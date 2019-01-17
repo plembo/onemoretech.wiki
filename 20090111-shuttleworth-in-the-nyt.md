@@ -16,4 +16,4 @@ There’s a [fairly lengthy article](http://www.nytimes.com/2009/01/11/business/
 
 >
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

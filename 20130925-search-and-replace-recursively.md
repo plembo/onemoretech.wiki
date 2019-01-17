@@ -21,4 +21,4 @@ My usual method of doing search and replace on a bunch of files is with the "per
 
 Used it to change the host name urls embedded in a few dozen html files from their development to test environment identities. Yeah, the guy comes from the Windows side of the house.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

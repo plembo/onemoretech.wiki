@@ -34,4 +34,4 @@ Good series in The Register by Trevor Pott (with free humor):
 
 [Docker part 4: Microsoft CAN'T ignore it. Aux armes, citoyens!](http://www.theregister.co.uk/2014/12/04/docker_part_4_prognostication_microsoft_and_the_red_wedding/)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

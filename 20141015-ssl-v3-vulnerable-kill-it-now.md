@@ -49,4 +49,4 @@ If the protocol is not available the message that comes back will include the wa
       echo "SSL disabled or other error"
     fi
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

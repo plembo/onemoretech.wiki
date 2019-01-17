@@ -44,4 +44,4 @@ Simple shell script using [OpenDJ](http://opendj.forgerock.org) ldif-export util
     cd ${BAKDIR}
     find . -type f -name "*.ldif" -mtime +30 -exec rm -f {} \;
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

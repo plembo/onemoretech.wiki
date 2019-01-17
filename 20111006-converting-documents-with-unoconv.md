@@ -19,4 +19,4 @@ If it can be read by [OpenOffice](http://www.openoffice.org) (or its more up-to-
 
 Could anything be simpler? I don't think so.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

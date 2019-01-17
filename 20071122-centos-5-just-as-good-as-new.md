@@ -34,4 +34,4 @@ All in all the whole experience of returning to CentOS has been a fairly pleasan
 
 **Update:** I recently switch from `vlc` to `xine` due to a cascade of library issues that came with recent updates to RHEL/CentOS 5. While I still prefer the former, there comes a time every so often that you just get tired of spitting in the wind.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

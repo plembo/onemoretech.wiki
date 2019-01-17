@@ -20,4 +20,4 @@ Meanwhile, I’ve got my daily check-in with the team and have only read through
 
 Thanks, Steve Ballmer.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -38,4 +38,4 @@ It will be interesting to see if the current Administration will have the courag
 
 (Did I just intimate that “agreements” like this one between Google and Verizon reek of anti-competitive collusion? Damn right I did.)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

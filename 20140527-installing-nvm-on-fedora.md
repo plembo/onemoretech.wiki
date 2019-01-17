@@ -44,4 +44,4 @@ This should result in later console sessions showing:
     [myuser@test1 ~]$ node --version
     v0.10.28
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

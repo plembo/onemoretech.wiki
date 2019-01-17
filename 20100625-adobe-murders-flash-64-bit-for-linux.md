@@ -46,4 +46,4 @@ Personally, I was feeling kind of sorry for Adobe coming out of the whole Steve 
 
 Fortunately [nspluginwrapper](http://plugindoc.mozdev.org/linux-amd64.html#nswrapper) 1.3.0 is now stable enough to handle most Flash enabled sites using the 32-bit version, and so I’ve removed the last “alpha” of the 64-bit libflashplayer.so (10.0.45.2) from my machine and replaced it with the [32-bit version 10.1.53.64-release](http://get.adobe.com/flashplayer/).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -20,4 +20,4 @@ For a directory administrator like myself, unfortunately, there is currently no 
 
 I am, of course, open to any offers.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -32,4 +32,4 @@ Just a bit of info on how to use alternatives to switch from IcedTea to the Orac
     Enter to keep the current selection[+], or type selection number: 2
     [root@test1 alternatives]#
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

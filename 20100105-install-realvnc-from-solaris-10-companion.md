@@ -38,4 +38,4 @@ Then you have to mount the new block device:
 
 That’s all there is to it!
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

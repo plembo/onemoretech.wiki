@@ -131,4 +131,4 @@ Some may wonder why I used so many different date formatting techniques here. We
 
 Dumping the query results to a hash and then reporting out by sorting and then iterating over it may seem a little odd at first, but its a useful technique if you want to break up your code into smaller, specialized, units. The routine that sorts and parses the hash could actually go into a separate subroutine in a console or cgi script. In the final script that this code forms the basis for, the subroutine that actually prints the report will use at least 50-60 lines of code to test for various conditions like if the last login date qualifies the account as dormant under our security policy. A separate subroutine will handle messaging functions such as e-mailing the results to my security analysts.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

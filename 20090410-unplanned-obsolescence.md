@@ -30,4 +30,4 @@ And to think I could get one of these now over [on eBay](http://cgi.ebay.com/SUN
 
 ![](/wp-content/images/220r_ebay-300x167.jpg)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

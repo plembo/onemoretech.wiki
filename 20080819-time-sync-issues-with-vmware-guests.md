@@ -39,4 +39,4 @@ By the way, this problem doesn’t occur at all with any of my Linux VMs, since 
 
 Thanks to [Adrian Bradshaw](http://www.adrianbradshaw.co.uk) for [pulling together](http://www.adrianbradshaw.co.uk/secretwiki/index.php/VMware-Time-Sync) the links for this solution and giving his own succinct step-by-step instructions for implementing it.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

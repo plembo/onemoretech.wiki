@@ -28,4 +28,4 @@ Google Earth now ran splendidly, which it should, given the 6200TC ’s 400 MHz 
 
 The nice thing about loading the driver from yum is that the next time the kernel changes RPMForge should already have a new package with an updated kernel module ready to go. Now I need to go to bed so I can get up for work in 4 hours.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

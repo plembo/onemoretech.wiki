@@ -20,4 +20,4 @@ One of my sons is learning Ancient Greek, as so had to install a good quality An
 
 That's all there is to it. In Fedora 19 even LibreOffice will recognize the change (yay!). Once the font is installed there's also the small matter of being able to actually type Greek characters. To do that you'll need to add an additional keyboard to the default (on my system that's the US English keyboard). For Ancient Greek the keyboard to add is Greek (polytonic). On Windows 7 just go to Control Panel... Change Keyboards... Change Keyboards... Add... Greek... Polytonic. In Fedora 19's Gnome 3 environment you need to open up Settings... Region & Language... Input Sources (click "+")... Add an Input Source (click the 3 vertical dots, a/k/a "More")... scroll to the bottom of the list an click Other... Greek (polytonic) and Add. There is a "Greek, Ancient (to 1453)" keyboard available in Gnome 3, but it requires the use of the old style X bitmap fonts, so go with the polytonic keyboard instead.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

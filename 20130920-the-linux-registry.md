@@ -68,4 +68,4 @@ The last was a bit tricker. The setting itself was in the form of an array. To r
 
 I hope someone finds this all helpful. For me half the battle was in realizing that such a thing as a Linux (well, Gnome) registry existed. After that it was all insane rantings mixed with enough small victories to allow me enough fight for another day.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -35,4 +35,4 @@ The default directory instance is called “default”, and runs on port 10389.
 
 Out of the box the “uid=admin,ou=system” root user’s password is “secret”. Changing this requires binding to the directory as that user and changing `userpassword` to whatever you desire.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

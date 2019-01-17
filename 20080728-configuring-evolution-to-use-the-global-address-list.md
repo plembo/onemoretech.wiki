@@ -21,4 +21,4 @@ The GAL, it is true, primarily resides on the machine hosting the Global Catalog
 The right way to do this is to put the fully qualified domain name of your login domain in the “Global Catalog Server” field on the “Receiving Options” tab for your particular Mail Account configuration. So, instead of inputting “bigadserver.bigdomain.example.com”, you’d put “bigdomain.example.com”.  
 I’m still putting evolution through the paces of being my Outlook substitute for now. One of the things I need to test, now that I’ve got it connecting to the GAL, is if it can get address book entries over the Internet, without having to get onto my company VPN.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

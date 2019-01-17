@@ -33,4 +33,4 @@ You will probably have to delete and then recreate your existing interfaces — 
 
 If the guest is a clone of another guest, you should probably remove and then re-add the network interfaces in the new guest’s profile settings. This will ensure that you’re actually using a unique new interface for each.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

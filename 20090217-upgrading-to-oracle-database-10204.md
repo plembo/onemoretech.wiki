@@ -22,4 +22,4 @@ After installing the database I shut it down (along with emctl, isqlplusctl and 
 
 The final task is to run the dbua (DataBase Upgrade Assistant) to complete the upgrade. This runs for a long time, but saves a lot of easy to miss steps that would be required for a manual upgrade. Which makes it worth every minute.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

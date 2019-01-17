@@ -18,4 +18,4 @@ Initially I blamed Mozilla, but after getting the same result after a downgrade 
 
 Man, I really hate Flash.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

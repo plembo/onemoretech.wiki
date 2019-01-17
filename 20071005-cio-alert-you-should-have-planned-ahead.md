@@ -30,4 +30,4 @@ Here’s the kicker. There really is only one way out, remote hosting. After yea
 
 Another way of saying, it’s too late. You’re screwed. Have a nice day!
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

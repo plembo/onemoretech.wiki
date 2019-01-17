@@ -31,4 +31,4 @@ Picked up this update from [here](http://ubuntuforums.org/archive/index.php/t-94
 
 Note: For making Palm sync work with a virtualized Win XP machine, all I had to do was add the line detailed above to my /etc/fstab. It turns out that a “blacklist visor” statement is already included in /etc/modprobe.d/libpisock9 for Ubuntu 8.10 (don’t think it was under 8.04). Of course, I already had added the necessary `usb.generic.SkipSetConfig = "TRUE"` to my .vmx file.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

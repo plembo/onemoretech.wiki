@@ -14,4 +14,4 @@ post_type: post
 
 One of my favorite clips from one of my favorite movies of all time.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

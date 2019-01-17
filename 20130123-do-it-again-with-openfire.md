@@ -22,4 +22,4 @@ How do you reset everything to start all over with an [Openfire](http://www.igni
 
 When next you go to the web administration console url, <http://localhost:9090>, you should once again be presented with the first setup page (asking you to select a language).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

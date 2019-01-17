@@ -22,4 +22,4 @@ One good article I found on Windows 7’s disk usage was [this post](http://blog
 
 Anyway, I’ll soon see for myself. Having downloaded the Windows 7 Beta iso, I’ve decided to do my own evaluation to determine if Microsoft is finally moving in the right direction.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

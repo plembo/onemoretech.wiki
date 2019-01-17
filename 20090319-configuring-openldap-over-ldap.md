@@ -22,4 +22,4 @@ The [Ubuntu Server Guide](https://help.ubuntu.com/8.10/serverguide/C/) has a goo
 
 So far I’ve been using the default arrangement set up by the Ubuntu package. In later articles I’ll describe how to do the usual kinds of enhancements: indexing attributes, customizing the schema, enabling for LDAPS (LDAP over SSL), and creating access controls.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

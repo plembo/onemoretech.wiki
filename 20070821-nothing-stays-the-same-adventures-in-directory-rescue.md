@@ -24,4 +24,4 @@ It also turns out that with the number of entries I now have in my directory (50
 
 In all it took about an hour to get most everything back online, another hour to get the whole environment back running at peak performance. Because we use clustering in our SSO solution, most apps and their users were unaware of the outtage. We also bought ourselves some breathing space by assigning a CNAME that belonged to the dead master to it’s partner, causing all traffic that was hardcoded for that CNAME to go to the functioning directory.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

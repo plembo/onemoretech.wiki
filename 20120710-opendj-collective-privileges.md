@@ -68,4 +68,4 @@ This would be where the target is a dynamic group whose members are another dyna
 
 5\. To list more than one matching attribute/value pair in specificationFilter, follow the usual LDAP search filter syntax. In the second subentry ("User Administrators Privileges") you'll notice that being a member of either the User Administrators or Security Apps groups will result in receiving the privileges granted (in real life I'd break things out so applications have their own privilege subentry to allow more flexibility in rights assignment). As far as I know at this writing the above is the only example on the Internet of the correct syntax to use for a filter containing multiple terms. That's very sad.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

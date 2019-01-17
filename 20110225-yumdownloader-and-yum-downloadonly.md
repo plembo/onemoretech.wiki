@@ -50,4 +50,4 @@ Another neat trick the article relates is something I’d forgotten: how to extr
     
     rpm2cpio httpd-2.2.3-31.el5_4.2.x86_64.rpm | cpio -idmv
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

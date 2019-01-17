@@ -14,4 +14,4 @@ post_type: post
 
 Here are the [Summit Highlights](http://www.redhat.com/promo/summit/?sc_cid=bcm_bnrhpsummit_032) from this year’s meeting in San Diego.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

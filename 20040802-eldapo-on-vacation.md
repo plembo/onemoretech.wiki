@@ -18,4 +18,4 @@ I was a desktop guy during Y2K, testing software and creating images to be deplo
 
 This summer, though, I thought I owed it to my family — and myself — to take some time off. There are a bunch of guys back at the shop who are covering for me this week. Hopefully the population, and the systems, won’t be too hard on them. Especially because I’ll be wanting them to do it all again at the end of August, when I take my next week off.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

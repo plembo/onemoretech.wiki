@@ -23,4 +23,4 @@ Any connection objects with the same name as an existing object will convenientl
 
 Although I would have preferred it if the output file was in some kind of plain text format (like an .xml), I’m not going to complain too vociferously. That, as they say, is life.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

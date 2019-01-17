@@ -26,4 +26,4 @@ An even starker analysis comes out in his [personal blog](http://thoughtsofanidl
 
 I think Tony's analysis shouldn't be ignored by anyone looking at moving to Office 365. Now I know there are a lot of die-hard Microsoft shops out there who for reasons of corporate culture and sheer momentum will never leave Office and go to Google Apps, no matter what the cost in terms of either downtime or per seat licensing expense. For many of them just going to a cloud application delivery model is a giant leap that they're only making because they _have_ to. I am not talking to them. I am talking to those (if they exist) who can still have an open mind about these kinds of things (including the wisdom of putting all your eggs in the cloud basket -- anyone's cloud basket -- in the first place).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

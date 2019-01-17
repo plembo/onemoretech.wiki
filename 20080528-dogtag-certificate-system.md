@@ -16,4 +16,4 @@ post_type: post
 
 Back in March, while I was busy deploying a new Oracle ERP environment, [Red Hat]() finally released it’s re-engineered open source version of the Netscape Certificate Server as the [Dogtag Certificate System](http://pki.fedoraproject.org/wiki/PKI_Main_Page). The binary distribution for the current version is built to run on [Fedora](http://mirrors.fedoraproject.org/publiclist) 8\. It looks like the easiest way to install this is going to be to [follow the install guide](http://pki.fedoraproject.org/wiki/PKI_Install_Guide) and add the project’s yum repository to your system in order to pull the multiple packages required.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

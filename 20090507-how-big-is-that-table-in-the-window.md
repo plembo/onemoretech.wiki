@@ -69,4 +69,4 @@ Go into the infra db as ODS (the OID schema user) and run:
 
 Oh, _that_ is no fun at all.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

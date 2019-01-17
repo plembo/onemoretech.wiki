@@ -23,4 +23,4 @@ SQL> select USER_NAME||','||GUID from wwsec_person$;
 
 Not bad for a measly sysadmin, eh?
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

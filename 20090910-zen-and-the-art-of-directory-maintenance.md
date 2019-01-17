@@ -52,4 +52,4 @@ I’m thinking one of these kind, docile, creatures:
 
 ![An angry hippo](/wp-content/images/302780_800-300x210.jpg)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

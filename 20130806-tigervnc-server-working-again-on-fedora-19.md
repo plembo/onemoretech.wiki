@@ -14,4 +14,4 @@ post_type: post
 
 No idea why it is now working, when only a week ago it was throwing errors. One of the great mysteries of the universe: why so many broken functions and services in a Fedora release suddenly start working as the corresponding Enterprise Linux version gets closer to shipping.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

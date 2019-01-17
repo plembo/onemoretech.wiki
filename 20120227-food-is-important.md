@@ -14,4 +14,4 @@ post_type: post
 
 No joke. It really is. If you get that check out my friend James Dowd's [Little Jimmy's Food Blog](http://littlejimmysfood.blogspot.com/). If not, check it out anyway and maybe you will. Get it, that is.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -18,4 +18,4 @@ Initially I tried to recover by simply putting up another copy of WordPress and 
 
 I’m going to need to spend some more time learning WordPress to see what I might have done wrong. It could be that I might need to rebuild the original db. Anyway, it looks like I’m going to have lots of fun learning more about the app.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

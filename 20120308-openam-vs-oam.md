@@ -16,4 +16,4 @@ Found the very short thread referenced below on a search of "openam enterprise".
 
 > From my experience in both I have to tell you that Oracle OAM is very flakey and troublesome to maintain with lots of configuration files spread everywhere. I personally like to work with OpenSSO(OpenAM). It is a much better product and performs great vs OAM. I know of few customers using OAM and they have nothing but issues, using external consultants to help them out configure and maintain the product. Last is the configuring OAM in the HA mode. It is a nightmare. Hope you be able to convince you boss to try OpenAM.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

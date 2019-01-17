@@ -18,4 +18,4 @@ The [press release](http://hraunfoss.fcc.gov/edocs_public/attachmatch/DOC-284286
 
 “The Commission concluded that the end result of Comcast
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -22,4 +22,4 @@ Finally, I removed all plugins except for Adobe Flash, which is really not optio
 
 Now if I could just get at least the part of the Internet I use to abandon Flash content …
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

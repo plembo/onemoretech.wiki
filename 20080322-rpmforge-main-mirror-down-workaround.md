@@ -44,4 +44,4 @@ Here’s what mine looks like after the change:
 
 `
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -32,4 +32,4 @@ From the front page of the [CentOS Project]():
 > 
 > Happy Birthday CentOS.org … and here is wishing you many, many more.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

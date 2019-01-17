@@ -24,4 +24,4 @@ In my case I just did a **yum install yum-conf-sl6x** and then ran **yum clean a
 
 `Scientific Linux release 6.1 (Carbon)`
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

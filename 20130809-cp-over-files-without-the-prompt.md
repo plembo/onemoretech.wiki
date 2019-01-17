@@ -20,4 +20,4 @@ Whilst updating [Apache Directory Studio](http://directory.apache.org/studio/) t
 
 That backslash ("\") is the key. What it does is tell the shell to execute plain old cp, not the custom command alias cooked up by the O/S developers that actually triggers confirmation. So there you go.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

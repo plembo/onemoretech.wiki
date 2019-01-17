@@ -74,4 +74,4 @@ That means going into **/etc/security/limits.conf** and making it look like:
 
 Keep in mind this won’t be effective for a user until they log in (or in the case of an application, it gets recycled: /etc/init.d/httpd restart).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

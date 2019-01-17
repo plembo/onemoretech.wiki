@@ -37,4 +37,4 @@ Do another "show slave status\G" and see if the problem was cleared. Then look a
 
 As an "acid test" (no pun intended), try creating and then deleting a "test" database on the master, using "show databases" on the slave", to confirm the slave is following its leader.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

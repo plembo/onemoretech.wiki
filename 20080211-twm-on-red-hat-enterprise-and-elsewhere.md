@@ -32,4 +32,4 @@ Once I was done, I killed the `vnc` server process and then invoked it again. Fr
 
 I feel better now.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

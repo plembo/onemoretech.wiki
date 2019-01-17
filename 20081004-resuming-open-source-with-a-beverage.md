@@ -16,4 +16,4 @@ For over a year now Iâ€™ve been deeply immersed in learning and managing Oracleâ
 
 Should be an interesting quarter.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

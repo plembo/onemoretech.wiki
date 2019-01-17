@@ -48,4 +48,4 @@ Then run "check table" again to confirm it is fixed. Google returned a ton of hi
 
 All the above articles do a good job of providing a way to verify the problem and a means of fixing it.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

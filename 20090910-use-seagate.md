@@ -30,4 +30,4 @@ Lesson learned.
 
 From now on I buy only Seagate.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -30,4 +30,4 @@ Of course one thing everyone needs to understand about scaling an LDAP directory
 
 P.S. If you’re planning to use LDAP groups in a directory of any real size, you’re going to be in for a rude awakening on the scalability side — unless you can resist the temptation to use them for anything more than a few thousand members. Once your LDAP groups go to over 5,000 members you’re going to hit a very hard wall. This is why I always recommend grouping users by some attribute value (like country, postalcode, title, departmentnumber, companyname, etc).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

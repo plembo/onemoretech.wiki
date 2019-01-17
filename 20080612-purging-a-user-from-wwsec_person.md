@@ -30,4 +30,4 @@ and then a
 
 The user should now be able to log in.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

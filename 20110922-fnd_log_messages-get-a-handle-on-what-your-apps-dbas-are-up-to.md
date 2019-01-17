@@ -74,4 +74,4 @@ and labelling your columns:
 
 As usual though, my favorite turns out to be [HTML formatted output](http://eldapo.lembobrothers.com/2007/12/07/formatting-oracle-sqlplus-output/), but be warned this may take a long time to generate -- and the resulting file may be too big for your browser to load.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

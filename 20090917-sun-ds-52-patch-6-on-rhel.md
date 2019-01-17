@@ -42,4 +42,4 @@ What seems to happening is that executing tar with the “-o” switch confuses 
 
 If anyone over at Sun wants to discuss this, I’ll be happy to walk them through it. For now, I’ve got a directory to configure …
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

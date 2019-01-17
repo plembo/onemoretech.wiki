@@ -33,4 +33,4 @@ So if anyone out there thought they were clever and took the short cut of just m
 
 You have been warned.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

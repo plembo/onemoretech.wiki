@@ -40,4 +40,4 @@ In sum, although it suffers from the stigma of a 1.0 label, VMware Server 1.0.8 
 
 Of course, if that happens then there’s always [QEMU](http://bellard.org/qemu/).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

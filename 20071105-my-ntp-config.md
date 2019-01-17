@@ -24,4 +24,4 @@ server time-a.nist.gov
 
 Don’t forget to recycle the ntpd daemon ( on Red Hat systems, `/sbin/service ntpd restart`).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

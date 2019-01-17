@@ -57,4 +57,4 @@ Some resources I used to do this were [An Introduction to DBD::Oracle](http://ww
 
 Note: Important addition! The line “$ENV{’TNS_ADMIN’} = “/etc/oracle” sets the $TNS_ADMIN environment variable so the script can use an external tnsnames.ora file — which is handy if you’re working in a multiple database environment and want to be able to test your connect strings using sqlplus (or listener status with tnsping).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

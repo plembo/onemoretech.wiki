@@ -64,4 +64,4 @@ A good RDBMS is not going to have that kind of problem. But it does have others.
 
 As many others have said many times before, the whole LDAP vs. RDBMS debate really comes down to understanding what each type of repository is best for. To do that you need to get past the slick vendor promotional materials and get advice from people who have had some experience in the trenches with both.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

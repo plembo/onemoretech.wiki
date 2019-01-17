@@ -29,4 +29,4 @@ through my providers’ [phpMyAdmin](http://www.phpmyadmin.net) interface.
 
 As I said, there’s still lots of cleanup to do with regard to Categories. Hopefully I’ll find some super-efficient way to fix those as well.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

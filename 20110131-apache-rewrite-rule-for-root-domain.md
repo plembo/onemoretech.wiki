@@ -45,4 +45,4 @@ While the previous example was set in an .htaccess file, this one was set up in 
 
 Note well that while it doesn't matter where you put something like this in an IP based virtual host, positioning is everything when you're dealing with Name Virtual Hosts in Apache. When a server configured for Name Virtual Hosts can't match incoming traffic to a url, it will always default to the first Name Virtual Host. Always keep that in mind when you're rewriting urls with greedy matching like in the above examples. Here' an [Apache Rewrite Cheatsheet](http://borkweb.com/story/apache-rewrite-cheatsheet), which is nice because it lists on one page all the various directives and flags you can use in rewriting -- so you don't have to dig through reams of Apache doc for them.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

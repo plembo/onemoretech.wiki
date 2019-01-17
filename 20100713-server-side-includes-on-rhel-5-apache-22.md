@@ -27,4 +27,4 @@ Note that IncludesNoExec is used in the example, as the preferred option from a 
 
 Thanks to Patrik Stjernquist of the Unix support team for working through this with me in the real world.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -71,4 +71,4 @@ If you’re an experienced sysadmin by now you may be asking the question: why b
 
 Of course there’s no guarantee that you won’t see other problems related to a mass change of file ownership and permissions (like a pid file that Anil found was owned by root). So go ahead and try the surgical route if you like, but keep in mind that Oracle’s prescription for this particular ailment is to run `root.sh`. YMMV (Your Mileage May Vary). Oh, by the way. If Oracle ever moves to some kind of performance-based testing for certification, like Red Hat, this would be a great test problem. Come to think of it, this could also be a good interview question!
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -14,4 +14,4 @@ post_type: post
 
 A message I recently in a colleagues voice mail.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

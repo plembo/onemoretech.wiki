@@ -18,4 +18,4 @@ A 5.9 (estimated) magnitude earthquake [just rattled](http://www.newsobserver.co
 
 Those of us here in North Carolina have a whole lot more apocalyptic fun to look forward to with the [anticipated arrival](http://www.wunderground.com/tropical/tracking/at201109_5day.html) of hurricane Irene this weekend. Boy I picked a bad time to take a few vacation days off!
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

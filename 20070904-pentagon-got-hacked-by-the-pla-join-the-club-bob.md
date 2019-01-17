@@ -50,4 +50,4 @@ P.S. Of course, even back a couple of years ago I was running Linux on all my sy
 
 BIG P.P.S. The intruders into my system (_if_ an intrusion occured) didn’t hurt anything, nor do they seem to have been interested in stealing any files they might have seen. There were no config changes or file transfers during their time on my machine. From what I can tell, their sole interest seemed to be in achieving the breach itself, and they didn’t stick around long after.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

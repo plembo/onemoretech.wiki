@@ -27,4 +27,4 @@ Will be warned. That’s the real problem though. Because of the lacksadasical a
 
 There are lots of reasons we’re where we are right now with Internet security. For the most part it is the result of misplaced investment rather than no investment. Companies have spent obscene amounts of money on hardware “solutions” like firewalls, anti-virus and anti-spam appliances rather than adequately training and staffing internal security departments. They’ve also gotten used to running web sites with expired or “borrowed” security certificates (using a certificate issued for one web site to another). Worst of all, many have completely outsourced security to firms and divested themselves of any internal capability to deal with security issues.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

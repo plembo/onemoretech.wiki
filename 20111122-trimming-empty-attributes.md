@@ -108,4 +108,4 @@ Here is a perl script that can be used to accomplish this as well. It generates 
     
     __END__;
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -30,4 +30,4 @@ Bad enough that passwords in EBS aren’t case-sensitive, and therefore are comp
 
 (Yes Larry, I’m making fun of you again)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

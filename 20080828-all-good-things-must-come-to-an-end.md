@@ -20,4 +20,4 @@ A lot of folks moved to PHP5 some time ago. My ISP made the big push (yes, it wa
 
 Not that this is any comfort to the multitudes of web developers who still have a ton of legacy code to maintain. As usual it’s going to be a bear for them to get buy in for major rewrites — meaning that they’re basically doomed to continue forward “without a net”. No pun intended.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

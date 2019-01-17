@@ -69,4 +69,4 @@ This, of course, goes in /etc/init.d, and should be named something appropriate,
 
 Remember to use **`/sbin/chkconfig --add [script name, e.g. oracle]`** as root to register this script, and then **`/sbin/chkconfig [script name] on`** to enable it.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

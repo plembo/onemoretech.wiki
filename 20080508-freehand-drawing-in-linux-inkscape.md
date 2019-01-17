@@ -49,4 +49,4 @@ A simple “yum install inkscape” got me going, all including the obligatory d
 
 Quite a list! One of the best arguments I’ve seen yet for configuring and maintaining yum.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

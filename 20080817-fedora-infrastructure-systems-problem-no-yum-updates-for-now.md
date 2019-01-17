@@ -74,4 +74,4 @@ Hate to say it, but given its a Sunday morning and I’m getting kicked off the 
 
 **UPDATE:** EPEL is back!. Per Paul, (most) all is well now. See his [update](https://www.redhat.com/archives/fedora-announce-list/2008-August/msg00011.html).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

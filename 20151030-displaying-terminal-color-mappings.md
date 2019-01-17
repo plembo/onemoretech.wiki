@@ -14,4 +14,4 @@ post_type: post
 
 Here's a small script that displays most of the color mappings stored in the bash shell's $LS_COLORS variable for most Linux distributions:  [code language="bash" gutter="false"] eval $(echo "no:global default;fi:normal file;di:directory;ln:symbolic link;pi:named pipe;so:socket;do:door;bd:block device;cd:character device;or:orphan symlink;mi:missing file;su:set uid;sg:set gid;tw:sticky other writable;ow:other writable;st:sticky;ex:executable;"|sed -e 's/:/="/g; s/\;/"\n/g') { IFS=: for i in $LS_COLORS do echo -e "\e[${i#*=}m$( x=${i%=*}; [ "${!x}" ] && echo "${!x}" || echo "$x" )\e[m" done } [/code]
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

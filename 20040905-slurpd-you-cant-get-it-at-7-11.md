@@ -28,4 +28,4 @@ This particular method of formatting may make it possible to use these files as 
 
 The slapd.replog file gets purged once slurpd reads it, while the slurpd.replog file maintains a running history of changes made. The latter, which can grow quite large, is therefore a candidate for log rotation by the newsyslog facility in FreeBSD. I’ve got mine set to top out at 1000 Kb (1 Mb), which is reasonable for my environment. Larger, more active, installations, may need to grow the file bigger.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

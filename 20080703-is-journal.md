@@ -17,4 +17,4 @@ It was inevitable that my interest in information security and background in law
 
 This is a product of Ohio State’s Moritz College of Law in Columbus. I first saw a reference to it in O’Reilly’s [Security Power Tools](http://oreilly.com/catalog/9780596009632/index.html) chapter entitled “Legal and Ethics” by [EEF](http://www.eff.org/) Civil Liberties Director and infosec law practitioner [Jennifer Granick](http://cyberlaw.stanford.edu/blog/jennifer-granick), whose blog is also a great resource in itself.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -30,4 +30,4 @@ This doesn't mean that Midori will become the only browser I run, or even the pr
 
 But it's nice to have options, because exercising those options is what freedom is all about.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

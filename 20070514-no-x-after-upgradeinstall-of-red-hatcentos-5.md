@@ -24,4 +24,4 @@ Why is this happening? I actually have no idea. Part of why I have no idea is th
 
 **Workaround:** Edit /etc/grub.conf (that’s not the real location, just the symlink, but don’t worry about that now) and remove the argument “rhgb quiet” from the bootloader line. As a result rhgb won’t load and you’ll get the graphical login on reboot.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

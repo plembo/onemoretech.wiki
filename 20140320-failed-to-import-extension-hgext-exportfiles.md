@@ -21,4 +21,4 @@ Got this error message after copying some [Mercurial](http://mercurial.selenic.c
 
 The script file can found [here](https://bitbucket.org/albert_brand/hgexportfiles/src). All I had to do was download it to the hgext directory on my machine and the error was cleared.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

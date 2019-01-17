@@ -51,4 +51,4 @@ Of course the particular error that led us to this code turned out not to be due
 
 And Larry, I’m not laughing any more.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

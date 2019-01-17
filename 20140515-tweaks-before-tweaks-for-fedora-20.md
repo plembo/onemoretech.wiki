@@ -20,4 +20,4 @@ The Gnome developers just keep moving the target on me. All I wanted to do was s
 
 (the keys you used to toggle were menus-have-icons and buttons-have-icons under org.gnome.desktop.interface, but they've been stripped out of the schema).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -50,4 +50,4 @@ For other sites, like those that are located under the root directory, the follo
 
 I found the procedure that worked best for me was to first enable the plugin, manually create the .htaccess file at the root of my blog directory, and finally to purge the theme and templates caches before trying to access the blog home.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

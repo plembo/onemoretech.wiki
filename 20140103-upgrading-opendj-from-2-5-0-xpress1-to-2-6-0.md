@@ -59,4 +59,4 @@ Respond affirmatively to the prompts after reading them and satisfying yourself 
     
     $DSHOME/bin/start-ds
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -28,4 +28,4 @@ Ugly error message after installing and then trying to run tigervnc-server on RH
 
 Fixed by installing the following packages: libXfont pixman pixman-devel So there you go. Crisis averted. Thanks to the enigmatic zrowland for this solution, found [here](http://superuser.com/questions/570221/tiger-vnc-on-centos-6-3-fails-font-catalog-not-properly-configured).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

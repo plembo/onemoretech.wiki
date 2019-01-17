@@ -28,4 +28,4 @@ If I'd looked more closely, I would have noticed that this was also true of my A
 
 But I can still reach both OpenDJ and Apache using the server's ipv4 address! What gives? What gives is something called [ipv4 mapped ipv6 addressing](https://en.wikipedia.org/wiki/IPv6#IPv4-mapped_IPv6_addresses), which was designed to allow ipv4 hosts to communicate with services running on an ipv6 host in dual stack mode (for the technical details, see [RFC 4038](https://tools.ietf.org/html/rfc4038), section 4.2). Red Hat Linux continues to support this mode by default, while Debian Linux and the BSD's do not (support requires that the IPV6_V6ONLY socket option be turned off, an option that is completely omitted from OpenBSD on security grounds). It appears that some Windows versions (not Windows XP) support ipv4 mapped ipv6 addresses as well.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

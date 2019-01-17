@@ -27,4 +27,4 @@ Here are some links to stuff that looks like it will be useful going forward:
 
 [Oracle 11i Virtual Documentation Library](http://download-east.oracle.com/docs/cd/B25516_16/current/html/docset.html).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

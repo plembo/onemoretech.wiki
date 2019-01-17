@@ -30,4 +30,4 @@ Wading through all the comments, some of which characteristically include dispar
 
 As a result of all this I decided to rebuild my machine with Fedora 6 instead, which went very smoothly. Of course I’ll keep checking in on bugzilla to see what, if any, progress is made fixing the Dell dual core CPU issue. Ironically, my free copies of the install discs for Ubuntu 7.04 i386 and x86_64 just arrived. Timing is everything. Still, I think I’ll put those Ubuntu disks someplace where I can get to them quickly. Just in case. Being a sysadmin means ALWAYS having a Plan B.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

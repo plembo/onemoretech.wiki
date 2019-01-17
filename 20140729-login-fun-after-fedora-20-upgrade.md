@@ -22,4 +22,4 @@ The new Fedora upgrade process by and large worked very well for me. The one exc
 
 Then go to Power... Blank screen and set to "None". (I did try "Privacy... Screen Lock... Off", but it didn't have any effect) To make the change effective I did a reboot, because by now the whole gnome login system is such a morass and I don't have the patience for it anymore. I put up a question on ask.fedoraproject.org a few days ago without getting any responses (Why does "ask" insist on your using a social media login for authentication, anyway? Do the developers own stock in Google, Twitter, Facebook, et. al., or are they just getting paid by them?). Hopefully whatever the problem is will get fixed before Fedora 21, although given the track record of issues with the Gnome login (why exactly did we need a mobile phone-type screen shade on a desktop system?), I'm not going to hold my breath.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

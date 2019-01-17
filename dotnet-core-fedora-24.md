@@ -49,4 +49,4 @@ Created new C# project in /home/me/tmp/hwapp.
 [me@mine hwapp]$ 
 ```
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

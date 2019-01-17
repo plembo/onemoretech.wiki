@@ -14,4 +14,4 @@ post_type: post
 
 In recognition of [OpenLDAP](http://www.openldap.org/) 2.2 going stable, the [ FreeBSD](http://www.freebsd.org/) project has now made it the standard version for the -CURRENT ports tree going forward. This will relieve many of us of the extra work needed to hack dependant ports so they would accept 2.2 in place of the previous standard, 2.1 (which is still what you’ll get — for now — in the FreeBSD -STABLE branch or in the packages that shipped with -RELEASE). Eldapo thanks the talented engineers over at the FreeBSD project for this most intelligent decision.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

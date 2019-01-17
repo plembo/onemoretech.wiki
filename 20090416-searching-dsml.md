@@ -63,4 +63,4 @@ Because my test directory at work is a multi-leveled directory admin’s nightma
 
 Keep in mind that the above code doesn’t authenticate you to the directory server, so only attributes that can be seen by a user binding anonymously can be retrieved.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

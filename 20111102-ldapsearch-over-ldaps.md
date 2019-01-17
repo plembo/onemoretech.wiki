@@ -54,4 +54,4 @@ If you get something like this:
 
 then you're probably going against an OID (Oracle Internet Directory) node or nodes, which doesn't "play by the rules" that the rest of the LDAP universe does. When it comes to OID, you're basically going to be restricted to using Oracle's proprietary tools to test this (for example, their `ldapbind` utility). Heaven help you if you're trying to integrate with other LDAP-aware applications or devices that don't have a specific "Do it Larry's way" setting. Note: The [ldap-ping.pl](http://eldapo.lembobrothers.com/2009/02/19/performance-monitoring-tools-for-ldap/) and [Net::LDAPS](http://search.cpan.org/~gbarr/perl-ldap-0.43/lib/Net/LDAPS.pm) perl module (which ldap-ping.pl uses) _are_ able to handle Oracle's special way of doing things and so may be helpful tools to have alongside Oracle's. Of course the only drawback is that to run these perl based tools you'll need to have all the prerequisite modules installed.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

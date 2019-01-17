@@ -40,4 +40,4 @@ Of course since they’ve been running things that way for a long time, there’
 
 Hah!
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

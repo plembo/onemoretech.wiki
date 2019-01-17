@@ -22,4 +22,4 @@ Total Validator
 
 Get these from the [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/browse/type:1) page.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

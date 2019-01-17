@@ -16,4 +16,4 @@ Just jotting this down because I've already got a Minecrafter in the house and a
 
 > We fully understand that Minecraft is like digital crack, and we are essentially making ourselves enablers by putting out this article telling you all that Minecraft Pocket Edition will soon be available on all Android devices. Recently, we saw some admittedly ridiculous and probably crazy numbers which averaged the amount of productivity hours lost to Angry Birds, but when talking about Minecraft, we have to begin talking about lives lost and unemployment skyrocketing.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -18,4 +18,4 @@ Today I had a chance to play with this setup some more, and deploy the Fedora DS
 
 In the meantime, I’ve begun planning my “sabbatical”, 8 weeks of paid leave that employees at my company get after 7 years of service. Our current plans will take us down to the North Carolina shore for a week, up inland and then back North through Virginia and Maryland before returning to Long Island. I’ve already told my bosses that I’m going to be leaving not only my pager behind (a sacred tradition for those on sabbatical), but also my company laptop. The kids were happy to hear that, that laptop is too often a rival for my attention. Over a decade ago I bailed out of the legal profession in part to be able to spend more time with my family. Although IT has been very good to us, sometimes it can be as jealous a mistress as the law ever was. Keeping the job in its proper place is one of those constant battles, like mosquito control, you just have to keep plugging away at.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

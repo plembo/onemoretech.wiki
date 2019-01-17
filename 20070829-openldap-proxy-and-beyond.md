@@ -22,4 +22,4 @@ This should prove to be instructive, and may even be useful for at least one pro
 
 I’ll provide details of my configurations as testing proceeds.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

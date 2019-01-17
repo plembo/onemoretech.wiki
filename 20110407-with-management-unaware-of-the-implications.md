@@ -23,4 +23,4 @@ Orlowski is really merciless here, as he should be. But in doing so, he is only 
 
 At what point do we require multi-millionaire executives of multi-billion dollar technology companies to be “aware” of the implications of the decisions they make, or fail to make? A question well worth considering, I think.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

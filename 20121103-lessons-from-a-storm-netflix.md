@@ -18,4 +18,4 @@ There are going to be a lot of articles about how people coped with "Superstorm 
 
 Of course the Netflix team's efforts weren't a life or death matter, but the lessons that can be learned from their preparation and response are the kind that could make the difference for organizations that do support critical servers that are. If you're involved in supporting or designing critical infrastructures take some time to read through the post. I think you might find it both informative and inspiring (hint: there's a happy ending).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

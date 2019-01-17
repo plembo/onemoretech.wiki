@@ -19,4 +19,4 @@ Anyway, for what it’s worth, here’s the gratuitous funny graphic of the day,
   
 ![Bow Before Me](/wp-content/images/bow-before-me.jpg)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

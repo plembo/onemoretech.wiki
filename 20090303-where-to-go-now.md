@@ -52,4 +52,4 @@ In response to [a diary](http://www.dailykos.com/storyonly/2009/3/2/12830/42423/
 
 [Extended comment ](http://www.dailykos.com/comments/2009/3/2/12830/42423/803#c803) from someone with the handle [Dburn](http://www.dailykos.com/user/uid:23833).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

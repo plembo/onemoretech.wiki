@@ -41,4 +41,4 @@ There’s also some humor (and least from a sysadmin perspective), like this:
 > 
 > … The cool web apps you see springing up are not the work of web developers. They’re the work of real programmers — people with an extensive background in C, LISP, Java, or all of the aforementioned — who decided to toy around with HTML and JS.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

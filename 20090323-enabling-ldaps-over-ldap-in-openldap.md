@@ -77,4 +77,4 @@ for SSL, and
 
 for TLS (where -ZZ requires the op be successful to insure it actually worked).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

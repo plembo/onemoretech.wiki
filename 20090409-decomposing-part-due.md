@@ -51,4 +51,4 @@ POSTSCRIPT:
 
 To keep things clean in my environment I’ve located the modified version of this module to `Custom::Text::Unaccent::PurePerl`.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

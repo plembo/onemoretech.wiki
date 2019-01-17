@@ -28,4 +28,4 @@ If you were to use autobundle to install the modules on another machine, rather 
 
 `perl -MCPAN -e
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -26,4 +26,4 @@ Here’s the blurb:
 
 Having spent a lot of time working with both vendor (Red Hat, Ubuntu, SuSE) and built-from-source OpenLDAP, I’m well aware of the challenges that deploying it in an enterprise environment. It would be interesting to see just what Symas has to offer in their migration program.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

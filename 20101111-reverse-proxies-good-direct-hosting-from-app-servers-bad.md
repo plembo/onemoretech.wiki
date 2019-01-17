@@ -32,4 +32,4 @@ Of course there are lots of other performance-enhancing tricks available with Ap
 http://httpd.apache.org/docs/2.2/misc/perf-tuning.html" href="  
 http://httpd.apache.org/docs/2.2/misc/perf-tuning.html">Performance Tuning page for basic strategies.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

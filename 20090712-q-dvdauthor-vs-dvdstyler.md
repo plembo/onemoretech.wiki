@@ -24,4 +24,4 @@ Having failed to build a readable DVD with qdvdauthor, I decided to give dvdstyl
 
 Although dvdstyler requires you to do a lot of the heavy lifting, like transcoding and mplexing, yourself, on the kind of small productions I do that’s not such a big deal. In many ways it’s more efficient than waiting 10 or 15 minutes for qdvdauthor to fail and then have to go back and debug where the automated scripting engine got it wrong.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

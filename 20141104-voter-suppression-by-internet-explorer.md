@@ -18,4 +18,4 @@ A colleague alerted me to this notice that appears on the Sandoval County, New M
 
 There are some days you just have to feel sorry for Satya Nadella.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

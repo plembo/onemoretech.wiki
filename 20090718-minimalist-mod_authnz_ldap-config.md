@@ -51,4 +51,4 @@ Technically you shouldn’t need this directive. The Apache doc says its purpose
 
 Although I haven’t found anything on the issue yet, my guess is that the problem is some interaction with RHEL’s pam subsystem. I’ll post as soon as I know something more.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

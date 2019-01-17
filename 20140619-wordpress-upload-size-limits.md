@@ -32,4 +32,4 @@ To effect the latter two changes you do not need to bounce the web server. A rel
 
 Most of the advice you'll see out on the Internet, including the WordPress.org site, will provide various solutions that try modifying these parameters through an .htaccess or internal WordPress environment file. Those won't work, of course, if the server admin hasn't given WP permission to totally alter the those sorts of things in the web server configuration (which they're not as likely to do as your average host provider).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

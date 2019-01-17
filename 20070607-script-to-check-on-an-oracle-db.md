@@ -26,4 +26,4 @@ echo “db is down”
 fi  
 `
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

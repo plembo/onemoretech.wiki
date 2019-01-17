@@ -20,4 +20,4 @@ In the previous post I described how to deal with the "emtpy attribute" problem 
 
 The above is almost required if some bonehead put first and last name values in all your manager attributes, which as everyone knows is supposed to be a dn value (the dn of the user's manager) according to every LDAP schema from the beginning of time (1997). Over the long term the way to deal with this is to make a fuss until people stop using attributes in ways that violate the schema. One alternative you might propose to the misuse (or abuse) of "manager" in this way would be a "excomanagername" ("exco" for "Example Company", the prefix for all your custom attributes -- you _are_ using a unique, readily identifiable prefix for all your custom attributes, aren't you?) attribute, if they really can't be bothered with searching for the manager's name with the dn value provided in "manager".
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

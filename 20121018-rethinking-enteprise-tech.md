@@ -14,4 +14,4 @@ post_type: post
 
 Good article from earlier this year on enterprise tech strategy: [Why Oracle May Really Be Doomed This Time](http://pandodaily.com/2012/02/11/why-oracle-may-really-be-doomed-this-time/). Despite the title there's a glimmer of hope held out for Larry & co., mostly because of the unique skills owned by Larry himself. Interesting read.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

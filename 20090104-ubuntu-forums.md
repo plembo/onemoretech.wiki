@@ -18,4 +18,4 @@ The [Ubuntu Forums](http://ubuntuforums.org/index.php) are a really valuable res
 
 <http://ubuntuforums.org/index.php>
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

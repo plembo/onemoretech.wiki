@@ -18,4 +18,4 @@ post_type: post
 
 It turns out that OpenDNS's engineers have a massive Hadoop cluster that keeps track of where infected and non-infected machines are spending their time on the Internet. Their Umbrella Security Graph had been rolled out earlier this year, but the linkage between it and the policies that automatically prevent malicious redirection of users had only been in place for a few weeks. There's a [post](http://blog.opendns.com/2013/09/03/what-the-recent-sea-hacks-mean-for-it-security) on the DNS service's official blog that talks more about their solution.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

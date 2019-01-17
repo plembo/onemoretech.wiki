@@ -60,4 +60,4 @@ Here is a slightly different take on the same operation from [Dibyajyoti Koch](h
     END if;
     end;
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

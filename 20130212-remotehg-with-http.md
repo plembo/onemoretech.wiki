@@ -158,4 +158,4 @@ Again, if the site is HTTPS, conform the above url to same.
 
 Set up a simple shell script to copy the repository to a safe place every night, "just in case", keeping in mind that because it is distributed there will be many "backup copies" across the team.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

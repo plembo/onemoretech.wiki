@@ -36,4 +36,4 @@ At this point you are probably asking yourself, "How do I get this /dev/urandom 
 
 Then do a "service rngd start", and make sure it's enabled on startup by doing a "chkconfig rngd on".
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

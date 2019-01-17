@@ -26,4 +26,4 @@ Most complex and time-consuming of all these would be building a custom script o
 
 Of course if you really want to do this right you’ll deploy an enterprise-grade provisioning server like Oracle’s Identity Manager or Microsoft’s Metadirectory Services. The major advantages of a real provisioning platform are: 1) the connectors for each type of “directory” are prebuilt; 2) they use a common scheduler; 3) logging of operations is already provided for; 4) all the data is stored in a relational database rather than less efficient flat files; and, most importantly, 5) the whole thing is supported by a big commercial vendor.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -24,4 +24,4 @@ Of course the real question isn’t whether my Dad is ready for Linux. I think I
 
 Food for thought.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

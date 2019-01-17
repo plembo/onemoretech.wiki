@@ -148,4 +148,4 @@ Update:
 
 Corrected a bunch of typos that were either already there or introduced by the Wordpress to Flatpress conversion process. Also fixed a problem with the service availability code (it wasn’t really working). My apologies to all.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

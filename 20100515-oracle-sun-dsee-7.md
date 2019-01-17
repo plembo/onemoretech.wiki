@@ -20,4 +20,4 @@ With DSEE 7 that has all changed. You can now install and configure an initial L
 
 I really think that had Sun’s Directory Server not evolved along the lines it did, particularly its comprehensive command line management capability, its future might have been in doubt after the Oracle takeover. But given the strengths of the product as it now exists, it’s more likely Oracle will follow though on its promise to not only continue to support but also improve upon, the DSEE product. Besides, as I’ve said before, if they don’t then it’s more than possible that Red Hat will eat their enterprise directory server market share lunch as the only party still maintaining a carrier-grade Netscape directory family product.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -34,4 +34,4 @@ Like the other drivers, this was installed while in runlevel 3.
 
 Later on, after docking the laptop so I could use my external 17” LCD panel, I found that I was able to open up the VMware web console full screen — something that hadn’t worked with the previous version of the 185.18 driver I’d been using for the last couple of weeks (more on getting the T61 to work with a 4:3 external LCD in a post to come).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

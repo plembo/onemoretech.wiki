@@ -81,4 +81,4 @@ If you're like me, you've established an inviolable rule that jpeg images may no
     print "n";
     print $q->end_html();
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

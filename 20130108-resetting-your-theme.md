@@ -32,4 +32,4 @@ This gives the current setting of those parameters. To change them all I needed 
 
 Initially my front page was missing its sidebar and all the widgets that had been there, but I got it back by going in and just re-saving one of the widget items.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

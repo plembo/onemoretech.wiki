@@ -26,4 +26,4 @@ Now that I’ve made the switch to 64-bit processing, it’s likely I’ll find 
 
 **Update:** I’ve found at least one purportedly 64-bit machine that I couldn’t install x86_64 CentOS (and therefore Red Hat) on. That’s the Dell GX620 I have on my desk at work. It’s an older Prescott with Hyperthreading (_not_ dual core like the Smithfields I run at home). While the Intel specs say it should be able to run 64-bit OS’s, and it _does_ install, once the config is complete it continually crashes.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

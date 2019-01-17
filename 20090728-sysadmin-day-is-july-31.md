@@ -24,4 +24,4 @@ Photo below from [the gallery](http://www.sysadminday.com/gallery.html):
 
 ![Cyberain.server](/wp-content/images/Cyberain.server-225x300.jpg)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

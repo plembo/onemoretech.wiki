@@ -38,4 +38,4 @@ In addition to the nvidia card, I also chose to install the following package to
 
 Thus far, this hasn’t helped me to get `dvgrab` working with my firewire-equipped minicam any more than the CentOS Plus kernel, but I’m hopeful a little more time invested in debugging (and search bug reports) will pay off.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

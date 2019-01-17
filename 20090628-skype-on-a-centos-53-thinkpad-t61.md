@@ -32,4 +32,4 @@ Firing up Skype after installing, you need to log in to get to the device settin
 
 After gong through all this you can set up your webcam for use with Skype. Mine is a Logitech Communicate STX usb camera with a built in mic. Because of the difficulty in getting the cam’s mic working under CentOS, I stuck with the Thinkpad’s internal mic and just use the webcam for video. Getting Skype to recognize my webcam requires a full “Quit” out of the Skype app and that a new startup.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

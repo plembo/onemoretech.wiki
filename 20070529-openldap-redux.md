@@ -15,4 +15,4 @@ post_type: post
 ![ldapworm.gif](http://eldapo.lembobrothers.com/wp-content/images/ldapworm.gif)  
 After several months in “full immersion” mode with Fedora Directory, I just began reconfiguring my home lab network to use OpenLDAP as it’s main directory server again. This time around I’m going to also try integrating OpenLDAP as the backend for a new kerberos authentication infrastructure to service both my Linux and Windows machines. It will be interesting to see how easy (or hard) it is to also integrate some of the test JBoss stuff I have out there that’s currently working with FDS.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

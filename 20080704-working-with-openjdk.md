@@ -26,4 +26,4 @@ As for OpenJDK 1.6.0 as a development environment, so far all I’ve done is ins
 
 UPDATE: Well, so far so good. I’ve been using openjdk on my home and work machines for a couple of days now and so far most Java apps have not realized the difference. The one exception is [Runescape](http://www.runescape.com), the Massively Multiplayer Online Role-Playing Game that is currently the obsession of my two sons. The basic problem is that openjdk doesn’t yet support signed applets, and seems to have a problem creating the necessary on-disk cache Runescape needs to run, so I’ve had to resort to a “downgrade” to Sun’s commercial JDK 1.6 and plugin for i386 (Sun doesn’t provide an x86_64 plugin for the commercial JDK).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

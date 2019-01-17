@@ -155,4 +155,4 @@ And here are the results from running `/usr/sbin/setup-ds.pl` for the first time
     
     You have new mail in /var/spool/mail/root
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

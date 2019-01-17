@@ -65,4 +65,4 @@ The basedn is focused on the "people" container to avoid capturing entries that 
 
 Note that I've set deleteoldrdn to "0", because I still want uid to exist in the modified entries.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

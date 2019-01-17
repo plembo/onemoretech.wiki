@@ -26,4 +26,4 @@ Of course we’ve still got the UT/GMT vs. Local Time thing to content with. Per
 
 Then I’d move on to preventing anything but 7-bit ASCII from ever being displayed on terminals…
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

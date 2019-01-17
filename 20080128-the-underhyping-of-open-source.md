@@ -22,4 +22,4 @@ In the end, it is, and will continue to be, impossible for anyone to “underhyp
 
 Now wouldn’t that be something?
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

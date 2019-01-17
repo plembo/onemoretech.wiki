@@ -27,4 +27,4 @@ Ugh. Don't you just hate it when things don’t work as expected? So, after fina
 
 Looks to me like a malformed schema element. Why am I surprised? Which kind of explains now why [phpldapadmin](http://phpldapadmin.sourceforge.net/) has such trouble browsing an Oracle directory (php's LDAP code owes more to Net::LDAP than many realize). Wonder what impact this might have on other 3rd party apps (do I really have to ask?). Big shout out to Oracle developers: **Please see [RFC 4511](http://www.ietf.org/rfc/rfc4511.txt) and related Internet _standards_, as revised, for LDAP Protocol version 3, and conform your software as required.** So here's where I get out my LDAP software entrenching tool and go to work on the OID schema. Stay tuned for my next report...
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

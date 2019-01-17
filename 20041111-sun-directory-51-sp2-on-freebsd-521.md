@@ -18,4 +18,4 @@ The big challenge is still to get something working on Red Hat Enterprise 3 (may
 
 My hope is that Red Hat itself gets an open sourced edition of the Netscape Directory server out the door sooner than later. Assuming it passed my internal quality testing, I’d be inclined to recommend that as a solution going forward. Not that I’ll abandon experimenting with OpenLDAP, which I continue to believe will be the long term winner so long as they stay on the track they’ve been on (simple and truly lightweight, rather than complex and bloated).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

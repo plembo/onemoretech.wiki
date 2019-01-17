@@ -47,4 +47,4 @@ This is more or less documented in the comments to php's [ldap_connect](http://p
 
 Of course you could be redirecting inbound connections to that non-standard port from the standard port 636 if you followed my advice [here](http://onemoretech.wordpress.com/2013/02/27/using-iptables-to-redirect-ldap-ports/). These same configuration considerations would be necessary to support TLS connections, in addition to invoking [ldap_start_tls()](http://php.net/manual/en/function.ldap-start-tls.php). The lack of flexibility here is due to the dependence of php-ldap on the underlying system's openldap library configuration. This is in sharp contrast to the perl [Net::LDAP](http://ldap.perl.org) module's platform-independent methods for LDAPS connections, which among other things doesn't require ldap.conf or a server certificate.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -20,4 +20,4 @@ A couple of years ago I did [a brief piece](http://eldapo.lembobrothers.com/2008
 
 Of course I think it would have made for sense for an application like Zimbra to go to a company with a record of success in the commercial open source market, like [Red Hat](http://www.redhat.com). But then, I’ve been looking for Red Hat to become the new Microsoft for at least the last 10 years now, mostly because it would open up more opportunities for employment there — with the resulting easy commute from Cary to Varsity Drive in Raleigh.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -24,4 +24,4 @@ It really is a time saver, you know. Nice thing about the output is that it's fr
 
 ... but then you'll have to deal with all that noise in your output. In experimenting with this my impression is that zgrep is a little slower than the "traditional" method, but if you've got over 100 user entries to find in a half dozen or more backup files you're not going anywhere soon anyway.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

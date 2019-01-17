@@ -93,4 +93,4 @@ Finally, initialize the replica:
 
 Note that the "initialize" command requires you specify the source and destination hosts and ports, whereas "initialize-all" does not. My sense is that using "initialize" is the safer option in this kind of operation.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

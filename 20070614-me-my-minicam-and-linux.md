@@ -58,4 +58,4 @@ Well, you get the idea. Still running as I write this. Plan to let it wind out o
 
 For now, time for lights out.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -30,4 +30,4 @@ For example:
 http://download.oracle.com/otn/linux/ias/  
 101401 /as_linux_x86_mrca_101401_disk1.cpio`
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

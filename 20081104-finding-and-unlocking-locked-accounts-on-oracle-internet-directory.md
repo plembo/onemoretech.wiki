@@ -44,4 +44,4 @@ Note the instructional information that will tell `ldapmodify` what it needs to 
 
 This will result in OID removing the `pwdaccountlockedtime` attribute, as well as it’s companion `pwdfailuretime` attribute, which holds the raw timestamp (in Zulu time, of course) of the original event that caused the account to be locked.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

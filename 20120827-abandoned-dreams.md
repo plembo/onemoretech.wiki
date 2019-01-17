@@ -18,4 +18,4 @@ post_type: post
 
 Dylan Thomas, Do Not Go Gentle Into That Good Night
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

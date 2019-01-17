@@ -64,4 +64,4 @@ you can try this little regex:
     
     perl -pi -e 's/^n$//g' filename.ldif
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

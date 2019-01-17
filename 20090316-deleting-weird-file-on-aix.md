@@ -47,4 +47,4 @@ Like this:
 
 Just don’t tell the Unix guys you heard it here. They’re pretty jealous of their turf.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

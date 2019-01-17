@@ -42,4 +42,4 @@ To test all this I installed audacity from the [Planet CCRMA](http://ccrma.stanf
 
 For the T61 sound system, I went into Audacity’s preferences and set both Playback and Recording devices to “ALSA: default”. After that it was just a matter of pressing the record button and doing the lame “test 1 2 3 4” thing a bunch of times and then playing it back.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

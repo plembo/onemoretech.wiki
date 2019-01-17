@@ -31,4 +31,4 @@ MAY ( memberURL $ businessCategory $ description $ o $ ou $
 owner $ seeAlso ) )  
 `
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

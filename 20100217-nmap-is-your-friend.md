@@ -40,4 +40,4 @@ And here’s your typical output:
 
 Notice the listeners on ports 23, 135, 139 and 445. All indicative of this being an MS Windows Server 200x, but probably not a Domain Controller since it isn’t listening on LDAP port 389.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

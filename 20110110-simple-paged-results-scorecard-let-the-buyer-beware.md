@@ -33,4 +33,4 @@ Personally and professionally, I think it’s a crime that Simple Paged Results 
 
 Note: Given that [this article](http://eldapo.lembobrothers.com/2008/01/30/searching-active-directory-with-ldapsearch/) is the all-time most viewed on this web site, I’m going to guess that the majority of my readers already know what Simple Paged Results is and how useful it truly is.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

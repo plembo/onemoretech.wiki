@@ -50,4 +50,4 @@ This is my quest. To follow that star. No matter how hopeless. No matter how far
 
 I hope along the way we’ll all learn a few things we can actually use “back at the shop”, as my Dad used to say.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

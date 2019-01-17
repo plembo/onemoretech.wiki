@@ -24,4 +24,4 @@ All I did was download the library and put it in my /opt/google-earth directory.
 
 Still unsure of the details, but near as I can tell the libGL.so.1 on my system (either in /usr/lib or someplace else), isn’t what the app wants — or can’t be read.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

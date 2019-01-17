@@ -83,4 +83,4 @@ The moral of the story? Hardware fails. It’s a physical law. As my middle brot
 
 I could go down to the local computer shop and get a replacement card, but I already know they’re only going to have the same low cost card that just failed on me. So instead I’m going up on [Newegg](http://www.newegg.com) and order something slightly more expensive made by SIIG (a company whose components went into the first PCs I built for hire back in the late 80’s). Right now, however, I’m going upstairs to power down the machine and remove the faulty card.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

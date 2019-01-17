@@ -14,4 +14,4 @@ post_type: post
 
 OWASP is the [Open Web Application Security Project](http://www.owasp.org/). Their [Top Ten](https://www.owasp.org/index.php/Category:OWASP_Top_Ten_Project) vulnerabilities list is a must-read. An actual 501(c)(3) charitable organization, OWASP sponsors the annual [Appsec DC](http://appsecdc.org/) conference.  Here's a video on XSS (Cross Site Scripting) from OWASP's [Appsec Tutorial Series.](https://www.owasp.org/index.php/OWASP_Appsec_Tutorial_Series)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

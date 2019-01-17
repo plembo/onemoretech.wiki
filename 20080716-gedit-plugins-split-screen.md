@@ -22,4 +22,4 @@ Googling around a bit today I stumbled on the [Gedit Plugins](http://live.gnome.
 
 Operation is pretty simple. Load up the first file, click on “View” … “Toggle Split View”, then hit “View other file”, and there you are. Installing is as simple as extracting the plugin package into ~/.gnome2/gedit/plugins.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

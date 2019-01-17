@@ -16,4 +16,4 @@ Defense is everything when it comes to system security. Unfortunately the really
 
 > Let's face it: we may win some battles, but we are losing the war pretty badly. Regardless of the advances in malware and targeted attacks detection technologies, our top security practitioners can only do so much in a 24 hour day. Even less, if you let them eat and sleep. On the other hand, there is a severe shortage of capable people to do "simple" security monitoring effectively, let alone complex incident detection and response. Enter the use of Machine Learning as a way to automatically prioritize and classify potential events and attacks as something can could potentially be blocked automatically, is clearly benign, or is really worth the time of your analyst.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

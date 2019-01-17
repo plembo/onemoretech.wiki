@@ -24,4 +24,4 @@ post_type: post
 
 This will print the contents of the ofProperty table to a passably formatted text file. Something nice to have when the auditors ask.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

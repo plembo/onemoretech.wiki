@@ -31,4 +31,4 @@ We don’t need no stinkin’ RDBMS backed directory servers.!
 
 ![odsee_blurb.png](http://eldapo.lembobrothers.com/wp-content/images/odsee_blurb.png)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

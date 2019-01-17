@@ -18,4 +18,4 @@ Two things where close can be good enough. Very different from things that actua
 
 [Study: No Evidence of Heartbleed Attacks before Bug was Exposed](http://tech.mit.edu/V134/N20/long2.html) In fairness to the NSA, not one of the high-flying security firms that haunt the enterprise IT consulting circuit discovered the bug either. This despite mere hundreds of millions of dollars spent by businesses on comprehensive penetration testing during the time it was extant. We continued to pay each of these groups (government intelligence and private consulting) real money, and they pretended to work. Given how dependent NSA and the rest of government is on private contractors, it should come as no surprise that they achieved the same ignominious result.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

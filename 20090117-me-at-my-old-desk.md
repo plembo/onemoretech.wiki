@@ -14,4 +14,4 @@ post_type: post
 
 Phil Lembo, Directory & Identity Management guy, at his old desk in the New York headquarters of a Fortune 500 distribution company. And loving it.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

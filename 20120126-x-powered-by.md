@@ -35,4 +35,4 @@ Yeah, just what you need. Like the world needs to know you're running PHP in the
 
 in /etc/php.ini, restart httpd, and it disappears. But the question remains: why is this the default? Think of it, thousands of web sites making it just that much easier for the bad guys to hack them by this kind of advertising. And for what? To satisfy the egos of a few company executives and developers? You really can't make this stuff up.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

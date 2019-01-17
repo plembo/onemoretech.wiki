@@ -154,4 +154,4 @@ One of the first posts I did for this blog back at the beginning was a sample sl
 
 A few notes about this configuration. In order to use dynamic groups you not only need the dynlist module, but also the dyngroup schema. The /etc/pki/ldap directory needs to be readable by the slapd system user (on RHEL systems, ldap). For “cn=monitor” to work correctly, you need to use the “dn.subtree” directive so all the system attribute values in that tree can be read. Finally, remember that in addition to the slapd.conf config you’ll need a reasonable DB_CONFIG in your data directory (in this example, /var/lib/ldap).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

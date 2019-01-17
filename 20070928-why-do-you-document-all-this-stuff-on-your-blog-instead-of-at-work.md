@@ -16,4 +16,4 @@ Mainly because I’m one of those few who believe in “sharing the wealth” of
 
 So there you go.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

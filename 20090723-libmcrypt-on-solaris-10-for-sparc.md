@@ -22,4 +22,4 @@ I needed to get this installed on a SPARC box running Sun Solaris 10 for use by 
 
 After that it was just a matter of make, make check and make install.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

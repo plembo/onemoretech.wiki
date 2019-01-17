@@ -24,4 +24,4 @@ To be honest I don’t really buy the whole move to another company thing. In fa
 
 ![carls_secret_identity.jpg](http://eldapo.lembobrothers.com/wp-content/images/.thumbs/carls_secret_identity.jpg)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

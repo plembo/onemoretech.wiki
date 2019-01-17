@@ -34,4 +34,4 @@ Note that `openssl` requires you specify “-inform DER” to successfully read 
     
     openssl pkcs12 -in cert.pfx -out cert.pem
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

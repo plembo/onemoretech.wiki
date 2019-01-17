@@ -16,4 +16,4 @@ Not Red Hat Linux 5 (which was released in 1997), but Red Hat Enterprise Linux (
 
 What I’m really looking forward to is finally getting a chance to work with a production-ready installation of [xen virtualization](http://www.xensource.com). Both at work and home I’ve used [VMWare](http://www.vmware.com) extensively to build out whole test networks on a single box. It will be interesting to see how an open source xen, integrated into RHEL, fares.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

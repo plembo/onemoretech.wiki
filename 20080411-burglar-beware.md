@@ -40,4 +40,4 @@ Kind of puts the American-made “spring gun” contraptions we read about in la
 
 (there’s audio of Soraya’s interview with Molavizadeh up on the above-referenced link)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -66,4 +66,4 @@ A couple of things about the above. First, for something so important the "$item
 
 Each of these is an .rss or .xml file obtained from media publisher sites. The hash pairing of a short file name key with a url value is a lot more efficient than other methods I tried. As I wrote above, that "reverse" pragma really did come in handy on this project. And finally, here's the mediatomb config on the playlist container: ![](http://eldapo.lembobrothers.com/wp-content/uploads/2012/06/playlistscfg-300x153.png) Seeing the system actually work with "inotify" and a a "full" scan (which causes the app to scan on both adds and modifies of content -- "basic" only scans for "adds") was a pleasant surprise. Previous versions of Red Hat Linux had not supported inotify, but it was a feature I really needed for this project (a cron job runs the script at 18:00 and 22:00 hours, the first to set up some public broadcasting lists and the second for the major network newscasts).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

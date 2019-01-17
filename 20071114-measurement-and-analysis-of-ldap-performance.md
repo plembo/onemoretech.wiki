@@ -36,4 +36,4 @@ There are some other interesting observations. For example, the time to add an e
 
 Although the study used [OpenLDAP](http://www.openldap.org) for testing, the observations made about the behavior of the LDAP protocol can be applied to any LDAP directory server. Specifics linked to the use of a BerkeleyDB back end would also be substantially the same for commercial directories derived from Netscape, which also use BerkeleyDB.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -30,4 +30,4 @@ I could go on here about how corporate, not national, politics has created and s
 
 We all know how that turned out.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

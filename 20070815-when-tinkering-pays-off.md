@@ -36,4 +36,4 @@ This morning I contacted the GC’s assistant and asked her to get them together
 
 But isn’t that the way it almost always is?
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

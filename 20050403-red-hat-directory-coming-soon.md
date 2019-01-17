@@ -28,4 +28,4 @@ Later, in a [February entry](http://www.0xdeadbeef.com/html/2005/02/), he expand
 
 Red Hat now hosts the [documentation](http://www.redhat.com/software/rha/netscape/) for the acquired Netscape products. In talking about the release of Red Hat Enterprise Linux 4 Server, one of the product team members noted that they were able to successfully install the Directory Server on it (something that can’t be said for Sun’s latest version of the same product). What this all means is that we’ll probably see an early opening up of the source tree for the Directory very soon, with SRPMS and RPMS to follow awhile later.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

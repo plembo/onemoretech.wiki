@@ -86,4 +86,4 @@ This creates a wallet with auto login enabled, or auto login enables an existing
 
 Note that this requires you to know the old password for the wallet. If you've lost it, you're screwed just like if you were using nss.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

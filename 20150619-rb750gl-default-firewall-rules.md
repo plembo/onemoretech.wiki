@@ -33,4 +33,4 @@ chain=forward action=drop connection-state=new connection-nat-state=!dstnat in-i
 ```
 Check out the manual page on [Firewall Filters](http://wiki.mikrotik.com/wiki/Manual:IP/Firewall/Filter) for detailed definitions of the directives used in these rules. After my little mishap this morning, I'm convinced the most efficient and safest way to modify most things in [RouterOS](http://www.mikrotik.com/software) is on the command line. While the web gui for pfSense is light years ahead of the one that ships with RouterOS, the latter's fully evolved [console interface](http://wiki.mikrotik.com/wiki/Manual:Console) makes manual and scripted operations a lot easier and less prone to click and drag induced error. FYI the factory reset left the upgraded firmware (6.29.1) in place, which was convenient but begged the question "what do I do if the firmware is borked?" It turns out that the answer is, "[Netinstall](http://wiki.mikrotik.com/wiki/Manual:Netinstall)".
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

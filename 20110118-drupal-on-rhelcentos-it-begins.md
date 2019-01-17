@@ -204,4 +204,4 @@ Here’s the listing:
     /var/www/drupal-5.23/modules/search/search.css
     /var/www/drupal-5.23/modules/search/search.info
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

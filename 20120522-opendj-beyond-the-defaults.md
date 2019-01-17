@@ -26,4 +26,4 @@ In the first Ludo points out that there are both global and individual entry res
 
 The second article discusses the differences between caching in previous directory servers and OpenDJ. The most significant point Ludo makes here is that entry caching, which used to be classified as "A Good Thing [TM]" is no longer favored. Instead the OpenDJ team now recommends relying more heavily on database caching. The current default under OpenDJ 2.4.5 is 10% of JVM heap. In the next version, 2.5.x, this will increase to 50%. What that means is that if you're deploying a new OpenDJ 2.4.5 today you may want to consider bumping the database cache to at least 50% of heap. In my case gathering good data for cache tuning is now going right to the top of testing list.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

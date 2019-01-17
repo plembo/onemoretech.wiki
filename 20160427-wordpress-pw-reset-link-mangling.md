@@ -39,4 +39,4 @@ NOTE: My (temporary) hack to fix this is the following code in wp-login.php:
 // Remove angle brackets ("<>") from around lost password url - PL 
 $message .= network_site_url("wp-login.php?action=rp&key=$key&login=" . rawurlencode($user_login), 'login') . "\r\n"; ```
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -24,4 +24,4 @@ Just another reason never to let anyone store parens or other non-alphabet chara
 
 (oh well…)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

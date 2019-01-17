@@ -21,4 +21,4 @@ Just a simple example script showing how to connect to a directory server over L
 
 This allows me to connect to servers with self-signed certs, as php's LDAP module suffers from 2 shortcomings: (1) dependence on openldap's local config; (2) abysmal handling of SSL certificates. Server certs are stored in the common /etc/pki/tls/certs directory. Perl's Net::LDAP module is significantly more sophisticated and flexible than the corresponding php module, so much so that I've considered using php only for the presentation layer while relying on perl for the backend functions when writing new web applications.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

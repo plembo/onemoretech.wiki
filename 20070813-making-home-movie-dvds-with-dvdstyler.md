@@ -22,4 +22,4 @@ This software has some nice features, like a drag-and-drop interface for adding 
 
 All I need now is a good video editor to use in cutting some of my less effective footage.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

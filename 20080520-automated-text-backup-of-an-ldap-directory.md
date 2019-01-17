@@ -171,4 +171,4 @@ Using a config file helps secure sensitive data like passwords while allowing th
 
 Oh yes, and as an added bonus I’ve thrown in a subroutine that automatically deletes any backups that are 10 days old or more.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

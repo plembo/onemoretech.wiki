@@ -26,4 +26,4 @@ Next, I modify my daily backup script (which can also be run by my developers of
 
 Script is written in perl, and I've found that the system pragma is more reliable that backticks. Nice thing about this is that all my permission setting happens above the gzip line so I don't have to do it again.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

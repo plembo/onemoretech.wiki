@@ -50,4 +50,4 @@ from atrpms.net, and rebooted. After coming back up I checked my microphone and 
 
 If you happen to be running the i686 version of the kernel, there’s a corresponding package for that too.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

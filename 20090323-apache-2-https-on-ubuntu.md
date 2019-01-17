@@ -46,4 +46,4 @@ Copy these keys to `/etc/ssl/private`.
 
 8\. Test by connecting to the newly ssl-enabled site with your browser using HTTPS.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

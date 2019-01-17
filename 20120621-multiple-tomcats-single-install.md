@@ -29,4 +29,4 @@ This will be your $CATALINA_HOME. 3\. Create a tomcat6 user and group (try to us
 
 (Note: you should leave the "CATALINA_OPTS" line out of the shutdown scripts to avoid using additional memory) You could also put this is a separate .env file and source it within the script, but do you really want to make things that complex? Some people prefer to create a separate "bin" directory under each $CATALINA_BASE. My reason for not doing so is the same I have for renaming the original startup and shutdown .sh files to .sh.orig and making them un-executable: reducing confusion on the part of the uninitiated to a minimum. If you've ever been awakened at 3 AM to explain your wily scripting ways to a panicky sysadmin, you'll understand what I'm talking about. 9\. Create a custom init script (like the one [here](http://eldapo.lembobrothers.com/2012/02/21/apache-tomcat-init-script/)) that includes your CATALINA_HOME and CATALINA_BASE definitions and points at your custom startup and shutdown scripts (rather than the now renamed originals).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

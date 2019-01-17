@@ -24,4 +24,4 @@ This one was customized for backing up the data for a WordPress instance, but yo
 
 The "1;" is required to let the script know it has reached the end of the config file.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

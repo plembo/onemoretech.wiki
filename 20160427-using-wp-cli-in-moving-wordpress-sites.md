@@ -41,4 +41,4 @@ wp-cli search-replace dev.example.com prod.example.com --network
 
 In light of what I wrote in my earlier post on [WordPress Migration to a New Server](https://onemoretech.wordpress.com/2013/01/08/wordpress-migration-to-a-new-server/), I would of course search and replace on a couple of other values: primarily the file system path to the WordPress installation directory (like "/var/www/html/devsite" to "/var/www/html/prodsite") and the hostname of the machine where things will get uploaded by the dashboard (e.g. "web1.example.com"). The latter value gets set when you do any kind of update for the first time and if not changed will cause future updates on the new server to fail.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -33,4 +33,4 @@ What the script in fact does is rewrite the video’s YouTube url so and then ha
 
 Of course this trick will only work until YouTube or its Google parent decide to change how content is delivered. If (er, when) they do that, this solution will break. But until then, this is another useful instrument in the toolbox.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

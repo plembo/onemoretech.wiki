@@ -14,4 +14,4 @@ post_type: post
 
 The [MS-DOS Games](https://archive.org/details/softwarelibrary_msdos_games/v2) library over at [The Internet Archive](https://archive.org/) has grown to 2,314 titles.  The collection includes "Sim City", "Oregon Trail", "Wolfenstein 3D", "Where in the World is Carmen Sandiego", among others. "Centurion: Defender of Rome" (1990) is one I hadn't heard of before. It's recommended you run them in the [EM DOSBox](https://github.com/dreamlayers/em-dosbox), a DOS emulator that allows you to run programs in a web browser.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

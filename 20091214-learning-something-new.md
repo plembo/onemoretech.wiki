@@ -26,4 +26,4 @@ So here I am now reading through all those Notes.
 
 Sure, it’s sometimes mind-numbing, tedious, work. But until someone comes up with a Vulcan mind-meld device that I can hook up between myself and one of Oracle’s OVD developers, it will have to do.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

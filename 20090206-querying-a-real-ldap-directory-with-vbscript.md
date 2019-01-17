@@ -20,4 +20,4 @@ While I find working with VBScript extremely frustrating and therefore prefer pe
 
 P.S. When I wrote Rob’s code is something “you won’t find anywhere else”, I was being quite literal. I know this is the case because both of us scoured the Internet (and not a few good VBScript books) looking for some sample code that would do this. It was only when that effort failed that Rob stepped up and started doing what good programmers do, trying stuff out until he found something that worked — and then refined it until it actually did what we needed it to do.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

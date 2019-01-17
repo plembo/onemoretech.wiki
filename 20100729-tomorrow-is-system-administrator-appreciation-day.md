@@ -19,4 +19,4 @@ In honor of those (we?) unsung heroes of technology here’s a music video I fou
 
 The song seems to have been written by [KC Claffy](http://www.caida.org/home/seniorstaff/kclaffy.xml), one of the co-founders of [CAIDA](http://www.caida.org), and originally presented at [USENIX 2000](http://www.usenix.org/events/usenix2000/song.html).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

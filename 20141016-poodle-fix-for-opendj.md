@@ -72,4 +72,4 @@ Following find a simple bash script to apply the changes recommended in [POODLE 
     
     echo "End of file"
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -24,4 +24,4 @@ The problem with this was that it allowed too many "non-telephone" characters, l
 
 Basically what this does is filter out every character that _is not_ in the range hex 20 to hex 39 ("Space" to the numeral 9). So all the pluses ("+") and infinite varieties of white space placements are allowed, along with actual numbers. But none of the awful stuff that makes feed parsers and character translation tools (like iconv) choke. __END__;
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

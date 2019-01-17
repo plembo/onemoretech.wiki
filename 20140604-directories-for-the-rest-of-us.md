@@ -129,4 +129,4 @@ To enable the service find "dn: cn=HTTP Connection Handler,cn=Connection Handler
                         "meta"        : { "object" : {
                             "created"      : { "simple" : { "ldapAttribute" : "createTimestamp", "isSingleValued" : true, "writability" : "readOnly" } },
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

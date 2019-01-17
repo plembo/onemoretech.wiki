@@ -51,4 +51,4 @@ This script is an example of how to make an LDAP over SSL connection. LDAPS requ
 
 `
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

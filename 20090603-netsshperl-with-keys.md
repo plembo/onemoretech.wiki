@@ -38,4 +38,4 @@ Sometimes passwords just don't cut it. I've got a project where I need to connec
 
 The above works in my testing. Now I just need to refine it so I can use a variety of user names and keys to make my connections. Code shown above was partially lifted from [a post](http://mail-archives.apache.org/mod_mbox/perl-modperl/200604.mbox/%3C33440599.1145356475525.JavaMail.www@wwinf1624%3E) by Patrick Hartemann back in 2006.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

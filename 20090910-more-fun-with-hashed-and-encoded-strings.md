@@ -64,4 +64,4 @@ The hashed text is as far back in the process as you can go, since this is a one
 
 Note: Using Gisle Aas’s Digest::SHA1 module will give the same results demonstrated here. The major difference between Gisle’s module and Mark Shelor’s Digest::SHA is that the latter allows the use of some stronger SHA-based algorithms.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -14,4 +14,4 @@ post_type: post
 
 Sorted it out just this morning.  Found a new blog on, of all things, [Roman Religion](http://haszehem.blogspot.com/feeds/posts/default). Checking an old blog of my own, I was able to find the default feed set up for what looks like most/all [Blogger](http://www.blogspot.com) blogs. Here's the url suffix: `/feeds/posts/default` For anyone who reads this blog that shares my continued interest in classics and humanities, even though they may be among the many who for various reasons were never able to pursue a career in them, here's the feed: <http://haszehem.blogspot.com/feeds/posts/default>
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

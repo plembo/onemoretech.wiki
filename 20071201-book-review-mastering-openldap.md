@@ -47,4 +47,4 @@ This book would be an excellent textbook for use by students learning Internet t
 
 [Mastering OpenLDAP](http://www.packtpub.com/OpenLDAP-Developers-Server-Open-Source-Linux/book) is published by [Packt Publishing](http://www.packtpub.com). Original release date was August, 2007. ISBN is 978-1847191021.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

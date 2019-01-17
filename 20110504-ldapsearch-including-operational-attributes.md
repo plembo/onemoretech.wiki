@@ -28,4 +28,4 @@ Very important to remember to put those quotes around the asterisk (you can use 
 
 Those _are_ single quotes around the symbols, by the way. Double quotes won't work.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

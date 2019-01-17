@@ -36,4 +36,4 @@ Here's some perl code using standard Net::LDAP methods to enumerate all the valu
 
 (the group dn values are put in quotes by convention, they're not necessary: but having them there may prevent confusion if your output is transferred to a spreadsheet because of "all them commas")
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

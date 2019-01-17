@@ -47,4 +47,4 @@ Just the code, and only the code.  Here's the script. For Red Hat Enterprise and
             ;;
     esac
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

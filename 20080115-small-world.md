@@ -22,4 +22,4 @@ It’s routine in these kinds of situations to marvel about how brave someone wi
 
 > I hate to be a broken record, but I need prayer. Many of you have probably seen that my daughter Megan set up a prayer vigil for me. If you want to sign up and can I would love that, but I understand that even a 5 minute commitment a day is a lot. I also know that you don
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

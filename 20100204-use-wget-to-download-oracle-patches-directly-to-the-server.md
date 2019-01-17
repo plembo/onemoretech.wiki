@@ -35,4 +35,4 @@ p6890831_111070_Linux-x86.zip?file_id=25070608&aru=10498637
 &userid=ml-mlbrown&email=work@mlbrown.com&patch_password=   
 &patch_file=p6890831_111070_Linux-x86.zip`
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

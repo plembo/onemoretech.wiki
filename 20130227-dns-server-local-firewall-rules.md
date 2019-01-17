@@ -36,4 +36,4 @@ Note: DNS clients use udp, while communications between servers (e.g. zone trans
 
 The most important thing is to make sure your ACCEPTs come before any REJECTs, otherwise you may find clients can't get through to the service.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

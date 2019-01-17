@@ -33,4 +33,4 @@ That’s all there is to it! You could also add directives like “IndexOptions 
 
 I tested this by using Nautilus to set up a desktop connection object: Places… Connect to Server… WebDAV, filling out the connection details (host, directory name, user ID and connection name), and giving my LDAP password when prompted. An optional step would be saving the password to your Gnome Keyring.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -83,4 +83,4 @@ When you go to search on the "Help Desk VGroup" what you'll then see is that it 
 
 In my Openfire environement the group search filter only reads in entries with "description=Openfire Group" (that is, my ldap.groupSearchFilter is "(&(objectclass=groupOfUniqueNames)(description=Openfire Group))"). To implement the use of virtual static groups there I simply add that attribute and value to each group I want to make the system aware of. Further Reading: [Creating Virtual Static Groups](http://opendj.forgerock.org/opendj-server/doc/admin-guide/index/chap-groups.html#virtual-static-groups) in the latest [OpenDJ Administration Guide](http://opendj.forgerock.org/opendj-server/doc/admin-guide/index/index.html).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

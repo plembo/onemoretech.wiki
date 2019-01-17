@@ -164,4 +164,4 @@ Now let’s use this hash to call out and display syntax information for each at
 
 So there you have it. Undoubtedly I’ll find something wrong with this little tutorial around 15 seconds after posting it, or someone else will point out an error (or two, or three) I missed. In the meantime, hopefully someone else will find it useful — or at least somewhat enlightening.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

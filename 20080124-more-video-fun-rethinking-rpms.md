@@ -30,4 +30,4 @@ It just proves the old adage. “All operating systems suck. Some just less than
 
 _Note:_ Just an aside. Back when I was still running genuine Red Hat Workstation, before I’d discovered CentOS and all the 3rd party yum repositories out there, I didn’t think anything at all of compiling the stuff I needed from source or using vendor-supplied binaries. In fact one of the reasons I decided to stick with Red Hat was because of the positive experiences I had getting things to compile on it from source. Back then I was even a little dismissive of rpm packaged components, considering them often too outdated and plain vanilla for my needs. Kind of ironic.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

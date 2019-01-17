@@ -27,4 +27,4 @@ After that just run dsjavaproperties without any arguments and the config will b
 
 Of the two methods I prefer the first because it doesn't require my editing the start-ds file.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

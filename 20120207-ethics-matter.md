@@ -20,4 +20,4 @@ Howard Berkes, [Remembering Roger Boisjoly](http://www.npr.org/blogs/thetwo-way/
 
 What was not widely known before his death is that Boisjoly was also one of the engineers who helped NPR uncover the truth about the cause of the disaster, and the ethical failure of NASA and Thiokol management in the affair. Boisjoly, unlike some who pushed for a launch, was haunted by his failure to prevent it to the end of his life -- a period he spent speaking and corresponding with a new generation of engineering students about ethics and "sticking with data." R.I.P., Mr. Boisjoly.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

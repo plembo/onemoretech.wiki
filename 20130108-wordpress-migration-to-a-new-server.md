@@ -35,4 +35,4 @@ d. After importing the database, install Interconnect IT's Search and Replace DB
 
 Then run the script from a web browser: http://newsite.example.com/searchreplacedb2.php Follow the prompts to import the db connect info from wp-config.php. Leave the "preserve GUIDs" checkbox unchecked. Make sure all tables are highlighted. Enter in the values for one search and replace pair at a time. For example: Search: oldsite.example.com Replace: newsite.example.com In addition to the site url, you should also do a search and replace for the old and new hosts. WordPress records the FDQN for its host whenever an ftp operation is performed through it (for example, when installing plugins).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

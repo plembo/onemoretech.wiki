@@ -48,4 +48,4 @@ Here's my /etc/yum.repos.d/sl.repo:
 
 Note is you're configured to use sl6x you should also modify sl6x.repo.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

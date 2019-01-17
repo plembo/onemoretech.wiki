@@ -40,4 +40,4 @@ To stop things gracefully, you’d go through the following steps:
 
 Of course when it comes shutdown, the only step I’d say would be really essential is #1. While the Sun Directory products have always been pretty robust when it comes to “surprise” reboots, that first experience of a corrupted directory database is one too many for most of us. You may really start or stop the directory instance itself at any time in the process, since it isn’t dependent on any of the other pieces (and none of them are dependent on it). In fact the only really necessary sequence would be steps 1 - 3 to get the administration server going properly. Even there, I’ve actually had things work even when that gets jumbled up, but you didn’t hear it from me.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

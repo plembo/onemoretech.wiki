@@ -73,4 +73,4 @@ The uri here is a protected target url. Submitting this will cause OpenAM to adv
 
 Returns a list of attribute value pairs for the subject whose token is provided. These attributes are specified in the user data sources against which authentication/authorization is made. Of course you'd want to wrap all this up in an SSL conversation, but my developers at work say that's a bit of a challenge. Man, I hope not. Because nothing ruins your day like getting a call from the auditors...
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

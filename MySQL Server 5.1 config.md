@@ -77,4 +77,4 @@ pid-file=/var/run/mysqld/mysqld.pid
 ```
 
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

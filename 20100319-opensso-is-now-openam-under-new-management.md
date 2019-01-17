@@ -20,4 +20,4 @@ Forge Rock is a Norwegian company apparently made up of some former Sun employee
 
 This is good news because OpenSSO is the first open source SSO product that’s had any kind of mind share over the years, and it would have been a shame if it had been allowed to die in the obscurity of Oracle’s portfolio of neglected apps (about the only thing worse would have been if it had been bought by CA).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

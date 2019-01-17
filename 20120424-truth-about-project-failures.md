@@ -14,4 +14,4 @@ post_type: post
 
 Was looking for a humorous video on this subject, but this is just too good not to share.  "You **can** handle the truth!"
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

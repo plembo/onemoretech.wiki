@@ -28,4 +28,4 @@ WHERE USER_NAME = '$user_name'";`
 
 The aforementioned code will commit the transaction, assuming it passes the simple “Does this USER_NAME exist?” test.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

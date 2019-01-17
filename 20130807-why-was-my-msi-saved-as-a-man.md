@@ -26,4 +26,4 @@ Since octet-stream is already listed, I just added msi to the list in /etc/mime.
 
 Article about this on [Microsoft Answers](https://answers.microsoft.com/en-us/ie/forum/ie9-windows_7/downloading-an-msi-file-renames-it-man-really/590868e5-d0a4-4815-99b9-667a097340a3?msgId=e4ec196b-9b41-49a4-999a-cf6d9e6fa5c3).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

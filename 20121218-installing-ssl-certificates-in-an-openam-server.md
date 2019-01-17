@@ -76,4 +76,4 @@ Verify the installation of the certificates by running this command against the 
     
     keytool -list -v -keystore keystore.jks
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

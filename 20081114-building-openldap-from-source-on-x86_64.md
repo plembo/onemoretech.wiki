@@ -24,4 +24,4 @@ For OpenLDAP the culprit in question, the thing that kept leaving me with variou
 
 Removing the 32-bit version of the -devel package was easy with `yum`. Just a `yum erase db4-devel-4.3.29-9.fc6.i386` did the trick. After that doing a clean “make” was a snap.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

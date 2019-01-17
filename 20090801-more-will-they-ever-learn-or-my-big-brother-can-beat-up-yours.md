@@ -34,4 +34,4 @@ Where these guys always go wrong is in assuming that they can bully their way in
 
 This is something even Microsoft has been learning in its tangles with the European Commission over the bundling of Internet Explorer and other products with Windows.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

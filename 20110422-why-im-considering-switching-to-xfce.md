@@ -30,4 +30,4 @@ And so I’ve now installed the xfce4 rpms from the [CentOS Extras Repository](h
 
 Where things go from here remains to be seen. Be assured I’ll let you know when I get there.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

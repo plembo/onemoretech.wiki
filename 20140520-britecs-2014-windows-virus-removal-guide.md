@@ -14,4 +14,4 @@ post_type: post
 
 Updated video from Brian [here](http://briteccomputers.co.uk/posts/virus-removal-guide-2014/).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -53,4 +53,4 @@ Below are the contents of my own xephem.desktop file for installation under `/us
     Categories=Application;Astronomy;X-Red-Hat-Extra;
     Encoding=UTF-8
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

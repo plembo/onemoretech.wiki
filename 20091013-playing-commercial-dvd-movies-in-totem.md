@@ -24,4 +24,4 @@ For me, making it happen on Linux, in particular CentOS 5.3, was a matter of ins
 
 (the screenshot is of the opening minutes of the film [Alien Planet](http://dsc.discovery.com/convergence/alienplanet/splash.html), a very cool speculative science piece from [Discovery](http://www.discovery.com) on what kinds of life we might find on an extraterrestrial planet)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

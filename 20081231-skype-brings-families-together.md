@@ -24,4 +24,4 @@ While the [Skype supplied](http://www.skype.com/go/getskype-linux-ubuntu-amd64) 
 
 Even with the new package, I found getting both my webcam (a Logitech Communicator STX) and it’s built-in microphone to work a little challenging the first time around. One indispensable tool to help get things properly set up on my platform was Jean-Baptiste Th
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

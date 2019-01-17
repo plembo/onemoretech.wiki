@@ -16,4 +16,4 @@ The Fedora Project [Release Schedule](http://fedoraproject.org/wiki/Releases/8/S
 
 When F8 comes out I’ll give it a try, then we’ll see.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

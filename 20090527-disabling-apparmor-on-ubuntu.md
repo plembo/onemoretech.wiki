@@ -36,4 +36,4 @@ There be bugs in AppArmor. See its [Launchpad page](https://bugs.launchpad.net/u
 
 Although I’d prefer not to, I’ll continue to run AppArmor on some of my systems because, well, it’s my job to struggle with things like this. Anyone who runs a production application server on Ubuntu should take the time to test their configuration with AppArmor before deploying with it enabled. If it passes muster, especially if it will be an Internet-facing system, having a MAC framework in place will make it more secure than it otherwise would be.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

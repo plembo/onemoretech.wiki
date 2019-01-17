@@ -74,4 +74,4 @@ Being unimpressed with the embedded NFS server, I turned it off in the web conso
 
 The same followed for the ntp service, which I replaced with the [ntp](http://www.inreto.de/dns323/fun-plug/0.5/PACKAGES.html#ntp) package from the base packages.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

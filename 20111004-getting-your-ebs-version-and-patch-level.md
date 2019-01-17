@@ -104,4 +104,4 @@ Getting the version and patchset level of an EBS instance, i.e. which patchsets 
 
 `
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

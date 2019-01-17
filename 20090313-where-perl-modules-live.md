@@ -130,4 +130,4 @@ Those running an earlier version of CPAN could upgrade to the latest. To do this
 
 Allow it to install the latest version of modules like `Test::Harness`, but under no circumstances install `CPAN::Bundle` or any other bundle. On your next invocation of cpan after upgrading you’ll be prompted to re-answer some of the standard config questions, including the location of mirror sites. Get that from the old config, which for RHEL is located under /usr/lib/perl5/5.8.8/CPAN/Config.pm.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

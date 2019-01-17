@@ -18,4 +18,4 @@ post_type: post
 
 Sun tried and failed to get Java approved as an ISO standard back in the day. While it remains to be seen what difference the new memory model in C++ will really make in real-world development, its inclusion can be considered a bow to the primary criticism Java's inventors had of C++. Now that it has been addressed one wonders if C++ may get another look by developers now toiling away with Oracle's language.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

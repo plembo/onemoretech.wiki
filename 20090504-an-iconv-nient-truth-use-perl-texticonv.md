@@ -57,4 +57,4 @@ In the above script $datFile is the data file whose contents, one line at a time
 
 There is one major difference in how the system iconv and Text::Iconv handle problems with the data: iconv will throw an error (”cannot convert”), while Text::Iconv will simple print a blank. If you’re re-encoding a whole line, then the perl module will just print a blank for the entire line. Either result creates its own downstream problems, but at least for now I’d prefer to get blank lines for a small number of badly coded records rather than abend the whole process. **Note** that the above code checks for some, _any_, content in a converted line. This prevents a failed conversion from printing a blank line in the file.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

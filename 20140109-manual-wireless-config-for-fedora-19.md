@@ -108,4 +108,4 @@ Do an ifconfig to confirm that the wireless interface is up and running with an 
             TX packets 0  bytes 0 (0.0 B)
             TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

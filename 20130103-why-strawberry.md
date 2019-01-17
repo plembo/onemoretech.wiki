@@ -20,4 +20,4 @@ post_type: post
 
 Things I don't like about Strawberry Perl? No documentation. A mailing list shared with the bleeding edge (and maybe defunct) Vanilla Perl project for Win32. Too many questions on various sites whose answer is "just install ActivePerl", or "I haven't installed Strawberry Perl in awhile..." (there is a clear excess of attitude among perl "experts", something that is not at all useful -- and is probably the single greatest obstacle to adoption). The perldoc command doesn't work (I'm pretty sure this is a Stupid Scripting Error [TM] by the development team, will update here when I've figured out what it is). Still, even with those issues I'm going to stick with Strawberry Perl for awhile to see how things work out.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

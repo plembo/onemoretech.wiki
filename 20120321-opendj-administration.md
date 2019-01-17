@@ -40,4 +40,4 @@ Things to deal with/consider:
 
 4\. Configuring log files, replication, etc. Pretty much all the stuff it took me 10 years to master on Netscape/iPlanet/Sun. Maybe someone will write a book on this, or offer a distance learning class. Something to think about. Right now my own plan is to put together a command line cheat sheet like I did for [DSEE](http://eldapo.lembobrothers.com/2010/05/22/dsee-7-cheat-sheet/). Look for it soon.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

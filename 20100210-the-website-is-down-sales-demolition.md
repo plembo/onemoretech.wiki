@@ -22,4 +22,4 @@ Recall where it all began, the classic:
 
 More can be found at [thewebsiteisdown.com](http://www.thewebsiteisdown.com/).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

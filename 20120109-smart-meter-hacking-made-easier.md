@@ -20,4 +20,4 @@ More evidence that lack of attention to technical details can really get a busin
 
 > Good heavens... this talk has everything: it's like a roller coaster ride that stops for 5 minutes with no apparent reason, and then proceeds to rocket on at high speeds almost﻿ killing everyone on the ride.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

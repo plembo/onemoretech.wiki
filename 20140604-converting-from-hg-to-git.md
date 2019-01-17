@@ -56,4 +56,4 @@ Date: Sat May 10 02:16:33 2014 -0400
 Remove width from <main> elements.
 ```
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

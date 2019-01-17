@@ -16,4 +16,4 @@ While I’m still learning more and more every day about running a 64-bit ([Cent
 
 I had previously tried the [nspluginwrapper solution](http://plugindoc.mozdev.org/linux-amd64.html), but frankly found it a bit of a kludge. Fortunately for me, CentOS’s 64-bit rebuild of [Red Hat](http://www.redhat.com) Enterprise Linux 5.1 is every bit as easy to install most 3rd party software on as it’s upstream cousin. While I haven’t yet built anything from source on it (the adventure has just begun), I have taken tarred up copies of software previously compiled in a 32-bit environment (e.g. StarPlot, XEphem) and run them without any problem.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

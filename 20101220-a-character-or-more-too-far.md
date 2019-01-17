@@ -53,4 +53,4 @@ After re-writing that particular objectclass declaration a few times, removing a
 
 That seemed to do the trick, because slapd moved on to barking about one, then another, attribute allowed by my custom objectclass as not being defined in the schema (easily fixed by adding attributetypes definitions in the file for each of the missing attributes). Once those problems were fixed cured the server started up without error. Yay team.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

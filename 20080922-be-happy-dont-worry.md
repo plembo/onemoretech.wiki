@@ -20,4 +20,4 @@ The lead paragraph really sums it up sucinctly,
 
 > Oracle comforted distraught investment bankers yesterday by delivering better-than-expected first quarter profits and pointing out it really doesn
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

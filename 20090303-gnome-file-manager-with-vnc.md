@@ -24,4 +24,4 @@ Among the things this will let you do is change to View … View as List and the
 
 ![](/wp-content/images/nautilus_vnc-300x231.png)
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

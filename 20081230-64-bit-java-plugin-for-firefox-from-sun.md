@@ -26,4 +26,4 @@ Although I’d really love to use the packaged versions of Java available for my
 
 Initial Test Results: Passes on most counts. Still fails to properly run [Runescape](http://www.runescape.com), and as a result that site now becomes the new gold standard for compatibility.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -18,4 +18,4 @@ Larry Ellison, on good engineering, badly managed, at Sun. Gavin Clarke, [Elliso
 
 Even those of us who positively loath Larry Ellison in every way possible have to admit one thing: getting laid off due to economic conditions is a lot less likely if you work for Oracle. Financial discipline and good business judgment are what those of us in the trenches need from our corporate leadership most of all. There are many “celebrity CEOs” (and wannabe celebrity CEOs) who don’t seem to get that. Neither, sadly, do their often hand-picked boards of directors.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

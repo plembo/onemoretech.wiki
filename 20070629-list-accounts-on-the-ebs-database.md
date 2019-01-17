@@ -32,4 +32,4 @@ You’ll get a nice list of all the User ID’s on the database. The “SPOOL”
 
 If you want everything in the table substitute ‘*’ for ‘USER_NAME’.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

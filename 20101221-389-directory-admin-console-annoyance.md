@@ -32,4 +32,4 @@ Some other nice resources out there:
 
 Although I’m not exactly an SELinux fanboy, it’s definitely one of those things that every sysadmin should be able to manage, just as they should BIND and sendmail.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

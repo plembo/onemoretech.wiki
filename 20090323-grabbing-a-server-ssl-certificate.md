@@ -27,4 +27,4 @@ Again, if the server SSL port is anything other than the standard 636 for LDAPS,
     
     openssl s_client -showcerts -connect www.example.com:https
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

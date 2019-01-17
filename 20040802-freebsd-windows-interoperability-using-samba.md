@@ -56,4 +56,4 @@ In the past I’ve set up Windows machines to talk lpd and NFS to UNIX boxes, bu
 
 `
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

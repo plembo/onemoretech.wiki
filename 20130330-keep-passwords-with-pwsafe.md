@@ -20,4 +20,4 @@ post_type: post
 
 Also note that the latest package for Fedora is a bit old. To get the latest download from the Password Safe project web site instead.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

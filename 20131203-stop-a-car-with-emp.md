@@ -14,4 +14,4 @@ post_type: post
 
 From the BBC, [RF Safe-Stop shuts down car engines with radio pulse](http://www.bbc.co.uk/news/technology-25197786). Not very dramatic video included -- hey, this IS a British invention, after all. Still, gotta get me one of those.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

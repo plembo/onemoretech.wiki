@@ -76,4 +76,4 @@ If you see something like this:
 
 then you're still grabbing the older EPEL stable packages, not testing (and you might also be picking up the release version of 389-ds-base, etc. from the main distribution). Remember. You want the 389-ds-base and 389-ds-base-libs from Fedora People, and the rest of the 389 packages from EPEL Testing.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

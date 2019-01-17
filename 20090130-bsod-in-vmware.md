@@ -18,4 +18,4 @@ A completely virtual system throws a STOP error with the familiar IRQ_LESS_THAN_
 
 Proof once again that no matter what hardware you throw at Windows, you always have a better than equal chance that the O/S will find some incompatibility providing it with an excuse to cause you pain.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

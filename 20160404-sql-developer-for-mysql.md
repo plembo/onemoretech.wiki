@@ -64,4 +64,4 @@ Once SQL Developer is configured with the MySQL driver you should be able to con
 
 The first command creates a local user in case you need to log onto the database from its host, the second an external user who can log in from anywhere.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

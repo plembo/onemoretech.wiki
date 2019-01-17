@@ -20,4 +20,4 @@ What you need to do is make a change in the system’s gdm configuation. The eas
 
 Oh, yeah, also remmember to enable telnetd on the remote server (it’s not installed by default). Even if you’ve installed the legacy server packages you still need to go to /etc/xinetd.d/telnet and change “disable” to “no” and restart xinetd.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

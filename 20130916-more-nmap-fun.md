@@ -26,4 +26,4 @@ Check to make sure the EM agent on the target can be reached from the management
 
 Note: Diagram (for v10g) showing ports used by Oracle's Entprise Managment can be found [here](http://docs.oracle.com/cd/B16240_01/doc/em.102/e10954/firewalls.htm).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

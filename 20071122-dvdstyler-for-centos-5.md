@@ -67,4 +67,4 @@ After making these changes I compiled the package by placing the .spec file in /
 
 I then did an `rpm -ivh` against the resulting rpm file, dvdstyler-1.5.1-2.el5.386.rpm, found in /usr/src/redhat/RPMS/i386. This installed without error, and so far the application seems to be functioning correctly.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

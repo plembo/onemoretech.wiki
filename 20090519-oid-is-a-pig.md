@@ -38,4 +38,4 @@ If I thought anyone at Oracle was listening, my own suggestion would be that the
 
 But I know they’re not listening, so I won’t belabor the point.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -22,4 +22,4 @@ Saw a couple of posts over on [Martin Sandren's](http://iamreflections.blogspot.
 
 (emphasis mine) That part about being able to customize "without breaking the core application" is a shot across the bow of all the closed source vendors who haunt the upper right corner of Gartner's quadrant. It may even be key. I guess time will tell.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

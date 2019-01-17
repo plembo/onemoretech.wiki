@@ -35,4 +35,4 @@ Keep in mind that if you do the above on a boot drive you're going to have to go
     
     mount /dev/[volume name] /mnt
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

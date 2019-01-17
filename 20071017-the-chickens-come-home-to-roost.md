@@ -28,4 +28,4 @@ In considering the options available to corporate IT I especially liked what was
 
 Of course, as the author points out, this option will probably not get much play with the corporate IT crowd or their sacred cow vendors because it “… would involve working with the business folks and helping them understand real IT economics. Far, far too risky for an endangered species!”
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

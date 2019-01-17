@@ -20,4 +20,4 @@ This was still “state of the art” by the mid to late 70’s, long after prod
 
 Still, back at the height of the Cold War during REFORGER exercises (when no one complained about moving 5,000 or 8,000 troops from stateside to an overseas post in less than a week), we operated a few of these out in the field.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

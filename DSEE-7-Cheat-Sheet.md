@@ -208,4 +208,4 @@ nsslapd-rootpw: {SSHA}rUIqZkmvF1n38dVzTM8kyP7248S2J7Sv
 ```
 
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

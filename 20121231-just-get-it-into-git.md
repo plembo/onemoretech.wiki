@@ -99,4 +99,4 @@ Change the "description" text to something "descriptive" (not really necessary b
 
 Now on to the doc to discover the _right_ way to do it...
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

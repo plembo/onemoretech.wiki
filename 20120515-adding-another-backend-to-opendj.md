@@ -87,4 +87,4 @@ Then import your root entry as shown above (just be sure to specify the actual b
     -p 5445 
     -j $HOME/etc/pwd.txt
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

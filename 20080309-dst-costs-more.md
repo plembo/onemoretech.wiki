@@ -28,4 +28,4 @@ Of course there is a benefit from DST, albeit not in energy savings.
 
 And maybe that should be just enough of a real savings for us all.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

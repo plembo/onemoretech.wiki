@@ -18,4 +18,4 @@ This is really great.
 
 Finally, someone has figured out how to make contracts interesting! Forget about the acting career, they need this guy teaching 1L at Rutgers Camden!
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

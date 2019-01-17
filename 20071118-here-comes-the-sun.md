@@ -14,4 +14,4 @@ post_type: post
 
 _This_ is an example of the perfect blending of science, web technology and art:
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

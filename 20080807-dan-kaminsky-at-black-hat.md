@@ -16,4 +16,4 @@ Dan Kaminsky spoke for an hour on the flaw he’s found in the Domain Name Syste
 
 Of course OpenDNS is not an option for most large enterprises who need to maintain their own name resolution services for both internal and external use. These systems are most at risk from the inexplicable failures of vendors to deliver, and administrators to apply, patches to protect against the flaw (as of yesterday, Kaminsky estimated that upwards of 15% of DNS servers world-wide have not been patched). Kaminsky’s blog, [Doxpara Research](http://www.doxpara.com/), has [a link](http://www.doxpara.com/DMK_BO2K8.ppt) and summary of his [slides](http://www.doxpara.com/?p=1204), and some interesting tools for checking your DNS. His [lead article](http://www.doxpara.com/?p=1206) right now has a video that graphically shows the progress of patching efforts from 2008-07-07 on. Here’s the embed:
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

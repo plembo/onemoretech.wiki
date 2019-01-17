@@ -18,4 +18,4 @@ I knew something was up when I stumbled across the newly rebranded Red Hat produ
 
 Will this sideline [OpenLDAP](http://www.openldap.org)? I certainly hope not. That open source rival has improved so much in performance and reliability over the last 2 years that I and many others think it’s more than ready for the enterprise. [Benchmarks](http://www.symas.com/10k-cdsvnds.shtml) released by [Symas Corporation](http://www.symas.com), show the overall performance of their commercial OpenLDAP based directory matching that of the Netscape product that Red Hat purchased. I intend to continue developing solutions with OpenLDAP, while at the same time taking the plunge into the new Fedora Directory as soon as I can get the code.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

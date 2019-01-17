@@ -30,4 +30,4 @@ Obviously the above uses the default settings, but seems to work well enough wit
 
 Did I mention that both MEncoder and transcode are open source and completely free (as in beer)?
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

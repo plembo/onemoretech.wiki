@@ -43,4 +43,4 @@ Some variations on these instructions can be found over on the <a class="externl
     
     BONDING_OPTS="mode=1 miimon=100 primary=ethX"
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -18,4 +18,4 @@ There’s a really terrific article over on [ahinea.com](http://ahinea.com/en/),
 
 Anyone who programs in perl and has to deal with Unicode, including the kind of UTF-8 encoded name data that’s all over the directory service I manage, should print out this article, read it and keep a copy close by.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -30,4 +30,4 @@ Song was written and performed live at [RIPE 55](http://www.ripe.net/ripe/meetin
 
 Complete lyrics are [here](http://www.catonmat.net/download/gary_feldman-the_day_the_routers_died-lyrics.txt).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

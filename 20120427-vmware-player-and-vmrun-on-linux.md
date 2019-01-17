@@ -32,4 +32,4 @@ This will power off a guest.
 
 This will reboot a guest. Unfortunately you need an X session to do this with Player (or Workstation). There's no true "console mode" with that product as there is with the old Server and current ESX line of products. One can think of some vnc-enabled possibilities though...
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

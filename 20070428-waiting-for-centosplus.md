@@ -20,4 +20,4 @@ So here I am, sitting out on the back porch typing this article in between visit
 
 Well, at least it’s a nice warm, sunny, afternoon in North Carolina.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

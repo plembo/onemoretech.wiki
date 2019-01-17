@@ -16,4 +16,4 @@ For those of you _still_ using local time in your data center and not UT, this S
 
 Can’t wait until next March 9 to do it all over again here at home (maybe we’ll get on UT in the data center by then — although I doubt it).
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo

@@ -20,4 +20,4 @@ The flash plugin [for x86_64 Linux](http://blogs.adobe.com/penguin.swf/2008/11/n
 
 Yippee.
 
-Copyright 2004-2019 Philip Lembo
+Copyright 2004-2019 Phil Lembo
