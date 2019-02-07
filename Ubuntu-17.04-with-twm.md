@@ -2,7 +2,7 @@ October 15, 2017
 
 Around 8 years ago I wrote an article about running vnc with twm on Ubuntu. Having now switched Casa Lembo over to Ubuntu (17.04 for my workstation, 16.04 LTS on the home server), I decided to revisit it.
 
-Configuration is basic. Started by installing xvnc4server, twm and xterm. Then fired up vncserver as my user for the first time to set a password.
+Configuration is basic. Started by installing vnc4server, twm and xterm. Then fired up vncserver as my user for the first time to set a password.
 
 Replaced the generated .vnc/xstartup with this tried-and-true version from my Red Hat days:
 
