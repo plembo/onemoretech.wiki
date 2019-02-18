@@ -31,7 +31,7 @@ Example:
 
 `
 
-Then nuke, `find . -inum _inode number_ -exec rm {} \;`
+Then nuke, `find . -inum [inode number] -exec rm {} \;`
 
 Again, thusly:
 
