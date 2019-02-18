@@ -31,19 +31,19 @@ Example:
 
 `
 
-Then nuke, `find . -inum [inode number] -exec rm {} ;`
+Then nuke, `find . -inum _inode number_ -exec rm {} \;`
 
 Again, thusly:
 
-`root@example:~# find . -inum 1627446 -exec rm {} ;`
+`root@example:~# find . -inum 1627446 -exec rm {} \;`
 
 Slightly different syntax on Linux:
 
-`find . -inum [inode number] -exec rm -i {} ;`
+`find . -inum [inode number] -exec rm -i {} \;`
 
 Like this:
 
-`[root@example ~]# find . -inum 793211 -exec rm -i {} ;`
+`[root@example ~]# find . -inum 793211 -exec rm -i {} \;`
 
 Just don’t tell the Unix guys you heard it here. They’re pretty jealous of their turf.
 
