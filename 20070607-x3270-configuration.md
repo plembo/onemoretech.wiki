@@ -16,7 +16,8 @@ A big shoutout to my colleagues out there who were among the pioneers of Linux o
 
 Essential software for running all those TSO sessions required to get the “iron penguin” properly configured:
 
-`! x3270 profile  
+```
+! x3270 profile  
 ! This file overrides xrdb and .Xdefaults.  
 ! To skip reading this file, set NOX3270PRO in the environment.  
 ! Put together by Carey Evans, 1997-1998.<br />! This file is in the public domain.  
@@ -72,6 +73,7 @@ x3270.charset: us-intl
 x3270.blankFill: true  
 ! File updated Fri Jun 17 21:26:10 2005 by x3270 v3.3.2p1 Wed Jul 7 11:09:00 EDT 2004 root  
 ! emulator font (-efont)  
-x3270.emulatorFont: 3270-20`
+x3270.emulatorFont: 3270-20
+```
 
 Copyright 2004-2019 Phil Lembo
