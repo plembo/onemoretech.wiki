@@ -8,5 +8,5 @@ I know the formatting of a lot of the content here is downright awful, and that 
 
 Copyright 2004-2019 Phil Lembo
 
-This material is made available under [this MIT License](https://raw.githubusercontent.com/plembo/onemoretech/master/LICENSE).
+This material is made available under [this MIT License](https://raw.githubusercontent.com/plembo/onemoretech/master/LICENSE-MIT).
 
