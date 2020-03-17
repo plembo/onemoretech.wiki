@@ -673,7 +673,7 @@ To initialize a single target, "test2", from a source "test1":
 
 ```
 . ~/ds-user1.env
-$DSHOME/bin/dsreplication initialize-all \
+$DSHOME/bin/dsreplication initialize \
 --adminUID admin \
 --adminPassword xxxxxxx \
 --baseDN "dc=example,dc=com" \
