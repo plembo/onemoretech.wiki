@@ -669,6 +669,21 @@ This will cause the replication partner (in this example the directory on test2)
 
 A more granular way of doing this is to use "initialize" rather than "initialize-all" (which initializes all currently enabled servers). In doing do you will need to specify "--hostSource", "--portSource", "--hostDestination" and "--portDestination". This latter method is probably the safest in complex replication arrangements.
 
+To initialize a single target, "test2", from a source "test1":
+
+```
+. ~/ds-user1.env
+$DSHOME/bin/dsreplication initialize-all \
+--adminUID admin \
+--adminPassword xxxxxxx \
+--baseDN "dc=example,dc=com" \
+--hostSource test1.example.com \
+--portSource 5444 \
+--hostDestination "test2.example.com" \
+--portDestination 5444 \
+--trustAll \
+--no-prompt
+```
 #### Monitoring replication
 
 To enumerate an instance's replicated servers:
