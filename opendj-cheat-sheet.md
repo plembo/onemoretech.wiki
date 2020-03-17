@@ -1,6 +1,8 @@
 created: 2012/03/29 15:32:02
 
-I love this product. Following is my [OpenDJ](http://opendj.forgerock.org/) Cheat Sheet. This is a Work in Progress, but I needed to have it available for my own purposes. Hope others find it useful.
+I used to love this product while it was still open source. Following is my [OpenDJ](http://opendj.forgerock.org/) Cheat Sheet. This is a Work in Progress, but I needed to have it available for my own purposes. Hope others find it useful.
+
+Procedures have been tested up to and including OpenDJ 2.6 (the last free and open source version available to me).
 
 # OpenDJ Cheat Sheet
 
