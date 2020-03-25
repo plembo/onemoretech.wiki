@@ -13,6 +13,8 @@ updated: 2020/03/25 17:52:00
 
 This is a brief article on how [OpenDJ Community Edition](https://forgerock.github.io/opendj-community-edition/) gets installed around here.
 
+An [active fork](https://github.com/OpenIdentityPlatform/OpenDJ) of OpenDJ Community Edition is maintained by the [Open Identity Platform](https://www.openidentityplatform.org/) project.
+
 NOTE: The order of operations described below IS significant. 
 
 ### Introduction
