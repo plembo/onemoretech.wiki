@@ -1,6 +1,5 @@
 title: Installing OpenDJ
-link: https://onemoretech.wordpress.com/2012/04/04/installing-opendj/
-author: lembobro
+author: phil
 description: 
 post_id: 2473
 created: 2012/04/04 16:20:10
@@ -9,7 +8,7 @@ comment_status: closed
 post_name: installing-opendj
 status: publish
 post_type: post
-
+updated: 2020/03/25 17:52:00
 # Installing OpenDJ
 
 This is a brief article on how [OpenDJ Community Edition](https://forgerock.github.io/opendj-community-edition/) gets installed around here.
