@@ -192,7 +192,7 @@ Check the [[OpenDJ Cheat Sheet]] for more details on performing the procedures d
 
 #### Deploy Initial Configuration
 
-1\. Load [opendj-initial-config.ldif](http://onemoretech.wordpress.com/2012/11/20/opendj-initial-and-final-configs/) using ldapmodify. 
+1\. Load [opendj-initial-config.ldif](https://raw.githubusercontent.com/plembo/onemoretech/master/opendj/opendj-initial-config.ldif) using ldapmodify. 
     
     
     ldapmodify -h localhost -p 1389 -D "cn=directory manager" 
