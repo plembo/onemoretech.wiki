@@ -16,10 +16,9 @@ This is a brief article on how [OpenDJ Community Edition](https://forgerock.gith
 NOTE: The order of operations described below IS significant. 
 
 ### Introduction
-This page documents a standard build of the server on Red Hat Enterprise Linux (RHEL) 6. This procedure was developed from material contained in the [OpenDJ Installation Guide](https://backstage.forgerock.com/docs/opendj/2.6/install-guide).
+This page documents a standard build of the OpenDJ Community Edition server on Red Hat Enterprise Linux (RHEL) 6. The procedure that follows was developed from material contained in the [OpenDJ Installation Guide](https://backstage.forgerock.com/docs/opendj/2.6/install-guide).
 
-The last version of the [OpenDJ Community Edition](https://forgerock.github.io/opendj-community-edition/) available is OpenDJ 2.6.4. It is no longer being actively maintained.
-An [active fork](https://github.com/OpenIdentityPlatform/OpenDJ) of OpenDJ Community Edition is maintained by the [Open Identity Platform](https://www.openidentityplatform.org/) project. The latest release is 4.4.5.
+NOTE: The last version of the [OpenDJ Community Edition](https://forgerock.github.io/opendj-community-edition/) available is OpenDJ 2.6.4. It is no longer being actively maintained, but an [active fork](https://github.com/OpenIdentityPlatform/OpenDJ) is maintained by the [Open Identity Platform](https://www.openidentityplatform.org/) project. The latest release is 4.4.5.
 
 Standard practice for most organizations is to run directory servers on port 389. This practice will be followed below with a twist: the server itself will run as a non-root user on ports above 1000, but the local server firewall (in Linux, iptables) will be used to redirect traffic coming in on standard ports 389 {for LDAP) and 636 (for LDAPS, or LDAP over SSL). Read about how to set that up [here](https://github.com/plembo/onemoretech/wiki/20130227-using-iptables-to-redirect-ldap-ports).
 
@@ -31,7 +30,7 @@ Note that because OpenDJ is a Java application it cannot be started as a non-pri
 
 Create auxiliary directory for the download: /data/install/opendj.
 
-OpenDJ version 2.6.4 works with either Java 1.6 or 1.7. The standard RHEL OpenJDK is preferred. Version 1.7 is not set as the default java on RHEL 6. You must use "/sbin/alternatives --configure" to do this. Check that "$JAVA_HOME/bin/java -version" returns the correct version and platform. Note that Java 1.8 can be used with the latest version (4.4.5) of the Open Identity Platform fork of OpenDJ Community Edition.
+OpenDJ version 2.6.4 works with either Java 1.6 or 1.7. The standard RHEL OpenJDK is preferred. Version 1.7 is not set as the default java on RHEL 6. You must use "/sbin/alternatives --configure" to do this. Check that "$JAVA_HOME/bin/java -version" returns the correct version and platform. Java 1.8 is recommended for the latest version (4.4.5) of the Open Identity Platform fork of the server.
 
 Create application group and user opendj as root: 
     
@@ -53,7 +52,9 @@ Create directory structure for application:
 
 ### Download
 
-Download the ForgeRock version of the software from [here](https://github.com/ForgeRock/opendj-community-edition/releases). Current version file is OpenDJ-2.6.4.zip. The latest version of the active Open Identity Platform fork of OpenDJ Community Edition can be found [here](https://github.com/OpenIdentityPlatform/OpenDJ). At this writing version 4.4.5 is the latest release.
+You can download the ForgeRock version of the software from [here](https://github.com/ForgeRock/opendj-community-edition/releases). The last version file is OpenDJ-2.6.4.zip.
+
+The latest version (4.4.5) of the Open Identity Platform fork can be downloaded from [here](https://github.com/OpenIdentityPlatform/OpenDJ). I recommend the zip archive format rather than any of the distribution packages.
 
 ### Setup
 
