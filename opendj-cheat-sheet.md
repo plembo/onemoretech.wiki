@@ -4,7 +4,7 @@ I used to love this product while it was still open source. Following is my [Ope
 
 An [active fork](https://github.com/OpenIdentityPlatform/OpenDJ) of OpenDJ Community Edition is maintained by the [Open Identity Platform](https://www.openidentityplatform.org/) project.
 
-Procedures have been tested up to and including OpenDJ 2.6 Community Edition (the last free and open source version available to me). My installation guide can be found [here](https://github.com/plembo/onemoretech/wiki/20120404-installing-opendj).
+Procedures have been tested up to and including OpenDJ 2.6.4 Community Edition (the last free and open source version available to me). My installation guide can be found [here](https://github.com/plembo/onemoretech/wiki/20120404-installing-opendj).
 
 # OpenDJ Cheat Sheet
 
