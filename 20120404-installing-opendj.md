@@ -52,7 +52,7 @@ Create directory structure for application:
 
 ### Download
 
-Download software from [ForgeRock](http://www.forgerock.org/opendj.html). Current version file is OpenDJ-2.6.0.zip. 
+Download software from [here](https://github.com/ForgeRock/opendj-community-edition/releases). Current version file is OpenDJ-2.6.4.zip. 
 
 ### Setup
 
