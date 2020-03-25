@@ -53,7 +53,7 @@ Create directory structure for application:
 
 ### Download
 
-Download software from [here](https://github.com/ForgeRock/opendj-community-edition/releases). Current version file is OpenDJ-2.6.4.zip. The latest version of the active Open Identity Platform fork of OpenDJ Community Edition can be found [here](https://github.com/OpenIdentityPlatform/OpenDJ). At this writing version 4.4.5 is the latest release.
+Download the ForgeRock version of the software from [here](https://github.com/ForgeRock/opendj-community-edition/releases). Current version file is OpenDJ-2.6.4.zip. The latest version of the active Open Identity Platform fork of OpenDJ Community Edition can be found [here](https://github.com/OpenIdentityPlatform/OpenDJ). At this writing version 4.4.5 is the latest release.
 
 ### Setup
 
