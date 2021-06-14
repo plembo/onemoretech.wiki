@@ -12,7 +12,7 @@ post_type: post
 
 # DBD::Oracle on Ubuntu
 
-Some time ago I wrote an article about [building DBD::Oracle](http://eldapo.lembobrothers.com/2007/03/16/oracle-instantclient-and-dbdoracle/) when my reference platform was still Red Hat Enterprise/CentOS.
+Some time ago I wrote an article about [building DBD::Oracle](https://github.com/plembo/onemoretech/wiki/20070316-oracle-instantclient-and-dbdoracle) when my reference platform was still Red Hat Enterprise/CentOS.
 
 Given my switch to Ubuntu, it was time to try it out on that distribution. My first efforts were on 8.04 LTS for x86_64.
 
