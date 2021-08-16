@@ -458,7 +458,7 @@ cp /tmp/99-user.ldif $DHOME/config/schema
 
 The aci syntax used by OpenDJ is basically the same as that shared by all those in the Netscape/ Sun/ RedHat family, with some exceptions that can be gleaned from the chapter on ([Configuring Privileges and Access Control](http://opendj.forgerock.org/doc/admin-guide/index.html#chap-privileges-acis) in the OpenDJ [Administration Guide](http://opendj.forgerock.org/doc/admin-guide/index.html). That section of the doc is required reading for understanding acis.
 
-I have written a [separate article](http://onemoretech.wordpress.com/2012/10/09/opendj-default-access-controls/) about the pitfalls of the new default access controls located in "cn=Access Handler, cn=config" that ship with OpenDJ because I don't think their impact will be appreciated by many admins.
+I have written a [separate article](https://github.com/plembo/onemoretech/wiki/20121009-opendj-default-access-controls) about the pitfalls of the new default access controls located in "cn=Access Handler, cn=config" that ship with OpenDJ because I don't think their impact will be appreciated by many admins.
 
 Here's a simple example that prevents anonymous ("anyone") from reading all but a few attributes (note that a "real" LDIF would terminate each line at 80 characters and indent to indicate line continuation):
 
