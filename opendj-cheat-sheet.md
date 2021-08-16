@@ -456,7 +456,7 @@ cp /tmp/99-user.ldif $DHOME/config/schema
 ### Directory Security
 #### Setting up access control instructions
 
-The aci syntax used by OpenDJ is basically the same as that shared by all those in the Netscape/ Sun/ RedHat family, with some exceptions that can be gleaned from the chapter on ([Configuring Privileges and Access Control](http://opendj.forgerock.org/doc/admin-guide/index.html#chap-privileges-acis) in the OpenDJ [Administration Guide](http://opendj.forgerock.org/doc/admin-guide/index.html). That section of the doc is required reading for understanding acis.
+The aci syntax used by OpenDJ is basically the same as that shared by all those in the Netscape/ Sun/ RedHat family, with some exceptions that can be gleaned from the chapter on ([Configuring Privileges and Access Control](https://backstage.forgerock.com/docs/opendj/2.6/admin-guide/#chap-privileges-acis) in the OpenDJ [Administration Guide](https://backstage.forgerock.com/docs/opendj/2.6/admin-guide). That section of the doc is required reading for understanding acis.
 
 I have written a [separate article](https://github.com/plembo/onemoretech/wiki/20121009-opendj-default-access-controls) about the pitfalls of the new default access controls located in "cn=Access Handler, cn=config" that ship with OpenDJ because I don't think their impact will be appreciated by many admins.
 
@@ -471,7 +471,7 @@ aci: (targetattr != "objectclass || uid || cn || sn || givenname ||
  userdn = "ldap:///anyone");)
 ```
 
-Note that the "ldap://anyone" tag used above, although it is often mis-characterized as "anonymous" actually means EVERYONE, and so will apply all users who bind to the directory.
+Note that the "ldap://anyone" tag used above, although it is often mis-characterized as "anonymous" actually means EVERYONE, and so will apply all users who bind to the directory. Other useful tags are "ldap://all" for all _authenticated_ users, and "ldap://self" for a given user's access to their own attributes.
 
 The best way to add and modify acis is to create an LDIF file and use ldapmodify to add or replace. For the above aci the LDIF would look like:
 
