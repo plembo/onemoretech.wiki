@@ -195,7 +195,7 @@ NOTE: If replication is already enabled and running follow the more involved pro
 
 ### Enabling LDAPS Connections
 
-This is covered elsewhere in the official documentation under [Configuring Connection Handlers](http://docs.forgerock.org/en/opendj/2.6.0/admin-guide/index/chap-connection-handlers.html). 
+This is covered elsewhere in the official documentation under [Configuring Connection Handlers](https://backstage.forgerock.com/docs/opendj/2.6/admin-guide/index.html#chap-connection-handlers). 
 
 #### Configuring the Key Manager Provider
 
