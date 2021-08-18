@@ -6,7 +6,7 @@ A quick note to my loyal fans :-)
 
 I know the formatting of a lot of the content here is downright awful, and that as the person who originally authored it I have a duty to clean it up. The good news is that I'm going to start working on that soon, mostly because it's an embarrassment to have things in the state they are.
 
-Copyright 2004-2020 Phil Lembo
+Copyright 2004-2021 Phil Lembo
 
 Original code is licensed under the [MIT License](https://mit-license.org/).
 
