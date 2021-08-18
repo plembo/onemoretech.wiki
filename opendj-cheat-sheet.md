@@ -497,7 +497,7 @@ aci: (targetattr != "objectclass || uid || cn || sn || givenname ||
 and the command to create:
 
 ```
-ldapmodify -h localhost -p 1389 -D "cn=directory manager" -W -c -f newaci.ldif
+ldapmodify -h localhost -p 1389 -D "cn=directory manager" -w xxxx -c -f newaci.ldif
 ```
 
 ### Importing data
