@@ -522,7 +522,7 @@ The -b option tells import-ldif what branch to import. The -n identifies the rel
 
 #### Offline Import
 
-The off line method is the most efficient to use when performing an initial load of large numbers of entries from LDIF. The import-ldif command is used in such a case.
+The offline method is the most efficient to use when performing an initial load of large numbers of entries from LDIF. The import-ldif command can also be used for this.
 
 First stop the directory server with the stop-ds command, then run import-ldif:
 
@@ -536,7 +536,7 @@ $DSHOME/bin/import-ldif \
 -n userRoot \
 -l /tmp/big.ldif
 ```
-The "-S" switch suppresses schema checking by the database. The "-r" switch will cause any existing entry in the db to be replaced with a matching entry in the file.
+The "-S" switch for import-ldif suppresses schema checking by the database. The "-r" switch will cause any existing entry in the db to be replaced with a matching entry in the file.
 
 There are several options available when using import-ldif. Some are very useful in doing point restores (that is, restores of particular entries or classes of entries). Here are some of the more important ones:
 
@@ -566,7 +566,7 @@ There are several options available when using import-ldif. Some are very useful
 
 ### Exporting data
 
-Data can be exported while the system is on line either by invoking the ldapsearch command and piping the results to a file, or with the [export-ldif](https://backstage.forgerock.com/docs/opendj/2.6/admin-guide/index.html#export-ldif-1) utility. The "-t" option can be used to indicate the time for execution (a value of 0 tells the system to do it immediately). The "--recurringTask" option allows for scheduling using crontab syntax. Other options can provide e-mail notification of success, or failure. Regular LDIF backups of directory data can be scheduled in this way.
+Data can be exported while the system is on line either by invoking the ldapsearch command and piping the results to a file, or with the [export-ldif](https://backstage.forgerock.com/docs/opendj/2.6/admin-guide/index.html#export-ldif-1) utility. With export-ldif, the "-t" option can be used to indicate the time for execution (a value of 0 tells the system to do it immediately). The "--recurringTask" option allows for scheduling using crontab syntax. Other options can provide e-mail notification of success, or failure. Regular LDIF backups of directory data can be scheduled in this way.
 
 ```
 $DSHOME/bin/export-ldif \
