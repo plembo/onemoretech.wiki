@@ -463,9 +463,9 @@ I have written a [separate article](https://github.com/plembo/onemoretech/wiki/2
 You can use ldapsearch to export all of your acis to a file for reviewing and editing:
 
 ```
-ldapsearch -h localhost -p 1389 -D "cn=directory manager" -w xxxx -b "dc=example,dc=com" -s sub "(objectclass=*)" aci >oldaci.ldif
+ldapsearch -h localhost -p 1389 -D "cn=directory manager" -w xxxx -b "dc=example,dc=com" -s base "(objectclass=*)" aci >oldaci.ldif
 ```
-The above command will export only the acis that exist at the root of the directory tree (which is where they're most often found). If you're working remote from the OpenDJ host, use LDAPS ("-Z") to secure the connection.
+The above command will export only the acis that exist at the base of the directory tree (which is where they're most often found). Adjust your scope ("-s one") to search further down the tree. If you're working remote from the OpenDJ host, use LDAPS ("-Z") to secure the connection. Keep in mind that unless you index aci (not recommended) you won't be able to search on "(aci=*)".
 
 Here's a simple example that prevents anonymous ("anyone") from reading all but a few attributes (note that a "real" LDIF would terminate each line at 80 characters and indent to indicate line continuation):
 
