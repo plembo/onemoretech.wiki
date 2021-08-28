@@ -458,7 +458,7 @@ cp /tmp/99-user.ldif $DHOME/config/schema
 
 The access control instruction (aci) syntax used by OpenDJ is shared with those in the Netscape/ Sun/ RedHat family, with some exceptions that can be gleaned from the chapter on ([Configuring Privileges and Access Control](https://backstage.forgerock.com/docs/opendj/2.6/admin-guide/#chap-privileges-acis) in the OpenDJ [Administration Guide](https://backstage.forgerock.com/docs/opendj/2.6/admin-guide). That section of the doc is required reading for understanding acis.
 
-I have written a [separate article](https://github.com/plembo/onemoretech/wiki/20121009-opendj-default-access-controls) about the pitfalls of the new default access controls located in "cn=Access Handler, cn=config" that ship with OpenDJ because I don't think their impact will be appreciated by many admins.
+I have written a [separate article](https://github.com/plembo/onemoretech/wiki/20121009-opendj-default-access-controls) about the pitfalls of the new default access controls located in "cn=Access Handler, cn=config" that ship with OpenDJ because I don't think their impact will be appreciated by many admins. Go ahead and read that article now before continuing on here.
 
 You can use ldapsearch to export all of your acis to a file for reviewing and editing:
 
