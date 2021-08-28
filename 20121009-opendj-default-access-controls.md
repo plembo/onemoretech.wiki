@@ -38,6 +38,4 @@ The problem with this, as I've said before, is that "ldap:///anyone" is NOT anon
      dn = "ldap:///anyone");)
     
 
-Questions, comments, concerns or diatribes may be directed at the Universe for allowing the original Sun Directory team to be split up.
-
 Copyright 2004-2019 Phil Lembo
