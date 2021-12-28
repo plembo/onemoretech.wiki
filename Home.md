@@ -1,6 +1,6 @@
 Welcome to the [onemoretech wiki](https://github.com/plembo/onemoretech/wiki)!
 
-Content substantially (i.e. imperfectly) converted to markdown from the now defunct [Onemoretech](https://onemoretech.wordpress.com) blog (url provided for those who want to go on a journey down memory lane via the [WayBack Machine](https://archive.org/web/) -- and who while they're at it might want to look at the original [Eldapo](http://eldapo.lembobrothers.com) site).
+Content substantially (i.e. imperfectly) converted to markdown from the now defunct [Onemoretech](https://web.archive.org/web/2016*/http://onemoretech.wordpress.com/) blog -- and who while they're at it might want to look at the original [Eldapo](https://web.archive.org/web/2016*/http://eldapo.lembobrothers.com/) site).
 
 A quick note to my loyal fans :-)
 
