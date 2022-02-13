@@ -6,7 +6,7 @@ A quick note to my loyal fans :-)
 
 I know the formatting of a lot of the content here is downright awful, a testament to the state of tools available for converting a WordPress site to markdown at the time (or even migrating one WordPress instance to another, for that matter). As the person who originally authored these posts I probably have a duty to clean it up, but I'm unlikely to ever have the time to do that.
 
-Copyright 2004-2021 Phil Lembo
+Copyright 2004-2022 Phil Lembo
 
 Original code is licensed under the [MIT License](https://mit-license.org/).
 
