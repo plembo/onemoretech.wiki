@@ -3,7 +3,6 @@ created: 2011/08/30 15:28:59
 This is based on the [howto](http://fedoraproject.org/wiki/How_to_use_qemu) appearing in the [Fedora Project wiki](http://fedoraproject.org/wiki).
 
 Create a new [qemu](http://wiki.qemu.org/Main_Page) image:
-
 ```bash    
 $ qemu-img create -f vmdk test1.img 10G
 ```
