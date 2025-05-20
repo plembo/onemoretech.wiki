@@ -15,15 +15,14 @@ post_type: post
 At work we don’t use [OpenLDAP](http://www.openldap.org) — yet. But that doesn’t keep me from continuing to experiment with what I consider the best LDAP directory software available today.
 
 Perhaps one of the most daunting tasks of a neophyte OpenLDAP administrator is properly setting up access controls. Although acknowledged by all to be “powerful”, the regex style ACL syntax used by OpenLDAP are a real stumbling block to many. The primary rule to be observed is that once an attribute or dn has had rights to it defined, any subsequent attempt to define access will be ineffective. Failure to define the access of a particular category of user (users, self, anonymous) will result in a denial of access. I found that ordering my rules from specific to general according to logical groupings of dns or attributes to be the most effective strategy. These groupings usually relate to who should be able to see and write to particular attributes or dns. For example, the following control
-
-`  
-    
-
+   
+```
     access to attr=uid,c,title
-    by group/groupofuniquenames/uniquemember="cn=Administrators,dc=example,dc=com" write
+    by group/groupofuniquenames/uniquemember= `
+    "cn=Administrators,dc=example,dc=com" write
         by users read
         by anonymous read
-`
+```
 
 (line continuation character “” used here due to limitations in the formatting of this page, in real life you’d continue on the same lime from “by group” to “write)
 
@@ -31,7 +30,7 @@ will result in title _only_ being writable by admins, and _only_ being readable 
 
 Following is a default set of ACLs I recently implemented in production. Keep in mind that for formatting purposes I’ve put line breaks here. Lines beginning with “access to” or “by” should continue without breaking in an actual slapd.conf file.
 
-`
+```
     
     
     # Custom access controls - created 12/31/03 by P Lembo
@@ -96,6 +95,6 @@ Following is a default set of ACLs I recently implemented in production. Keep in
         by users read
         by anonymous read
 
-`
+```
 
 Copyright 2004-2019 Phil Lembo
