@@ -17,9 +17,10 @@ At work we don’t use [OpenLDAP](http://www.openldap.org) — yet. But that doe
 Perhaps one of the most daunting tasks of a neophyte OpenLDAP administrator is properly setting up access controls. Although acknowledged by all to be “powerful”, the regex style ACL syntax used by OpenLDAP are a real stumbling block to many. The primary rule to be observed is that once an attribute or dn has had rights to it defined, any subsequent attempt to define access will be ineffective. Failure to define the access of a particular category of user (users, self, anonymous) will result in a denial of access. I found that ordering my rules from specific to general according to logical groupings of dns or attributes to be the most effective strategy. These groupings usually relate to who should be able to see and write to particular attributes or dns. For example, the following control
 
 `  
+    
+
     access to attr=uid,c,title
-    by group/groupofuniquenames/uniquemember=
-        "cn=Administrators,dc=example,dc=com" write
+    by group/groupofuniquenames/uniquemember="cn=Administrators,dc=example,dc=com" write
         by users read
         by anonymous read
 `
